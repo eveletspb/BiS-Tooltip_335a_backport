@@ -14,8 +14,8 @@ local sources = {
 }
 
 Bistooltip_source_to_url = {
-    ["classic"] = BistooltipL("Classic Era"),
-    ["tbc"] = BistooltipL("TBC (Wowhead)"),
+    ["classic"] = BistooltipL("Classic Era (wowtbc.gg)"),
+    ["tbc"] = BistooltipL("TBC (wowtbc.gg)"),
     ["wotlk"] = BistooltipL("WotLK (wowtbc.gg)")
 }
 

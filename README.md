@@ -2,14 +2,21 @@ Backport of the addon BiS-Tooltip for 3.3.5a https://www.curseforge.com/wow/addo
 
 Included BiS data:
 
-- Classic Era: Pre-Raid, Molten Core, Blackwing Lair, Zul'Gurub, Ahn'Qiraj and Naxxramas progression.
-- The Burning Crusade: Pre-Raid, T4, T5, T6, Zul'Aman and Sunwell Plateau.
-- Wrath of the Lich King: Pre-Raid, T7, T8, T9, T10 and Ruby Sanctum.
+- Classic Era: Pre-Bis and P1-P6.
+- The Burning Crusade: Pre-Bis, T4, T5, T6, Zul'Aman and Sunwell Plateau.
+- Wrath of the Lich King: Pre-Bis, T7, T8, T9, T10 and T10.5.
 
 Select the expansion in the addon's `Data source` setting. Existing installations keep WotLK selected after upgrading.
 
-Data sources:
+Data source:
 
-- Classic Era lists are generated from the public [Zentarg/BiSTracker](https://github.com/Zentarg/bistracker) dataset.
-- TBC lists come from the MIT-licensed [boegi1/BiS-Tooltip_335a_backport_TBC](https://github.com/boegi1/BiS-Tooltip_335a_backport_TBC) fork and its Wowhead-based lists.
-- WotLK lists are the original wowtbc.gg-based dataset shipped with this backport.
+- All Classic Era, TBC and WotLK rankings, enchants and gems are generated exclusively from cached [wowtbc.gg](https://wowtbc.gg/) page data.
+- Item IDs are resolved against the local AzerothCore 3.3.5 `item_template` only so the cached names can be displayed by the game client.
+
+Regeneration:
+
+```sh
+python3 tools/generate_wowtbc_bislists.py
+```
+
+Downloaded page JSON is cached in `tools/cache/wowtbc` and reused on the next run. Use `--offline` to prohibit network access or `--refresh` to replace the cache from wowtbc.gg.

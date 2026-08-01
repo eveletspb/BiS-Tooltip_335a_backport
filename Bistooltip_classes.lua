@@ -63,6 +63,7 @@ Bistooltip_spec_icons = {
         ["DPS"] = "Interface\\Icons\\Ability_BackStab",
         ["Assassination"] = "Interface\\Icons\\Ability_Rogue_Eviscerate",
         ["Combat"] = "Interface\\Icons\\Ability_BackStab",
+        ["Combat daggers"] = "Interface\\Icons\\Ability_BackStab",
         ["Subtlety"] = "Interface\\Icons\\Ability_Ambush"
     },
     ["Shaman"] = {
@@ -83,6 +84,7 @@ Bistooltip_spec_icons = {
         ["classIcon"] = "Interface\\Icons\\Achievement_Warrior_ClassIcon",
         ["Arms"] = "Interface\\Icons\\Ability_Warrior_SavageBlow",
         ["Fury"] = "Interface\\Icons\\Ability_Warrior_InnerRage",
+        ["Fury protection"] = "Interface\\Icons\\Ability_Warrior_InnerRage",
         ["Protection"] = "Interface\\Icons\\Ability_Warrior_DefensiveStance"
     }
 }

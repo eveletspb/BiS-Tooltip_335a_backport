@@ -2,8 +2,8 @@ local translations = {}
 
 if GetLocale() == "ruRU" then
     translations = {
-        ["Classic Era"] = "Классика",
-        ["TBC (Wowhead)"] = "The Burning Crusade (Wowhead)",
+        ["Classic Era (wowtbc.gg)"] = "Классика (wowtbc.gg)",
+        ["TBC (wowtbc.gg)"] = "The Burning Crusade (wowtbc.gg)",
         ["WotLK (wowtbc.gg)"] = "Wrath of the Lich King (wowtbc.gg)",
 
         ["Show minimap icon"] = "Показывать значок у мини-карты",
@@ -71,6 +71,7 @@ if GetLocale() == "ruRU" then
         ["Sword"] = "Мечи",
         ["Assassination"] = "Ликвидация",
         ["Combat"] = "Бой",
+        ["Combat daggers"] = "Бой (кинжалы)",
         ["Subtlety"] = "Скрытность",
         ["Elemental"] = "Стихии",
         ["Enhancement"] = "Совершенствование",
@@ -80,9 +81,17 @@ if GetLocale() == "ruRU" then
         ["Destruction fire"] = "Разрушение (огонь)",
         ["Arms"] = "Оружие",
         ["Fury"] = "Неистовство",
+        ["Fury protection"] = "Неистовство/защита",
 
         ["PR"] = "Пре-рейд",
+        ["Pre-Bis"] = "До рейдов",
         ["PreRaid"] = "Пре-рейд",
+        ["P1"] = "Этап 1",
+        ["P2"] = "Этап 2",
+        ["P3"] = "Этап 3",
+        ["P4"] = "Этап 4",
+        ["P5"] = "Этап 5",
+        ["P6"] = "Этап 6",
         ["P1 PreRaid"] = "Этап 1: пре-рейд",
         ["P2 PreRaid"] = "Этап 2: пре-рейд",
         ["P3 MC"] = "Этап 3: Огненные Недра",
@@ -97,6 +106,7 @@ if GetLocale() == "ruRU" then
         ["T8"] = "Т8",
         ["T9"] = "Т9",
         ["T10"] = "Т10",
+        ["T10.5"] = "Т10.5 / Рубиновое святилище",
         ["ZA"] = "Зул'Аман",
         ["SWP"] = "Плато Солнечного Колодца",
         ["RS"] = "Рубиновое святилище",

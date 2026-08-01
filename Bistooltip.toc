@@ -3,7 +3,7 @@
 ## Author: Hellixoid
 ## Author: Dweem
 ## Author: Silver
-## Version: 1.1.0-3.3.5a
+## Version: 1.2.0-3.3.5a
 ## SavedVariables: BisTooltipDB
 ## OptionalDeps: Ace3, DataStore, DataStore_Inventory
 

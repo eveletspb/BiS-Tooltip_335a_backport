@@ -124,6 +124,27 @@ local function createSpellFrame(spell_id, size)
     return spell_frame
 end
 
+local function createTextEnhancementFrame(enhancement, size)
+    local enhancement_frame = AceGUI:Create("Icon")
+    enhancement_frame:SetImageSize(size, size)
+    enhancement_frame:SetImage("Interface\\Icons\\INV_Misc_Note_01")
+
+    enhancement_frame:SetCallback("OnEnter", function()
+        GameTooltip:SetOwner(enhancement_frame.frame)
+        GameTooltip:SetPoint("TOPRIGHT", enhancement_frame.frame, "TOPRIGHT", 220, -13)
+        GameTooltip:AddLine(enhancement.name or "", 1, 1, 1)
+        if enhancement.description and enhancement.description ~= "" then
+            GameTooltip:AddLine(enhancement.description, 0.8, 0.8, 0.8, true)
+        end
+        GameTooltip:Show()
+    end)
+    enhancement_frame:SetCallback("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+
+    return enhancement_frame
+end
+
 local function createEnhancementsFrame(enhancements)
     local frame = AceGUI:Create("SimpleGroup")
     frame:SetLayout("Table")
@@ -154,6 +175,9 @@ local function createEnhancementsFrame(enhancements)
         end
         if enhancement.type == "spell" then
             frame:AddChild(createSpellFrame(enhancement.id, size))
+        end
+        if enhancement.type == "text" then
+            frame:AddChild(createTextEnhancementFrame(enhancement, size))
         end
     end
     return frame
