@@ -8,11 +8,15 @@ local icon_name = "BisTooltipIcon"
 -- local DataStore_Inventory = LibStub("DataStore_Inventory")
 
 local sources = {
-    wowtbc = "wowtbc"
+    classic = "classic",
+    tbc = "tbc",
+    wotlk = "wotlk"
 }
 
 Bistooltip_source_to_url = {
-    ["wowtbc"] = "wowtbc.gg/wotlk"
+    ["classic"] = BistooltipL("Classic Era"),
+    ["tbc"] = BistooltipL("TBC (Wowhead)"),
+    ["wotlk"] = BistooltipL("WotLK (wowtbc.gg)")
 }
 
 local db_defaults = {
@@ -32,9 +36,9 @@ local configTable = {
     type = "group",
     args = {
         minimap_icon = {
-            name = "Show minimap icon",
+            name = BistooltipL("Show minimap icon"),
             order = 0,
-            desc = "Shows/hides minimap icon",
+            desc = BistooltipL("Shows/hides minimap icon"),
             type = "toggle",
             set = function(info, val)
                 BistooltipAddon.db.char.minimap_icon = val
@@ -53,9 +57,9 @@ local configTable = {
             end
         },
         filter_class_names = {
-            name = "Hide class names",
+            name = BistooltipL("Hide class names"),
             order = 1,
-            desc = "Removes class name separators from item tooltips",
+            desc = BistooltipL("Removes class name separators from item tooltips"),
             type = "toggle",
             set = function(info, val)
                 BistooltipAddon.db.char.filter_class_names = val
@@ -65,9 +69,9 @@ local configTable = {
             end
         },
         tooltip_with_ctrl = {
-            name = "Show item tooltips with Ctrl",
+            name = BistooltipL("Show item tooltips with Ctrl"),
             order = 2,
-            desc = "Show item tooltips only when holding Ctrl key",
+            desc = BistooltipL("Show item tooltips only when holding Ctrl key"),
             type = "toggle",
             width = "double",
             set = function(info, val)
@@ -78,9 +82,9 @@ local configTable = {
             end
         },
         data_source = {
-            name = "Data source",
+            name = BistooltipL("Data source"),
             order = 3,
-            desc = "Changes bis data source",
+            desc = BistooltipL("Changes bis data source"),
             type = "select",
             style = "dropdown",
             width = "double",
@@ -94,9 +98,9 @@ local configTable = {
             end
         },
         filter_specs = {
-            name = "Hide specs",
+            name = BistooltipL("Hide specs"),
             order = 4,
-            desc = "Removes unselected specs from item tooltips",
+            desc = BistooltipL("Removes unselected specs from item tooltips"),
             type = "multiselect",
             values = {}, -- Initialize as an empty table
             set = function(info, key, val)
@@ -123,9 +127,9 @@ local configTable = {
             end
         },
         highlight_spec = {
-            name = "Highlight spec",
+            name = BistooltipL("Highlight spec"),
             order = 5,
-            desc = "Highlights selected spec in item tooltips",
+            desc = BistooltipL("Highlights selected spec in item tooltips"),
             type = "multiselect",
             values = {}, -- Initialize as an empty table
             set = function(info, key, val)
@@ -156,7 +160,8 @@ local function buildFilterSpecOptions()
     local filter_specs_options = {}
     for ci, class in ipairs(Bistooltip_classes) do
         for si, spec in ipairs(class.specs) do
-            local option_val = "|T" .. Bistooltip_spec_icons[class.name][spec] .. ":16|t " .. class.name .. " " .. spec
+            local option_val = "|T" .. Bistooltip_spec_icons[class.name][spec] .. ":16|t " ..
+                BistooltipL(class.name) .. " " .. BistooltipL(spec)
             local option_key = ci .. ":" .. si
             filter_specs_options[option_key] = option_val
         end
@@ -183,7 +188,7 @@ local function openSourceSelectDialog()
     frame:AddChild(labelEmpty)
 
     local label = AceGUI:Create("Label")
-    label:SetText("Please select a bis data source to be used for this addon:")
+    label:SetText(BistooltipL("Please select a bis data source to be used for this addon:"))
     label:SetFont("Fonts\\FRIZQT__.TTF", 14, "")
     label:SetRelativeWidth(1)
     frame:AddChild(label)
@@ -214,9 +219,11 @@ local function migrateAddonDB()
         BistooltipAddon.db.char.phase_index = 1
     end
 
-    -- Set default data source to wowtbc if not already set
+    -- Keep WotLK as the default and migrate the old internal source name.
     if BistooltipAddon.db.char.data_source == nil then
-        BistooltipAddon.db.char.data_source = "wowtbc"
+        BistooltipAddon.db.char.data_source = sources.wotlk
+    elseif BistooltipAddon.db.char.data_source == "wowtbc" then
+        BistooltipAddon.db.char.data_source = sources.wotlk
     end
 
     if BistooltipAddon.db.char.version == 6.1 then
@@ -239,11 +246,18 @@ function BistooltipAddon:openConfigDialog()
 end
 
 local function enableSpec(spec_name)
-    if spec_name == sources.wowtbc then
-        Bistooltip_bislists = Bistooltip_wowtbc_bislists
-        Bistooltip_items = Bistooltip_wowtbc_items
-        Bistooltip_classes = Bistooltip_wowtbc_classes
-        Bistooltip_phases = Bistooltip_wowtbc_phases
+    if spec_name == sources.classic then
+        Bistooltip_bislists = Bistooltip_classic_bislists
+        Bistooltip_classes = Bistooltip_classic_classes
+        Bistooltip_phases = Bistooltip_classic_phases
+    elseif spec_name == sources.tbc then
+        Bistooltip_bislists = Bistooltip_tbc_bislists
+        Bistooltip_classes = Bistooltip_tbc_classes
+        Bistooltip_phases = Bistooltip_tbc_phases
+    elseif spec_name == sources.wotlk then
+        Bistooltip_bislists = Bistooltip_wotlk_bislists
+        Bistooltip_classes = Bistooltip_wotlk_classes
+        Bistooltip_phases = Bistooltip_wotlk_phases
     else
         -- Handle unexpected spec_name
         return
@@ -286,8 +300,8 @@ function BistooltipAddon:addMapIcon()
                 end,
                 OnTooltipShow = function(tt)
                     tt:AddLine(BistooltipAddon.AddonNameAndVersion)
-                    tt:AddLine("|cffffff00Left click|r to open the BiS lists window")
-                    tt:AddLine("|cffffff00Right click|r to open addon configuration window")
+                    tt:AddLine("|cffffff00" .. BistooltipL("Left click") .. "|r " .. BistooltipL("to open the BiS lists window"))
+                    tt:AddLine("|cffffff00" .. BistooltipL("Right click") .. "|r " .. BistooltipL("to open addon configuration window"))
                 end
             })
             if LDBIcon then

@@ -45,15 +45,15 @@ local function printSpecLine(tooltip, slot, class_name, spec_name)
     if BistooltipAddon.db.char.filter_class_names then
         prefix = ""
     end
-    local left_text = prefix .. "|T" .. Bistooltip_spec_icons[class_name][spec_name] .. ":14|t " .. spec_name
+    local left_text = prefix .. "|T" .. Bistooltip_spec_icons[class_name][spec_name] .. ":14|t " .. BistooltipL(spec_name)
     if (slot_name == "Off hand" or slot_name == "Weapon" or slot_name == "Weapon 1h" or slot_name == "Weapon 2h") then
-        left_text = left_text .. " (" .. slot_name .. ")"
+        left_text = left_text .. " (" .. BistooltipL(slot_name) .. ")"
     end
     tooltip:AddDoubleLine(left_text, slot_ranks, 1, 0.8, 0)
 end
 
 local function printClassName(tooltip, class_name)
-    tooltip:AddLine(class_name, 1, 0.8, 0)
+    tooltip:AddLine(BistooltipL(class_name), 1, 0.8, 0)
 end
 
 -- Define your search function without debug prints
@@ -61,9 +61,9 @@ function searchIDInBislistsClassSpec(structure, id, class, spec)
     local paths = {}
     local seen = {} -- To track unique phase labels
 
-    -- Sort phases according to Bistooltip_wowtbc_phases order
+    -- Sort phases according to the selected data source.
     local sortedPhases = {}
-    for _, phase in ipairs(Bistooltip_wowtbc_phases) do
+    for _, phase in ipairs(Bistooltip_phases) do
         if structure[class] and structure[class][spec] and structure[class][spec][phase] then
             table.insert(sortedPhases, phase)
         end
@@ -80,9 +80,9 @@ function searchIDInBislistsClassSpec(structure, id, class, spec)
                         -- Determine the phase label based on the value of i
                         local phaseLabel
                         if i == 1 then
-                            phaseLabel = phase .. " BIS"
+                            phaseLabel = BistooltipL(phase) .. " BIS"
                         else
-                            phaseLabel = phase .. " alt " .. i
+                            phaseLabel = BistooltipL(phase) .. " " .. BistooltipL("alt") .. " " .. i
                         end
 
                         -- Add phase label to paths if not already seen
@@ -166,7 +166,7 @@ local function GetItemSource(itemId)
         for boss, items in pairs(bosses) do
             if table.contains(items, itemId) then
                 local formattedZone = formatInstanceName(zone)
-                source = "|cFFFFFFFFSource:|r |cFF00FF00[" .. formattedZone .. "] - " .. boss .. "|r"
+                source = "|cFFFFFFFF" .. BistooltipL("Source:") .. "|r |cFF00FF00[" .. formattedZone .. "] - " .. boss .. "|r"
                 break
             end
         end
@@ -176,14 +176,11 @@ local function GetItemSource(itemId)
     end
 
     -- If not found in lootTable, fallback to DataStore_Inventory (example usage)
-    if not source then
-        -- Replace with your logic to load DataStore_Inventory and get source
+    if not source and DataStore_Inventory and DataStore_Inventory.GetSource then
         local Instance, Boss = DataStore_Inventory:GetSource(itemId)
         if Instance and Boss then
             local formattedInstance = formatInstanceName(Instance)
-            source = "|cFFFFFFFFSource:|r |cFF00FF00[" .. formattedInstance .. "] - " .. Boss .. "|r"
-        else
-            return nil
+            source = "|cFFFFFFFF" .. BistooltipL("Source:") .. "|r |cFF00FF00[" .. formattedInstance .. "] - " .. Boss .. "|r"
         end
     end
 
@@ -223,7 +220,7 @@ local function OnGameTooltipSetItem(tooltip)
                 if foundPhases then
                     -- Create a single line with icon, class, spec, and found phases
                     local iconString = string.format("|T%s:18|t", icon) -- 18 is the size of the icon
-                    local lineText = string.format("%s %s - %s", iconString, class, spec)
+                    local lineText = string.format("%s %s - %s", iconString, BistooltipL(class), BistooltipL(spec))
                     -- tooltip:AddLine(lineText, 1, 1, 1)
                     tooltip:AddDoubleLine(lineText, foundPhases, 1, 1, 0, 1, 1, 0)
 

@@ -3,7 +3,7 @@
 ## Author: Hellixoid
 ## Author: Dweem
 ## Author: Silver
-## Version: 1.0.0-3.3.5a
+## Version: 1.1.0-3.3.5a
 ## SavedVariables: BisTooltipDB
 ## OptionalDeps: Ace3, DataStore, DataStore_Inventory
 
@@ -20,12 +20,14 @@ Libs\AceConfig-3.0\AceConfig-3.0.xml
 Libs\LibDataBroker\LibDataBroker-1.1.lua
 Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
 
+Localization.lua
 Loot_Sources.lua
 Bistooltip_classes.lua
-#Bistooltip_wowtbc_items.lua
-Bistooltip_wowtbc_bislists.lua
+Bistooltip_classic_bislists.lua
+Bistooltip_tbc_bislists.lua
+Bistooltip_wotlk_bislists.lua
+Bistooltip_wotlk_bislists_t7_t8.lua
 #Bistooltip_wowtbc_items_old.lua
-Bistooltip_wowtbc_bislists_old.lua
 #Bistooltip_wh_items.lua
 #Bistooltip_wh_bislists.lua
 #Bistooltip_wh_items_old.lua

@@ -98,7 +98,7 @@ local function createSpellFrame(spell_id, size)
     -- Retrieve spell info directly using GetSpellInfo
     local name, rank, icon, castTime, minRange, maxRange = GetSpellInfo(spell_id)
     if not name then
-        print("Failed to retrieve spell info for spell ID:", spell_id)
+        print(BistooltipL("Failed to retrieve spell info for spell ID:"), spell_id)
         return spell_frame
     end
 
@@ -161,7 +161,7 @@ end
 
 local function drawItemSlot(slot)
     local f = AceGUI:Create("Label")
-    f:SetText(slot.slot_name)
+    f:SetText(BistooltipL(slot.slot_name))
     f:SetFont("Fonts\\FRIZQT__.TTF", 14, "")
     spec_frame:AddChild(f)
     spec_frame:AddChild(createEnhancementsFrame(slot.enhs))
@@ -188,7 +188,7 @@ end
 
 local function drawTableHeader(frame)
     local f = AceGUI:Create("Label")
-    f:SetText("Slot")
+    f:SetText(BistooltipL("Slot"))
     f:SetFont("Fonts\\FRIZQT__.TTF", 14, "")
     local color = 0.6
     f:SetColor(color, color, color)
@@ -196,7 +196,7 @@ local function drawTableHeader(frame)
     frame:AddChild(AceGUI:Create("Label"))
     for i = 1, 6 do
         f = AceGUI:Create("Label")
-        f:SetText("Top " .. i)
+        f:SetText(BistooltipL("Top") .. " " .. i)
         f:SetColor(color, color, color)
         frame:AddChild(f)
     end
@@ -233,7 +233,7 @@ local function drawSpecData()
     if not spec or not phase then
         return
     end
-    local slots = Bistooltip_bislists[class][spec][phase]
+    local slots = Bistooltip_bislists[class][spec][phase] or {}
     for i, slot in ipairs(slots) do
         drawItemSlot(slot)
     end
@@ -245,8 +245,9 @@ local function buildClassDict()
     end
 
     class_options = {}
+    class_options_to_class = {}
     for ci, class in ipairs(Bistooltip_classes) do
-        local option_name = class.name
+        local option_name = BistooltipL(class.name)
         table.insert(class_options, option_name)
         class_options_to_class[option_name] = {
             name = class.name,
@@ -264,7 +265,7 @@ local function buildSpecsDict(class_i)
     spec_options_to_spec = {}
     local class = Bistooltip_classes[class_i]
     for si, spec in ipairs(class.specs) do
-        local option_name = "|T" .. Bistooltip_spec_icons[class.name][spec] .. ":14|t " .. spec
+        local option_name = "|T" .. Bistooltip_spec_icons[class.name][spec] .. ":14|t " .. BistooltipL(spec)
         table.insert(spec_options, option_name)
         spec_options_to_spec[option_name] = spec
     end
@@ -328,7 +329,7 @@ local function drawDropdowns()
     end)
 
     classDropdown:SetList(class_options)
-    phaseDropDown:SetList(Bistooltip_phases)
+    phaseDropDown:SetList(BistooltipLocalizedList(Bistooltip_phases))
 
     dropDownGroup:AddChild(classDropdown)
     dropDownGroup:AddChild(specDropdown)
@@ -391,7 +392,7 @@ function BistooltipAddon:reloadData()
     phase = Bistooltip_phases[phase_index]
 
     if main_frame then
-        phaseDropDown:SetList(Bistooltip_phases)
+        phaseDropDown:SetList(BistooltipLocalizedList(Bistooltip_phases))
         classDropdown:SetList(class_options)
         specDropdown:SetList(spec_options)
 
@@ -411,9 +412,9 @@ function BistooltipAddon:OpenDiscordLink()
 end
 
 StaticPopupDialogs["DISCORD_LINK_DIALOG"] = {
-    text = "Join our Discord",
-    button1 = "Copy Link",
-    button2 = "Close",
+    text = BistooltipL("Join our Discord"),
+    button1 = BistooltipL("Copy Link"),
+    button2 = BistooltipL("Close"),
     OnShow = function(self)
         self.editBox:SetText("https://discord.gg/Xk8BKqSapd")
         self.editBox:SetFocus()
@@ -486,7 +487,7 @@ function BistooltipAddon:createMainFrame()
 
     -- Create the reload button
     local reloadButton = AceGUI:Create("Button")
-    reloadButton:SetText("Reload Data")
+    reloadButton:SetText(BistooltipL("Reload Data"))
     reloadButton:SetWidth(120) -- Set a reasonable width for the button
     reloadButton:SetCallback("OnClick", function()
         BistooltipAddon:reloadData()
@@ -497,7 +498,7 @@ function BistooltipAddon:createMainFrame()
 
     -- Create the Discord button
     local discordButton = AceGUI:Create("Button")
-    discordButton:SetText("Join our Discord")
+    discordButton:SetText(BistooltipL("Join our Discord"))
     discordButton:SetWidth(140)
     discordButton:SetCallback("OnClick", function()
         BistooltipAddon:OpenDiscordLink()
@@ -506,7 +507,7 @@ function BistooltipAddon:createMainFrame()
 
     -- Create the note label
     local noteLabel = AceGUI:Create("Label")
-    noteLabel:SetText("Sometimes servers don't allow to query too many items so keep reloading and reopening the addon.")
+    noteLabel:SetText(BistooltipL("Sometimes servers don't allow to query too many items so keep reloading and reopening the addon."))
     noteLabel:SetWidth(250) -- Adjust width to fit the note text
 
     -- Set font size and font type

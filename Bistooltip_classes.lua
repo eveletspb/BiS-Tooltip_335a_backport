@@ -31,12 +31,14 @@ Bistooltip_spec_icons = {
     },
     ["Hunter"] = {
         ["classIcon"] = "Interface\\Icons\\Achievement_Hunter_ClassIcon",
+        ["DPS"] = "Interface\\Icons\\Ability_Marksmanship",
         ["Beast mastery"] = "Interface\\Icons\\Ability_Hunter_BeastTaming",
         ["Marksmanship"] = "Interface\\Icons\\Ability_Marksmanship",
         ["Survival"] = "Interface\\Icons\\Ability_Hunter_SurvivalInstincts"
     },
     ["Mage"] = {
         ["classIcon"] = "Interface\\Icons\\Achievement_Mage_ClassIcon",
+        ["DPS"] = "Interface\\Icons\\Spell_Fire_FireBolt02",
         ["Arcane"] = "Interface\\Icons\\Spell_Holy_MagicalSentry",
         ["Fire"] = "Interface\\Icons\\Spell_Fire_FireBolt02",
         ["Fire FFB"] = "Interface\\Icons\\Spell_Fire_FlameBolt",
@@ -56,6 +58,9 @@ Bistooltip_spec_icons = {
     },
     ["Rogue"] = {
         ["classIcon"] = "Interface\\Icons\\Achievement_Rogue_ClassIcon",
+        ["Dagger"] = "Interface\\Icons\\Ability_BackStab",
+        ["Sword"] = "Interface\\Icons\\Ability_Rogue_SliceDice",
+        ["DPS"] = "Interface\\Icons\\Ability_BackStab",
         ["Assassination"] = "Interface\\Icons\\Ability_Rogue_Eviscerate",
         ["Combat"] = "Interface\\Icons\\Ability_BackStab",
         ["Subtlety"] = "Interface\\Icons\\Ability_Ambush"
@@ -68,6 +73,7 @@ Bistooltip_spec_icons = {
     },
     ["Warlock"] = {
         ["classIcon"] = "Interface\\Icons\\Achievement_Warlock_ClassIcon",
+        ["DPS"] = "Interface\\Icons\\Spell_Shadow_RainOfFire",
         ["Affliction"] = "Interface\\Icons\\Spell_Shadow_DeathCoil",
         ["Demonology"] = "Interface\\Icons\\Spell_Shadow_Metamorphosis",
         ["Destruction"] = "Interface\\Icons\\Spell_Shadow_RainOfFire",
