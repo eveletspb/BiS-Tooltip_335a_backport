@@ -166,8 +166,10 @@ local function drawItemSlot(slot)
     spec_frame:AddChild(f)
     spec_frame:AddChild(createEnhancementsFrame(slot.enhs))
 
+    local item_count = 0
     for i, original_item_id in ipairs(slot) do
         local item_id = original_item_id
+        item_count = item_count + 1
 
         -- Check if Bistooltip_horde_to_ali is defined and use it for translation if available
         if isHorde and Bistooltip_horde_to_ali then
@@ -183,6 +185,13 @@ local function drawItemSlot(slot)
         else
             spec_frame:AddChild(createItemFrame(item_id, 40))
         end
+    end
+
+    -- The table always has six item columns. Add empty widgets when a data
+    -- source provides fewer alternatives, otherwise the next slot shifts
+    -- into the remaining cells of the current row.
+    for i = item_count + 1, 6 do
+        spec_frame:AddChild(createItemFrame(-1, 40))
     end
 end
 
