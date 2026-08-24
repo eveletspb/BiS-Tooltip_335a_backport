@@ -184,6 +184,11 @@ local function GetItemSource(itemId)
         end
     end
 
+    if not source and questSourceTable and questSourceTable[itemId] then
+        local questSource = questSourceTable[itemId]
+        source = "|cFFFFFFFF" .. BistooltipL("Source:") .. "|r |cFF00FF00[" .. questSource.source .. "] - " .. questSource.quest .. "|r"
+    end
+
     return source
 end
 
@@ -213,8 +218,13 @@ local function OnGameTooltipSetItem(tooltip)
         for spec, icon in pairs(specs) do
             -- Skip the 'classIcon' entry
             if spec ~= "classIcon" then
-                -- Search for the item ID in the current class and spec
-                local foundPhases = searchIDInBislistsClassSpec(Bistooltip_bislists, itemId, class, spec)
+                -- The item tooltip is built separately from the regular BIS
+                -- list rendering, so apply the same spec filter here too.
+                local foundPhases
+                if not specFiltered(class, spec) then
+                    -- Search for the item ID in the current class and spec
+                    foundPhases = searchIDInBislistsClassSpec(Bistooltip_bislists, itemId, class, spec)
+                end
 
                 -- Only proceed if search function returns a non-nil value
                 if foundPhases then

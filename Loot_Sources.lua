@@ -800,3 +800,11 @@ lootTable = {
     -- },
 
 }
+
+-- Quest reward sources that are not provided by the loot tables.
+questSourceTable = {
+    [12952] = {
+        source = "Quest Reward",
+        quest = "In Dreams"
+    }
+}
