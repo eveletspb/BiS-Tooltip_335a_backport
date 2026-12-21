@@ -3162,89 +3162,3368 @@ Bistooltip_wotlk_bislists["Warrior"]["Protection"]["T10.5"][13] = { ["slot_name"
 Bistooltip_wotlk_bislists["Warrior"]["Protection"]["T10.5"][14] = { ["slot_name"] = "Off hand", bis = 1, enhs = { [1] = { enchant = 44936, gems = {40130} } }, [1] = 50729, [2] = 50065, [3] = 50794, [4] = 47421, [5] = 48055, [6] = 47260 }
 Bistooltip_wotlk_bislists["Warrior"]["Protection"]["T10.5"][15] = { ["slot_name"] = "Relic", bis = 1, enhs = { [1] = { gems = {40119} } }, [1] = 51834, [2] = 50444, [3] = 50733, [4] = 51940, [5] = 51880, [6] = 47660 }
 
-Bistooltip_enhancement_names = Bistooltip_enhancement_names or {}
-Bistooltip_enhancement_names[34207] = "Glove Reinforcements"
-Bistooltip_enhancement_names[38373] = "Frosthide Leg Armor"
-Bistooltip_enhancement_names[38374] = "Icescale Leg Armor"
-Bistooltip_enhancement_names[39996] = "Bold Scarlet Ruby"
-Bistooltip_enhancement_names[39997] = "Delicate Scarlet Ruby"
-Bistooltip_enhancement_names[39998] = "Runed Scarlet Ruby"
-Bistooltip_enhancement_names[39999] = "Bright Scarlet Ruby"
-Bistooltip_enhancement_names[40002] = "Fractured Scarlet Ruby"
-Bistooltip_enhancement_names[40003] = "Precise Scarlet Ruby"
-Bistooltip_enhancement_names[40008] = "Solid Sky Sapphire"
-Bistooltip_enhancement_names[40012] = "Brilliant Autumn's Glow"
-Bistooltip_enhancement_names[40014] = "Rigid Autumn's Glow"
-Bistooltip_enhancement_names[40017] = "Quick Autumn's Glow"
-Bistooltip_enhancement_names[40022] = "Sovereign Twilight Opal"
-Bistooltip_enhancement_names[40023] = "Shifting Twilight Opal"
-Bistooltip_enhancement_names[40026] = "Purified Twilight Opal"
-Bistooltip_enhancement_names[40027] = "Royal Twilight Opal"
-Bistooltip_enhancement_names[40034] = "Guardian's Twilight Opal"
-Bistooltip_enhancement_names[40037] = "Inscribed Monarch Topaz"
-Bistooltip_enhancement_names[40038] = "Etched Monarch Topaz"
-Bistooltip_enhancement_names[40041] = "Fierce Monarch Topaz"
-Bistooltip_enhancement_names[40043] = "Deadly Monarch Topaz"
-Bistooltip_enhancement_names[40044] = "Glinting Monarch Topaz"
-Bistooltip_enhancement_names[40047] = "Luminous Monarch Topaz"
-Bistooltip_enhancement_names[40048] = "Potent Monarch Topaz"
-Bistooltip_enhancement_names[40049] = "Veiled Monarch Topaz"
-Bistooltip_enhancement_names[40051] = "Reckless Monarch Topaz"
-Bistooltip_enhancement_names[40052] = "Wicked Monarch Topaz"
-Bistooltip_enhancement_names[40053] = "Pristine Monarch Topaz"
-Bistooltip_enhancement_names[40055] = "Stark Monarch Topaz"
-Bistooltip_enhancement_names[40088] = "Vivid Forest Emerald"
-Bistooltip_enhancement_names[40089] = "Enduring Forest Emerald"
-Bistooltip_enhancement_names[40094] = "Dazzling Forest Emerald"
-Bistooltip_enhancement_names[40099] = "Shining Forest Emerald"
-Bistooltip_enhancement_names[40100] = "Lambent Forest Emerald"
-Bistooltip_enhancement_names[40104] = "Intricate Forest Emerald"
-Bistooltip_enhancement_names[40105] = "Energized Forest Emerald"
-Bistooltip_enhancement_names[40111] = "Bold Cardinal Ruby"
-Bistooltip_enhancement_names[40112] = "Delicate Cardinal Ruby"
-Bistooltip_enhancement_names[40113] = "Runed Cardinal Ruby"
-Bistooltip_enhancement_names[40114] = "Bright Cardinal Ruby"
-Bistooltip_enhancement_names[40117] = "Fractured Cardinal Ruby"
-Bistooltip_enhancement_names[40118] = "Precise Cardinal Ruby"
-Bistooltip_enhancement_names[40119] = "Solid Majestic Zircon"
-Bistooltip_enhancement_names[40123] = "Brilliant King's Amber"
-Bistooltip_enhancement_names[40125] = "Rigid King's Amber"
-Bistooltip_enhancement_names[40128] = "Quick King's Amber"
-Bistooltip_enhancement_names[40129] = "Sovereign Dreadstone"
-Bistooltip_enhancement_names[40130] = "Shifting Dreadstone"
-Bistooltip_enhancement_names[40133] = "Purified Dreadstone"
-Bistooltip_enhancement_names[40134] = "Royal Dreadstone"
-Bistooltip_enhancement_names[40141] = "Guardian's Dreadstone"
-Bistooltip_enhancement_names[40142] = "Inscribed Ametrine"
-Bistooltip_enhancement_names[40143] = "Etched Ametrine"
-Bistooltip_enhancement_names[40146] = "Fierce Ametrine"
-Bistooltip_enhancement_names[40147] = "Deadly Ametrine"
-Bistooltip_enhancement_names[40148] = "Glinting Ametrine"
-Bistooltip_enhancement_names[40151] = "Luminous Ametrine"
-Bistooltip_enhancement_names[40152] = "Potent Ametrine"
-Bistooltip_enhancement_names[40153] = "Veiled Ametrine"
-Bistooltip_enhancement_names[40155] = "Reckless Ametrine"
-Bistooltip_enhancement_names[40156] = "Wicked Ametrine"
-Bistooltip_enhancement_names[40159] = "Stark Ametrine"
-Bistooltip_enhancement_names[40162] = "Accurate Ametrine"
-Bistooltip_enhancement_names[40166] = "Vivid Eye of Zul"
-Bistooltip_enhancement_names[40175] = "Dazzling Eye of Zul"
-Bistooltip_enhancement_names[40179] = "Energized Eye of Zul"
-Bistooltip_enhancement_names[41167] = "Heartseeker Scope"
-Bistooltip_enhancement_names[41285] = "Chaotic Skyflare Diamond"
-Bistooltip_enhancement_names[41380] = "Austered Earthsiege Diamond"
-Bistooltip_enhancement_names[41398] = "Relentless Earthsiege Diamond"
-Bistooltip_enhancement_names[41401] = "Insightful Earthsiege Diamond"
-Bistooltip_enhancement_names[41602] = "Brilliant Spellthread"
-Bistooltip_enhancement_names[41604] = "Sapphire Spellthread"
-Bistooltip_enhancement_names[42702] = "Enchanted Tear"
-Bistooltip_enhancement_names[44133] = "Greater Inscription of the Axe"
-Bistooltip_enhancement_names[44134] = "Greater Inscription of the Crag"
-Bistooltip_enhancement_names[44135] = "Greater Inscription of the Storm"
-Bistooltip_enhancement_names[44149] = "Arcanum of Torment"
-Bistooltip_enhancement_names[44150] = "Arcanum of the Stalwart Protector"
-Bistooltip_enhancement_names[44152] = "Arcanum of Blissful Mending"
-Bistooltip_enhancement_names[44159] = "Arcanum of Burning Mysteries"
-Bistooltip_enhancement_names[44936] = "Titanium Plating"
-Bistooltip_enhancement_names[44957] = "Greater Inscription of the Gladiator"
-Bistooltip_enhancement_names[49110] = "Nightmare Tear"
+Bistooltip_items = Bistooltip_items or {}
+local ru = GetLocale() == "ruRU"
+Bistooltip_items[25643] = { name = ru and "Омолаживающая брошь Гарольда" or "Harold's Rejuvenating Broach", icon = "INV_Relics_IdolofRejuvenation" }
+Bistooltip_items[28523] = { name = ru and "Тотем целительных ливней" or "Totem of Healing Rains", icon = "Spell_Nature_GiftoftheWaterSpirit" }
+Bistooltip_items[28795] = { name = ru and "Поручи клана Камнерогов" or "Bladespire Warbands", icon = "INV_Bracer_15" }
+Bistooltip_items[28823] = { name = ru and "Глаз Груула" or "Eye of Gruul", icon = "Spell_Shadow_UnholyFrenzy" }
+Bistooltip_items[30032] = { name = ru and "Красный пояс битвы" or "Red Belt of Battle", icon = "INV_Belt_13" }
+Bistooltip_items[30063] = { name = ru and "Манускрипт абсолютной правды" or "Libram of Absolute Truth", icon = "INV_Relics_LibramofTruth" }
+Bistooltip_items[30872] = { name = ru and "Хроника Темных Тайн" or "Chronicle of Dark Secrets", icon = "INV_Offhand_Hyjal_D_01" }
+Bistooltip_items[31014] = { name = ru and "Наголовник Небокрушителя" or "Skyshatter Headguard", icon = "INV_Helmet_97" }
+Bistooltip_items[31023] = { name = ru and "Мантия Небокрушителя" or "Skyshatter Mantle", icon = "INV_Shoulder_61" }
+Bistooltip_items[32235] = { name = ru and "Проклятое видение Саргераса" or "Cursed Vision of Sargeras", icon = "INV_Misc_Bandana_03" }
+Bistooltip_items[32345] = { name = ru and "Жуткие сапоги Легиона" or "Dreadboots of the Legion", icon = "INV_Boots_Plate_02" }
+Bistooltip_items[32373] = { name = ru and "Шлем сокрушителя иллидари" or "Helm of the Illidari Shatterer", icon = "INV_Helmet_98" }
+Bistooltip_items[32387] = { name = ru and "Идол Богини Воронов" or "Idol of the Raven Goddess", icon = "INV-Mount_Raven_54" }
+Bistooltip_items[32483] = { name = ru and "Череп Гул'дана" or "The Skull of Gul'dan", icon = "INV_Misc_Bone_ElfSkull_01" }
+Bistooltip_items[32837] = { name = ru and "Боевой клинок Аззинота" or "Warglaive of Azzinoth", icon = "INV_Weapon_Glave_01" }
+Bistooltip_items[32838] = { name = ru and "Боевой клинок Аззинота" or "Warglaive of Azzinoth", icon = "INV_Weapon_Glave_01" }
+Bistooltip_items[33281] = { name = ru and "Брошь милости природы" or "Brooch of Nature's Mercy", icon = "INV_Jewelry_Necklace_AhnQiraj_03" }
+Bistooltip_items[33502] = { name = ru and "Манускрипт лечения" or "Libram of Mending", icon = "INV_Relics_LibramofTruth" }
+Bistooltip_items[33507] = { name = ru and "Тотем Камнеломов" or "Stonebreaker's Totem", icon = "Spell_Nature_Earthquake" }
+Bistooltip_items[33508] = { name = ru and "Идол Расцветающей Жизни" or "Idol of Budding Life", icon = "Spell_Nature_ProtectionformNature" }
+Bistooltip_items[33509] = { name = ru and "Идол ужаса" or "Idol of Terror", icon = "Ability_Druid_DemoralizingRoar" }
+Bistooltip_items[34180] = { name = ru and "Ножные латы ярости Скверны" or "Felfury Legplates", icon = "INV_Pants_Plate_24" }
+Bistooltip_items[34181] = { name = ru and "Поножи бедствия" or "Leggings of Calamity", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[34186] = { name = ru and "Клепаные кольчужные поножи яростной бури" or "Chain Links of the Tumultuous Storm", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[34188] = { name = ru and "Поножи вечной ночи" or "Leggings of the Immortal Night", icon = "INV_PANTS_LEATHER_27" }
+Bistooltip_items[34195] = { name = ru and "Наплечные пластины горячности" or "Shoulderpads of Vehemence", icon = "INV_Shoulder_88" }
+Bistooltip_items[34202] = { name = ru and "Наплечная накидка изумления" or "Shawl of Wonderment", icon = "INV_Shoulder_96" }
+Bistooltip_items[34207] = { name = ru and "Упрочнения для перчаток" or "Glove Reinforcements", icon = "INV_Misc_ArmorKit_08" }
+Bistooltip_items[34209] = { name = ru and "Наплеч освоения" or "Spaulders of Reclamation", icon = "INV_Shoulder_88" }
+Bistooltip_items[34210] = { name = ru and "Амикт созывающего" or "Amice of the Convoker", icon = "INV_Shoulder_96" }
+Bistooltip_items[34211] = { name = ru and "Куртка основного инстинкта" or "Harness of Carnal Instinct", icon = "INV_Chest_Leather_14" }
+Bistooltip_items[34213] = { name = ru and "Кольцо твердой решимости" or "Ring of Hardened Resolve", icon = "INV_Jewelry_Ring_72" }
+Bistooltip_items[34215] = { name = ru and "Нагрудный доспех безрассудной ярости" or "Warharness of Reckless Fury", icon = "INV_Chest_Plate20" }
+Bistooltip_items[34233] = { name = ru and "Одеяния неверного света" or "Robes of Faltered Light", icon = "INV_Chest_Cloth_32" }
+Bistooltip_items[34240] = { name = ru and "Рукавицы душевного умиротворения" or "Gauntlets of the Soothed Soul", icon = "INV_Gauntlets_20" }
+Bistooltip_items[34241] = { name = ru and "Плащ смертного греха" or "Cloak of Unforgivable Sin", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[34242] = { name = ru and "Потрепанная накидка Антонидаса" or "Tattered Cape of Antonidas", icon = "INV_Misc_Cape_20" }
+Bistooltip_items[34243] = { name = ru and "Шлем обжигающей праведности" or "Helm of Burning Righteousness", icon = "INV_Helmet_25" }
+Bistooltip_items[34244] = { name = ru and "Маска Двуличия" or "Duplicitous Guise", icon = "INV_Helmet_126" }
+Bistooltip_items[34332] = { name = ru and "Клобук Гул'дана" or "Cowl of Gul'dan", icon = "INV_Helmet128" }
+Bistooltip_items[34333] = { name = ru and "Капюшон Аллерии" or "Coif of Alleria", icon = "INV_Helmet128" }
+Bistooltip_items[34335] = { name = ru and "Молот посвящения" or "Hammer of Sanctification", icon = "INV_Mace_72" }
+Bistooltip_items[34339] = { name = ru and "Клобук чистейшего света" or "Cowl of Light's Purity", icon = "INV_Helmet_132" }
+Bistooltip_items[34340] = { name = ru and "Бармица Темного кудесника" or "Dark Conjuror's Collar", icon = "INV_Helmet_132" }
+Bistooltip_items[34341] = { name = ru and "Боевые захваты Приграничья" or "Borderland Paingrips", icon = "INV_GAUNTLETS_65" }
+Bistooltip_items[34342] = { name = ru and "Боевые рукавицы рассвета" or "Handguards of the Dawn", icon = "INV_Gauntlets_16" }
+Bistooltip_items[34343] = { name = ru and "Кольчужные рукавицы кель'таласского следопыта" or "Thalassian Ranger Gauntlets", icon = "INV_Gauntlets_51" }
+Bistooltip_items[34344] = { name = ru and "Боевые рукавицы оскверненных миров" or "Handguards of Defiled Worlds", icon = "INV_Gauntlets_15" }
+Bistooltip_items[34346] = { name = ru and "Длань Отмщения" or "Mounting Vengeance", icon = "INV_Weapon_Hand_13" }
+Bistooltip_items[34347] = { name = ru and "Жезл демонической души" or "Wand of the Demonsoul", icon = "INV_Wand_25" }
+Bistooltip_items[34348] = { name = ru and "Жезл очищающего света" or "Wand of Cleansing Light", icon = "INV_Wand_24" }
+Bistooltip_items[34350] = { name = ru and "Рукавицы предков Призрачной Луны" or "Gauntlets of the Ancient Shadowmoon", icon = "INV_Gauntlets_41" }
+Bistooltip_items[34352] = { name = ru and "Захваты пограничной крепости" or "Borderland Fortress Grips", icon = "INV_Gauntlets_68" }
+Bistooltip_items[34370] = { name = ru and "Перчатки вечного сумрака" or "Gloves of Immortal Dusk", icon = "INV_Gauntlets_28" }
+Bistooltip_items[34378] = { name = ru and "Кулачные перчатки из закаленного кория" or "Hard Khorium Battlefists", icon = "INV_Gauntlets_62" }
+Bistooltip_items[34381] = { name = ru and "Ножные латы силы Скверны" or "Felstrength Legplates", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[34385] = { name = ru and "Поножи бессмертного зверя" or "Leggings of the Immortal Beast", icon = "INV_Pants_Leather_23" }
+Bistooltip_items[34386] = { name = ru and "Кюлоты разгорающейся вражды" or "Pantaloons of Growing Strife", icon = "INV_Pants_Cloth_14" }
+Bistooltip_items[34388] = { name = ru and "Наплечье боевого исступления" or "Pauldrons of Berserking", icon = "INV_SHOULDER_89" }
+Bistooltip_items[34389] = { name = ru and "Наплеч кель'таласского защитника" or "Spaulders of the Thalassian Defender", icon = "INV_SHOULDER_89" }
+Bistooltip_items[34390] = { name = ru and "Эполеты внезапности" or "Erupting Epaulets", icon = "INV_Shoulder_90" }
+Bistooltip_items[34392] = { name = ru and "Наплечные пластины демонова зуба" or "Demontooth Shoulderpads", icon = "INV_Shoulder_88" }
+Bistooltip_items[34394] = { name = ru and "Кираса отвращения к боли" or "Breastplate of Agony's Aversion", icon = "INV_Chest_Plate20" }
+Bistooltip_items[34396] = { name = ru and "Облачения опасного побережья" or "Garments of Crashing Shores", icon = "INV_Chest_Chain_11" }
+Bistooltip_items[34397] = { name = ru and "Лезвийный мундир Хаоса" or "Bladed Chaos Tunic", icon = "INV_CHEST_LEATHER_16" }
+Bistooltip_items[34398] = { name = ru and "Идеальный мундир Элуны" or "Utopian Tunic of Elune", icon = "INV_Chest_Leather_14" }
+Bistooltip_items[34399] = { name = ru and "Одеяния глубокой ненависти" or "Robes of Ghostly Hatred", icon = "INV_Chest_Cloth_25" }
+Bistooltip_items[34400] = { name = ru and "Корона Датремара" or "Crown of Dath'Remar", icon = "INV_Helmet_08" }
+Bistooltip_items[34401] = { name = ru and "Шлем твердости Утера" or "Helm of Uther's Resolve", icon = "INV_Helmet_25" }
+Bistooltip_items[34404] = { name = ru and "Маска яростного охотника" or "Mask of the Fury Hunter", icon = "INV_Helmet_126" }
+Bistooltip_items[34406] = { name = ru and "Перчатки могущества Тири" or "Gloves of Tyri's Power", icon = "INV_Gauntlets_16" }
+Bistooltip_items[34408] = { name = ru and "Перчатки лесного скитальца" or "Gloves of the Forest Drifter", icon = "INV_Gauntlets_51" }
+Bistooltip_items[34427] = { name = ru and "Почерневшая лента наару" or "Blackened Naaru Sliver", icon = "INV_Jewelry_Talisman_16" }
+Bistooltip_items[34431] = { name = ru and "Поручи Светоносного" or "Lightbringer Bands", icon = "INV_Bracer_15" }
+Bistooltip_items[34434] = { name = ru and "Наручи отпущения грехов" or "Bracers of Absolution", icon = "INV_Bracer_10" }
+Bistooltip_items[34435] = { name = ru and "Манжеты отпущения грехов" or "Cuffs of Absolution", icon = "INV_Bracer_10" }
+Bistooltip_items[34436] = { name = ru and "Наручи пагубы" or "Bracers of the Malefic", icon = "INV_Bracer_12" }
+Bistooltip_items[34437] = { name = ru and "Поручи Небокрушителя" or "Skyshatter Bands", icon = "INV_Bracer_02" }
+Bistooltip_items[34438] = { name = ru and "Наручи Небокрушителя" or "Skyshatter Bracers", icon = "INV_Bracer_02" }
+Bistooltip_items[34439] = { name = ru and "Нарукавники Небокрушителя" or "Skyshatter Wristguards", icon = "INV_Bracer_02" }
+Bistooltip_items[34441] = { name = ru and "Наручи натиска" or "Onslaught Bracers", icon = "INV_Bracer_15" }
+Bistooltip_items[34442] = { name = ru and "Нарукавники натиска" or "Onslaught Wristguards", icon = "INV_Bracer_17" }
+Bistooltip_items[34444] = { name = ru and "Нарукавники Громового Сердца" or "Thunderheart Wristguards", icon = "INV_Bracer_09" }
+Bistooltip_items[34445] = { name = ru and "Наручи громового сердца" or "Thunderheart Bracers", icon = "INV_Bracer_08" }
+Bistooltip_items[34446] = { name = ru and "Поручи Громового Сердца" or "Thunderheart Bands", icon = "INV_Bracer_08" }
+Bistooltip_items[34447] = { name = ru and "Наручи урагана" or "Bracers of the Tempest", icon = "INV_Bracer_12" }
+Bistooltip_items[34448] = { name = ru and "Наручи убийцы" or "Slayer's Bracers", icon = "INV_Bracer_09" }
+Bistooltip_items[34527] = { name = ru and "Пояс отпущения грехов" or "Belt of Absolution", icon = "INV_Belt_07" }
+Bistooltip_items[34528] = { name = ru and "Шнурованный ремень отпущения грехов" or "Cord of Absolution", icon = "INV_Belt_07" }
+Bistooltip_items[34541] = { name = ru and "Пояс пагубы" or "Belt of the Malefic", icon = "INV_Belt_07" }
+Bistooltip_items[34547] = { name = ru and "Воинский пояс натиска" or "Onslaught Waistguard", icon = "INV_Belt_33" }
+Bistooltip_items[34549] = { name = ru and "Пояс охотника на гроннов" or "Gronnstalker's Belt", icon = "INV_Belt_14" }
+Bistooltip_items[34557] = { name = ru and "Пояс урагана" or "Belt of the Tempest", icon = "INV_Belt_07" }
+Bistooltip_items[34558] = { name = ru and "Пояс убийцы" or "Slayer's Belt", icon = "INV_Belt_26" }
+Bistooltip_items[34563] = { name = ru and "Ботфорты отпущения грехов" or "Treads of Absolution", icon = "INV_Boots_Cloth_07" }
+Bistooltip_items[34564] = { name = ru and "Сапоги пагубы" or "Boots of the Malefic", icon = "INV_Boots_Cloth_17" }
+Bistooltip_items[34565] = { name = ru and "Сапоги Небокрушителя" or "Skyshatter Boots", icon = "INV_Boots_Chain_08" }
+Bistooltip_items[34566] = { name = ru and "Ботфорты Небокрушителя" or "Skyshatter Treads", icon = "INV_Boots_Chain_08" }
+Bistooltip_items[34569] = { name = ru and "Кованые сапоги натиска" or "Onslaught Treads", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[34570] = { name = ru and "Сапоги охотника на гроннов" or "Gronnstalker's Boots", icon = "INV_Boots_Chain_08" }
+Bistooltip_items[34574] = { name = ru and "Сапоги урагана" or "Boots of the Tempest", icon = "INV_Boots_Cloth_16" }
+Bistooltip_items[34575] = { name = ru and "Сапоги убийцы" or "Slayer's Boots", icon = "INV_Boots_Cloth_02" }
+Bistooltip_items[35591] = { name = ru and "Наплечные щитки ледяного тролля" or "Shoulderguards of the Ice Troll", icon = "INV_Shoulder_78" }
+Bistooltip_items[35616] = { name = ru and "Наплеч со споровыми усиками" or "Spored Tendrils Spaulders", icon = "INV_Shoulder_95" }
+Bistooltip_items[35617] = { name = ru and "Жезл сверкающей чешуи" or "Wand of Shimmering Scales", icon = "INV_Wand_18" }
+Bistooltip_items[35636] = { name = ru and "Эгида Тарон'жа" or "Tharon'ja's Aegis", icon = "INV_Shield_51" }
+Bistooltip_items[35642] = { name = ru and "Щит Бунта" or "Riot Shield", icon = "INV_Shield_50" }
+Bistooltip_items[35651] = { name = ru and "Латные когти дракона" or "Plate Claws of the Dragon", icon = "INV_Gauntlets_01" }
+Bistooltip_items[35680] = { name = ru and "Амулет желаний" or "Amulet of Wills", icon = "INV_Jewelry_Necklace_41" }
+Bistooltip_items[35681] = { name = ru and "Клинок неумолимости" or "Unrelenting Blade", icon = "INV_Weapon_Shortblade_69" }
+Bistooltip_items[36944] = { name = ru and "Клинок жизни Белгаристраза" or "Lifeblade of Belgaristrasz", icon = "INV_Weapon_Shortblade_72" }
+Bistooltip_items[36945] = { name = ru and "Сновидческие манжеты Вердисы" or "Verdisa's Cuffs of Dreaming", icon = "INV_Bracer_08" }
+Bistooltip_items[36947] = { name = ru and "Кожух стержня центрифуги" or "Centrifuge Core Cloak", icon = "INV_Misc_Cape_20" }
+Bistooltip_items[36950] = { name = ru and "Кираса командира звена" or "Wing Commander's Breastplate", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[36951] = { name = ru and "Боевые рукавицы отступления" or "Sidestepping Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[36952] = { name = ru and "Ремень неясности" or "Girdle of Obscuring", icon = "INV_Belt_33" }
+Bistooltip_items[36954] = { name = ru and "Туфли кудесника" or "The Conjurer's Slippers", icon = "INV_Boots_Cloth_18" }
+Bistooltip_items[36961] = { name = ru and "Великое драконье кольцо" or "Dragonflight Great-Ring", icon = "INV_Jewelry_Ring_40" }
+Bistooltip_items[36969] = { name = ru and "Латный шлем хранителя энергии" or "Helm of the Ley-Guardian", icon = "INV_Helmet_130" }
+Bistooltip_items[36971] = { name = ru and "Кольчужный шлем Западной расселины" or "Headguard of Westrift", icon = "INV_Helmet_104" }
+Bistooltip_items[36972] = { name = ru and "Фолиант магических феноменов" or "Tome of Arcane Phenomena", icon = "INV_Misc_Book_07" }
+Bistooltip_items[36983] = { name = ru and "Накидка клубящегося пара" or "Cape of Seething Steam", icon = "INV_Misc_Cape_20" }
+Bistooltip_items[36984] = { name = ru and "Изогнутый вечностью клинок" or "Eternally Folded Blade", icon = "INV_Sword_91" }
+Bistooltip_items[36988] = { name = ru and "Спиральный амулет хаоса" or "Chaotic Spiral Amulet", icon = "INV_Jewelry_Necklace_31" }
+Bistooltip_items[36989] = { name = ru and "Древний измерительный жезл" or "Ancient Measuring Rod", icon = "INV_Torch_Unlit" }
+Bistooltip_items[36993] = { name = ru and "Печать Пантеона" or "Seal of the Pantheon", icon = "INV_Misc_ArmorKit_08" }
+Bistooltip_items[37037] = { name = ru and "Ритуальный нож" or "Ritualistic Athame", icon = "INV_WEAPON_SHORTBLADE_71" }
+Bistooltip_items[37038] = { name = ru and "Жаркий поджигатель" or "Brazier Igniter", icon = "INV_Wand_17" }
+Bistooltip_items[37040] = { name = ru and "Окровавленные оковы Свалы" or "Svala's Bloodied Shackles", icon = "INV_Bracer_07" }
+Bistooltip_items[37043] = { name = ru and "Рвано-клепанные рукавицы" or "Tear-Linked Gauntlets", icon = "INV_Gauntlets_15" }
+Bistooltip_items[37051] = { name = ru and "Печать Валгарда" or "Seal of Valgarde", icon = "INV_Staff_24" }
+Bistooltip_items[37052] = { name = ru and "Восстановленная броня" or "Reanimated Armor", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[37053] = { name = ru and "Амулет избегания ударов" or "Amulet of Deflected Blows", icon = "INV_Jewelry_Necklace_14" }
+Bistooltip_items[37057] = { name = ru and "Мундир наездника на драконе" or "Drake Rider's Tunic", icon = "INV_Chest_Leather_08" }
+Bistooltip_items[37060] = { name = ru and "Изукрашенный меч для коронации" or "Jeweled Coronation Sword", icon = "INV_Sword_91" }
+Bistooltip_items[37061] = { name = ru and "Рыцарский щит Тора" or "Tor's Crest", icon = "INV_Shield_51" }
+Bistooltip_items[37081] = { name = ru and "Резак Мясного Крюка" or "Meathook's Slicer", icon = "INV_Sword_99" }
+Bistooltip_items[37082] = { name = ru and "Башмаки бойни" or "Slaughterhouse Sabatons", icon = "INV_Boots_Plate_09" }
+Bistooltip_items[37084] = { name = ru and "Воздушный плащ властности" or "Flowing Cloak of Command", icon = "INV_Misc_Cape_21" }
+Bistooltip_items[37086] = { name = ru and "Фолиант Салрамма" or "Tome of Salramm", icon = "INV_Misc_Book_11" }
+Bistooltip_items[37088] = { name = ru and "Шипастый металлический пояс" or "Spiked Metal Cilice", icon = "INV_Belt_23" }
+Bistooltip_items[37096] = { name = ru and "Ожерелье хронолорда" or "Necklace of the Chrono-Lord", icon = "INV_Jewelry_Necklace_17" }
+Bistooltip_items[37107] = { name = ru and "Щит Лики" or "Leeka's Shield", icon = "INV_Shield_49" }
+Bistooltip_items[37111] = { name = ru and "Резервуар для душ" or "Soul Preserver", icon = "INV_Misc_Orb_03" }
+Bistooltip_items[37115] = { name = ru and "Полевое наплечье рыцаря" or "Crusader's Square Pauldrons", icon = "INV_Shoulder_92" }
+Bistooltip_items[37117] = { name = ru and "Полевые наручи короля" or "King's Square Bracers", icon = "INV_Bracer_07" }
+Bistooltip_items[37134] = { name = ru and "Дневник Телестры" or "Telestra's Journal", icon = "INV_Misc_Book_06" }
+Bistooltip_items[37135] = { name = ru and "Шлем магического отражения" or "Arcane-Shielded Helm", icon = "INV_Helmet_130" }
+Bistooltip_items[37139] = { name = ru and "Наплеч беззаботного вора" or "Spaulders of the Careless Thief", icon = "INV_Shoulder_78" }
+Bistooltip_items[37141] = { name = ru and "Амулет ослепительного света" or "Amulet of Dazzling Light", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[37144] = { name = ru and "Хауберк волшебного призрака" or "Hauberk of the Arcane Wraith", icon = "INV_Chest_Chain_03" }
+Bistooltip_items[37149] = { name = ru and "Шлем Аномалуса" or "Helm of Anomalus", icon = "INV_Helmet_104" }
+Bistooltip_items[37151] = { name = ru and "Кориевое кольцо льда" or "Band of Frosted Thorns", icon = "INV_Jewelry_Ring_47" }
+Bistooltip_items[37162] = { name = ru and "Оплот благородного защитника" or "Bulwark of the Noble Protector", icon = "INV_Shield_50" }
+Bistooltip_items[37165] = { name = ru and "Расшитый кристаллами мундир" or "Crystal-Infused Tunic", icon = "INV_Chest_Leather_08" }
+Bistooltip_items[37166] = { name = ru and "Сфера крови красного дракона" or "Sphere of Red Dragon's Blood", icon = "Spell_Shadow_BloodBoil" }
+Bistooltip_items[37167] = { name = ru and "Башмаки истребителя драконов" or "Dragon Slayer's Sabatons", icon = "INV_Boots_Chain_09" }
+Bistooltip_items[37169] = { name = ru and "Боевая палица безответной любви" or "War Mace of Unrequited Love", icon = "INV_Mace_77" }
+Bistooltip_items[37170] = { name = ru and "Наручи изысканного плетения" or "Interwoven Scale Bracers", icon = "INV_Bracer_09" }
+Bistooltip_items[37171] = { name = ru and "Латный пояс из огнеупорной стали" or "Flame-Bathed Steel Girdle", icon = "INV_Belt_34" }
+Bistooltip_items[37172] = { name = ru and "Перчатки переливчатых рун" or "Gloves of Glistening Runes", icon = "INV_Gauntlets_20" }
+Bistooltip_items[37177] = { name = ru and "Жезл Сан'лейн" or "Wand of the San'layn", icon = "INV_Wand_18" }
+Bistooltip_items[37179] = { name = ru and "Штурмовой клинок пехотинца" or "Infantry Assault Blade", icon = "INV_Sword_97" }
+Bistooltip_items[37180] = { name = ru and "Кожаный шлем с картой битвы" or "Battlemap Hide Helm", icon = "INV_Helmet_104" }
+Bistooltip_items[37181] = { name = ru and "Кинжал предательства" or "Dagger of Betrayal", icon = "INV_Weapon_Shortblade_72" }
+Bistooltip_items[37182] = { name = ru and "Шлем Конструктора" or "Helmet of the Constructor", icon = "INV_Helmet_130" }
+Bistooltip_items[37183] = { name = ru and "Наручники проходчика" or "Bindings of the Tunneler", icon = "INV_Bracer_02" }
+Bistooltip_items[37186] = { name = ru and "Несокрушимое тяжелое кольцо" or "Unsmashable Heavy Band", icon = "INV_jewelry_ring_AhnQiraj_01" }
+Bistooltip_items[37188] = { name = ru and "Шлем расхитителя" or "Plunderer's Helmet", icon = "INV_Helmet_121" }
+Bistooltip_items[37189] = { name = ru and "Брюки призывателя" or "Breeches of the Caller", icon = "INV_Pants_Cloth_19" }
+Bistooltip_items[37190] = { name = ru and "Посох звериной дикости" or "Enraged Feral Staff", icon = "INV_Staff_71" }
+Bistooltip_items[37191] = { name = ru and "Тяжелый драконий арбалет" or "Drake-Mounted Crossbow", icon = "INV_Weapon_Crossbow_28" }
+Bistooltip_items[37192] = { name = ru and "Кольцо Аннгильды" or "Annhylde's Ring", icon = "INV_JEWELRY_RING_79" }
+Bistooltip_items[37193] = { name = ru and "Несравненные ножные латы" or "Staggering Legplates", icon = "INV_Pants_Plate_02" }
+Bistooltip_items[37194] = { name = ru and "Колючий кожаный пояс" or "Sharp-Barbed Leather Belt", icon = "INV_Belt_24" }
+Bistooltip_items[37196] = { name = ru and "Оплечье заклинателя рун" or "Runecaster's Mantle", icon = "INV_Shoulder_72" }
+Bistooltip_items[37197] = { name = ru and "Потрепанная пелерина" or "Tattered Castle Drape", icon = "INV_Misc_Cape_02" }
+Bistooltip_items[37216] = { name = ru and "Покрытый письменами штурмовой щит" or "Facade Shield of Glyphs", icon = "INV_Shield_51" }
+Bistooltip_items[37217] = { name = ru and "Золотые поручи" or "Golden Limb Bands", icon = "INV_Bracer_19" }
+Bistooltip_items[37218] = { name = ru and "Скальные туфли" or "Stone-Worn Footwraps", icon = "INV_Boots_Cloth_09" }
+Bistooltip_items[37219] = { name = ru and "Нагрудник коменданта" or "Custodian's Chestpiece", icon = "INV_Chest_Leather_03" }
+Bistooltip_items[37220] = { name = ru and "Квинтэссенция паутины" or "Essence of Gossamer", icon = "INV_Fabric_MoonRag_02" }
+Bistooltip_items[37221] = { name = ru and "Ножные латы из полых жвал" or "Hollowed Mandible Legplates", icon = "INV_Pants_Mail_03" }
+Bistooltip_items[37222] = { name = ru and "Оболочка яйца" or "Egg Sac Robes", icon = "INV_Chest_Cloth_25" }
+Bistooltip_items[37235] = { name = ru and "Коварный клинок владыки склепа" or "Crypt Lord's Deft Blade", icon = "INV_Sword_97" }
+Bistooltip_items[37236] = { name = ru and "Одежды салаги" or "Insect Vestments", icon = "INV_Chest_Cloth_15" }
+Bistooltip_items[37237] = { name = ru and "Великий шлем из хитинового панциря" or "Chitin Shell Greathelm", icon = "INV_Helmet_110" }
+Bistooltip_items[37238] = { name = ru and "Жезл падшего монарха" or "Rod of the Fallen Monarch", icon = "INV_Wand_06" }
+Bistooltip_items[37240] = { name = ru and "Наручи Жароборода" or "Flamebeard's Bracers", icon = "INV_Bracer_07" }
+Bistooltip_items[37241] = { name = ru and "Древний подтянутый ремень" or "Ancient Aligned Girdle", icon = "INV_Belt_33" }
+Bistooltip_items[37242] = { name = ru and "Кушак служителя" or "Sash of the Servant", icon = "INV_Belt_10" }
+Bistooltip_items[37243] = { name = ru and "Пояс искателя сокровищ" or "Treasure Seeker's Belt", icon = "INV_Belt_16" }
+Bistooltip_items[37255] = { name = ru and "Пытатель" or "The Interrogator", icon = "INV_Sword_99" }
+Bistooltip_items[37257] = { name = ru and "Кольцо пытки" or "Band of Torture", icon = "INV_Jewelry_Ring_39" }
+Bistooltip_items[37258] = { name = ru and "Драконокрылое облачение" or "Drakewing Raiments", icon = "INV_Chest_Cloth_28" }
+Bistooltip_items[37260] = { name = ru and "Секира Облачного Скитальца" or "Cloudstrider's Waraxe", icon = "INV_Axe_79" }
+Bistooltip_items[37261] = { name = ru and "Светозарные перчатки" or "Gloves of Radiant Light", icon = "INV_Gauntlets_25" }
+Bistooltip_items[37262] = { name = ru and "Лазурные кольчатые поножи" or "Azure Ringmail Leggings", icon = "INV_Pants_Mail_11" }
+Bistooltip_items[37263] = { name = ru and "Ножные латы зоркого стража" or "Legplates of the Oculus Guardian", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[37289] = { name = ru and "Кушак призрачных видений" or "Sash of Phantasmal Images", icon = "INV_Belt_07" }
+Bistooltip_items[37290] = { name = ru and "Амулет драккара" or "Dragon Prow Amulet", icon = "INV_Jewelry_Necklace_AhnQiraj_03" }
+Bistooltip_items[37291] = { name = ru and "Древняя накидка духа дракона" or "Ancient Dragon Spirit Cape", icon = "INV_Misc_Cape_06" }
+Bistooltip_items[37292] = { name = ru and "Набедренники хранителя энергии" or "Ley-Guardian's Legguards", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[37293] = { name = ru and "Маска дозорного" or "Mask of the Watcher", icon = "INV_Helmet_104" }
+Bistooltip_items[37294] = { name = ru and "Корона необузданной магии" or "Crown of Unbridled Magic", icon = "INV_Helmet_107" }
+Bistooltip_items[37360] = { name = ru and "Посох битвы драконов" or "Staff of Draconic Combat", icon = "INV_Staff_83" }
+Bistooltip_items[37361] = { name = ru and "Манжеты скоротечной левитации" or "Cuffs of Winged Levitation", icon = "INV_Bracer_07" }
+Bistooltip_items[37362] = { name = ru and "Поножи защитной ауры" or "Leggings of Protective Auras", icon = "INV_Pants_Plate_20" }
+Bistooltip_items[37363] = { name = ru and "Рукавицы драконьего гнева" or "Gauntlets of Dragon Wrath", icon = "INV_Gauntlets_50" }
+Bistooltip_items[37364] = { name = ru and "Сфера ледяного рифа" or "Frostbridge Orb", icon = "INV_Misc_Orb_02" }
+Bistooltip_items[37366] = { name = ru and "Наручи дракона-воителя" or "Drake-Champion's Bracers", icon = "INV_Bracer_08" }
+Bistooltip_items[37367] = { name = ru and "Высокие ботинки отголосков эха" or "Echoing Stompers", icon = "INV_Boots_Plate_09" }
+Bistooltip_items[37368] = { name = ru and "Наплечные пластины незримого наблюдателя" or "Silent Spectator Shoulderpads", icon = "INV_Shoulder_87" }
+Bistooltip_items[37369] = { name = ru and "Брюки Вечноскорбящей" or "Sorrowgrave's Breeches", icon = "INV_Pants_Cloth_10" }
+Bistooltip_items[37371] = { name = ru and "Кольцо бешеного волчера" or "Ring of the Frenzied Wolvar", icon = "INV_Jewelry_Ring_19" }
+Bistooltip_items[37373] = { name = ru and "Массивный йормунгарский наплеч" or "Massive Spaulders of the Jormungar", icon = "INV_Shoulder_69" }
+Bistooltip_items[37374] = { name = ru and "Поножи алчного фурболга" or "Ravenous Leggings of the Furbolg", icon = "INV_Pants_Leather_01" }
+Bistooltip_items[37376] = { name = ru and "Панцирное наплечье свирепости" or "Ferocious Pauldrons of the Rhino", icon = "INV_Shoulder_92" }
+Bistooltip_items[37377] = { name = ru and "Чародейский клинок дыхания пустоты" or "Netherbreath Spellblade", icon = "INV_Sword_91" }
+Bistooltip_items[37379] = { name = ru and "Скадирский железный пояс" or "Skadi's Iron Belt", icon = "INV_Belt_29" }
+Bistooltip_items[37384] = { name = ru and "Посох неверных принципов" or "Staff of Wayward Principles", icon = "INV_Staff_69" }
+Bistooltip_items[37389] = { name = ru and "Поножи обороны крепости" or "Crenelation Leggings", icon = "INV_Pants_Leather_13" }
+Bistooltip_items[37390] = { name = ru and "Метеоритный оселок" or "Meteorite Whetstone", icon = "INV_Misc_StoneTablet_02" }
+Bistooltip_items[37397] = { name = ru and "Золотой амулет королей" or "Gold Amulet of Kings", icon = "INV_Jewelry_Amulet_03" }
+Bistooltip_items[37398] = { name = ru and "Оплечье ложных путей" or "Mantle of Discarded Ways", icon = "INV_Shoulder_77" }
+Bistooltip_items[37401] = { name = ru and "Красный меч отваги" or "Red Sword of Courage", icon = "INV_Sword_117" }
+Bistooltip_items[37407] = { name = ru and "Пояс правителя" or "Sovereign's Belt", icon = "INV_Belt_19" }
+Bistooltip_items[37408] = { name = ru and "Ремень погибели" or "Girdle of Bane", icon = "INV_Belt_10" }
+Bistooltip_items[37409] = { name = ru and "Окантованные золотом кожаные рукавицы" or "Gilt-Edged Leather Gauntlets", icon = "INV_Gauntlets_18" }
+Bistooltip_items[37410] = { name = ru and "Сбалансированные ножи следопыта" or "Tracker's Balanced Knives", icon = "INV_Misc_Coin_10" }
+Bistooltip_items[37574] = { name = ru and "Манускрипт яростных ударов" or "Libram of Furious Blows", icon = "INV_Misc_StoneTablet_05" }
+Bistooltip_items[37590] = { name = ru and "Поручи затухающего света" or "Bands of Fading Light", icon = "INV_Bracer_09" }
+Bistooltip_items[37591] = { name = ru and "Кольцо нерубского щита" or "Nerubian Shield Ring", icon = "INV_Jewelry_Ring_AhnQiraj_01" }
+Bistooltip_items[37592] = { name = ru and "Шлем родового мора" or "Brood Plague Helmet", icon = "INV_Helmet_121" }
+Bistooltip_items[37593] = { name = ru and "Ускоряющие наплечные пластины" or "Sprinting Shoulderpads", icon = "INV_Shoulder_78" }
+Bistooltip_items[37594] = { name = ru and "Головной убор старейшины" or "Elder Headpiece", icon = "INV_Helmet_124" }
+Bistooltip_items[37595] = { name = ru and "Ожерелье Талдарама" or "Necklace of Taldaram", icon = "INV_Jewelry_Necklace_17" }
+Bistooltip_items[37612] = { name = ru and "Кираса костомола" or "Bonegrinder Breastplate", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[37613] = { name = ru and "Наручники пламенной сферы" or "Flame Sphere Bindings", icon = "INV_Bracer_13" }
+Bistooltip_items[37615] = { name = ru and "Титановый составной лук" or "Titanium Compound Bow", icon = "INV_Weapon_Bow_35" }
+Bistooltip_items[37617] = { name = ru and "Посох жестоких когтей" or "Staff of Sinister Claws", icon = "INV_Staff_37" }
+Bistooltip_items[37618] = { name = ru and "Наголенники древнего зла" or "Greaves of Ancient Evil", icon = "INV_Boots_Chain_08" }
+Bistooltip_items[37619] = { name = ru and "Жезл Ан'кахета" or "Wand of Ahn'kahet", icon = "INV_Wand_07" }
+Bistooltip_items[37620] = { name = ru and "Наручи глашатая" or "Bracers of the Herald", icon = "INV_Bracer_07" }
+Bistooltip_items[37622] = { name = ru and "Юбка древнего королевства" or "Skirt of the Old Kingdom", icon = "INV_Pants_Cloth_06" }
+Bistooltip_items[37623] = { name = ru and "Боевые рукавицы огненного обелиска" or "Fiery Obelisk Handguards", icon = "INV_Gauntlets_26" }
+Bistooltip_items[37624] = { name = ru and "Кольцо с осколком цветного стекла" or "Stained-Glass Shard Ring", icon = "INV_Jewelry_Ring_51Naxxramas" }
+Bistooltip_items[37626] = { name = ru and "Жезл Шшератуса" or "Wand of Sseratus", icon = "INV_Wand_22" }
+Bistooltip_items[37627] = { name = ru and "Наплеч Змеиного логова" or "Snake Den Spaulders", icon = "INV_Shoulder_92" }
+Bistooltip_items[37629] = { name = ru and "Туфли со скользкой подошвой" or "Slithering Slippers", icon = "INV_Boots_Cloth_15" }
+Bistooltip_items[37630] = { name = ru and "Покров Мураби" or "Shroud of Moorabi", icon = "INV_Misc_Cape_19" }
+Bistooltip_items[37631] = { name = ru and "Кулак Божества" or "Fist of the Deity", icon = "INV_Sword_Draenei_05" }
+Bistooltip_items[37633] = { name = ru and "Шлем сотрясения земли" or "Ground Tremor Helm", icon = "INV_Helmet_130" }
+Bistooltip_items[37635] = { name = ru and "Наплечье Колосса" or "Pauldrons of the Colossus", icon = "INV_Shoulder_92" }
+Bistooltip_items[37636] = { name = ru and "Шлем обманутой судьбы" or "Helm of Cheated Fate", icon = "INV_Helmet_104" }
+Bistooltip_items[37637] = { name = ru and "Животворный вудуистский пояс" or "Living Mojo Belt", icon = "INV_Belt_14" }
+Bistooltip_items[37639] = { name = ru and "Захваты Звериного бога" or "Grips of the Beast God", icon = "INV_Gauntlets_49" }
+Bistooltip_items[37640] = { name = ru and "Сапоги преображения" or "Boots of Transformation", icon = "INV_Boots_Chain_03" }
+Bistooltip_items[37642] = { name = ru and "Кровоточивый обруч" or "Hemorrhaging Circle", icon = "INV_Jewelry_Ring_39" }
+Bistooltip_items[37643] = { name = ru and "Кушак Обескровливания" or "Sash of Blood Removal", icon = "INV_Belt_11" }
+Bistooltip_items[37644] = { name = ru and "Набедренники из окровавленной шкуры" or "Gored Hide Legguards", icon = "INV_Pants_Leather_25" }
+Bistooltip_items[37645] = { name = ru and "Роговые рукавицы" or "Horn-Tipped Gauntlets", icon = "INV_Gauntlets_31" }
+Bistooltip_items[37646] = { name = ru and "Подвеска Горящего черепа" or "Burning Skull Pendant", icon = "Spell_Fire_TotemOfWrath" }
+Bistooltip_items[37647] = { name = ru and "Плащ Кровавых вод" or "Cloak of Bloodied Waters", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[37648] = { name = ru and "Пояс Фонариков" or "Belt of Tasseled Lanterns", icon = "INV_Belt_08" }
+Bistooltip_items[37651] = { name = ru and "Добыча геолога" or "The Prospector's Prize", icon = "INV_Jewelry_Ring_42" }
+Bistooltip_items[37652] = { name = ru and "Наплеч Кристаллуса" or "Spaulders of Krystallus", icon = "INV_Shoulder_73" }
+Bistooltip_items[37653] = { name = ru and "Меч справедливости" or "Sword of Justice", icon = "INV_Sword_102" }
+Bistooltip_items[37654] = { name = ru and "Башмаки хода времени" or "Sabatons of the Ages", icon = "INV_Boots_Chain_10" }
+Bistooltip_items[37655] = { name = ru and "Оплечье трибунала" or "Mantle of the Tribunal", icon = "INV_Shoulder_80" }
+Bistooltip_items[37656] = { name = ru and "Поручи яростного создания" or "Raging Construct Bands", icon = "INV_Bracer_09" }
+Bistooltip_items[37657] = { name = ru and "Искра жизни" or "Spark of Life", icon = "INV_Misc_EngGizmos_06" }
+Bistooltip_items[37658] = { name = ru and "Геральдическая бригантина солнца" or "Sun-Emblazoned Chestplate", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[37660] = { name = ru and "Кузнечный жар" or "Forge Ember", icon = "Spell_Fire_Fire" }
+Bistooltip_items[37666] = { name = ru and "Сапоги туманного вихря" or "Boots of the Whirling Mist", icon = "INV_Boots_Leather01" }
+Bistooltip_items[37667] = { name = ru and "Плоторез" or "The Fleshshaper", icon = "INV_Weapon_Shortblade_70" }
+Bistooltip_items[37668] = { name = ru and "Выкованные из камня поручи" or "Bands of the Stoneforge", icon = "INV_Bracer_17" }
+Bistooltip_items[37669] = { name = ru and "Поножи Каменных залов" or "Leggings of the Stone Halls", icon = "INV_Pants_Leather_09" }
+Bistooltip_items[37671] = { name = ru and "Перчатки из очищенной руды" or "Refined Ore Gloves", icon = "INV_Gauntlets_22" }
+Bistooltip_items[37673] = { name = ru and "Черное руническое оплечье" or "Dark Runic Mantle", icon = "INV_Shoulder_72" }
+Bistooltip_items[37675] = { name = ru and "Ножные латы со стальными пластинами" or "Legplates of Steel Implants", icon = "INV_Pants_Plate_02" }
+Bistooltip_items[37678] = { name = ru and "Обработанные желчью перчатки" or "Bile-Cured Gloves", icon = "INV_Gauntlets_21" }
+Bistooltip_items[37679] = { name = ru and "Наплеч поганища" or "Spaulders of the Abomination", icon = "INV_Shoulder_69" }
+Bistooltip_items[37680] = { name = ru and "Пояс родственных душ" or "Belt of Unified Souls", icon = "INV_Belt_30" }
+Bistooltip_items[37681] = { name = ru and "Чекан Плотореза" or "Gavel of the Fleshcrafter", icon = "INV_Mace_60" }
+Bistooltip_items[37682] = { name = ru and "Наручники темной воли" or "Bindings of Dark Will", icon = "INV_Bracer_18" }
+Bistooltip_items[37683] = { name = ru and "Амулет некроманта" or "Necromancer's Amulet", icon = "INV_Jewelry_Necklace_04" }
+Bistooltip_items[37684] = { name = ru and "Забытый теневой капюшон" or "Forgotten Shadow Hood", icon = "INV_Helmet_107" }
+Bistooltip_items[37685] = { name = ru and "Кольцо Мебиуса" or "Mobius Band", icon = "INV_Jewelry_Ring_71" }
+Bistooltip_items[37688] = { name = ru and "Ножные латы драконида вечности" or "Legplates of the Infinite Drakonid", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[37689] = { name = ru and "Подвеска Натрезима" or "Pendant of the Nathrezim", icon = "INV_Jewelry_Necklace_43" }
+Bistooltip_items[37691] = { name = ru and "Оплечье лживости" or "Mantle of Deceit", icon = "INV_Shoulder_72" }
+Bistooltip_items[37692] = { name = ru and "Пистолет Пирса" or "Pierce's Pistol", icon = "INV_Weapon_Rifle_01" }
+Bistooltip_items[37693] = { name = ru and "Алчба" or "Greed", icon = "INV_Weapon_Hand_06" }
+Bistooltip_items[37694] = { name = ru and "Кольцо коварства" or "Band of Guile", icon = "INV_Jewelry_Ring_AhnQiraj_06" }
+Bistooltip_items[37695] = { name = ru and "Набедренники могущества природы" or "Legguards of Nature's Power", icon = "INV_Pants_Mail_03" }
+Bistooltip_items[37696] = { name = ru and "Зачумленные наручи" or "Plague-Infected Bracers", icon = "INV_Bracer_18" }
+Bistooltip_items[37714] = { name = ru and "Шнурованный ремень объездчика нетопырей" or "Batrider's Cord", icon = "INV_Belt_14" }
+Bistooltip_items[37718] = { name = ru and "Осколок хрустального храма" or "Temple Crystal Fragment", icon = "INV_DataCrystal01" }
+Bistooltip_items[37721] = { name = ru and "Клинок проклятого лича" or "Cursed Lich Blade", icon = "INV_Sword_91" }
+Bistooltip_items[37722] = { name = ru and "Кираса нежити" or "Breastplate of Undeath", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[37723] = { name = ru and "Кусок резца" or "Incisor Fragment", icon = "INV_Misc_Bone_08" }
+Bistooltip_items[37724] = { name = ru and "Кожаные напульсники дрессировщика" or "Handler's Arm Strap", icon = "INV_Bracer_02" }
+Bistooltip_items[37725] = { name = ru and "Повязки ужасных увечий" or "Savage Wound Wrap", icon = "INV_Bracer_08" }
+Bistooltip_items[37726] = { name = ru and "Шлем короля Дреда" or "King Dred's Helm", icon = "INV_Helmet_104" }
+Bistooltip_items[37728] = { name = ru and "Плащ недруга" or "Cloak of the Enemy", icon = "INV_Misc_Cape_21" }
+Bistooltip_items[37730] = { name = ru and "Шелковые туфли священника" or "Cleric's Linen Shoes", icon = "INV_Boots_Cloth_17" }
+Bistooltip_items[37731] = { name = ru and "Поножи сопротивления стазису" or "Opposed Stasis Leggings", icon = "INV_Pants_Cloth_23" }
+Bistooltip_items[37733] = { name = ru and "Крушитель с маской идола" or "Mojo Masked Crusher", icon = "INV_Mace_63" }
+Bistooltip_items[37735] = { name = ru and "Нагрудный доспех печати зиккурата" or "Ziggurat Imprinted Chestguard", icon = "INV_Chest_Plate13" }
+Bistooltip_items[37761] = { name = ru and "Светлотканый ремень" or "Shimmerthread Girdle", icon = "INV_Belt_23" }
+Bistooltip_items[37784] = { name = ru and "Великое кольцо из краеугольного камня" or "Keystone Great-Ring", icon = "INV_Jewelry_Ring_47" }
+Bistooltip_items[37788] = { name = ru and "Регенерирующие наручи" or "Limb Regeneration Bracers", icon = "INV_Bracer_17" }
+Bistooltip_items[37791] = { name = ru and "Поножи крылатого змея" or "Leggings of the Winged Serpent", icon = "INV_Pants_Leather_13" }
+Bistooltip_items[37798] = { name = ru and "Боевые рукавицы дозорного" or "Overlook Handguards", icon = "INV_Gauntlets_55" }
+Bistooltip_items[37799] = { name = ru and "Плащ воскресителя" or "Reanimator's Cloak", icon = "INV_Misc_Cape_06" }
+Bistooltip_items[37800] = { name = ru and "Хауберк охранника вольера" or "Aviary Guardsman's Hauberk", icon = "INV_Chest_Chain_17" }
+Bistooltip_items[37801] = { name = ru and "Воинский пояс восставшего рыцаря" or "Waistguard of the Risen Knight", icon = "INV_Belt_34" }
+Bistooltip_items[37814] = { name = ru and "Кованое наплечье железных дворфов" or "Iron Dwarf Smith Pauldrons", icon = "INV_Shoulder_92" }
+Bistooltip_items[37825] = { name = ru and "Боевые рукавицы с традиционной раскраской" or "Traditionally Dyed Handguards", icon = "INV_Gauntlets_06" }
+Bistooltip_items[37826] = { name = ru and "Генеральский стальной ремень" or "The General's Steel Girdle", icon = "INV_Belt_35" }
+Bistooltip_items[37835] = { name = ru and "Колокол Дже'Тце" or "Je'Tze's Bell", icon = "INV_Misc_Bell_01" }
+Bistooltip_items[37840] = { name = ru and "Покров рокота" or "Shroud of Reverberation", icon = "INV_Misc_Cape_06" }
+Bistooltip_items[37841] = { name = ru and "Жженые прочные ботинки" or "Slag Footguards", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[37842] = { name = ru and "Пояс бодрости" or "Belt of Vivacity", icon = "INV_Belt_26" }
+Bistooltip_items[37845] = { name = ru and "Шнурованный ремень столкнувшихся ветров" or "Cord of Swirling Winds", icon = "INV_Belt_36" }
+Bistooltip_items[37846] = { name = ru and "Энергетически заряженные захваты" or "Charged-Bolt Grips", icon = "INV_Gauntlets_06" }
+Bistooltip_items[37848] = { name = ru and "Посох грозового великана" or "Lightning Giant Staff", icon = "INV_Staff_71" }
+Bistooltip_items[37849] = { name = ru and "Покров Вселенной" or "Planetary Helm", icon = "INV_Helmet_130" }
+Bistooltip_items[37850] = { name = ru and "Воздушный кушак порядка" or "Flowing Sash of Order", icon = "INV_Belt_30" }
+Bistooltip_items[37852] = { name = ru and "Колоссальный украшенный черепами колун" or "Colossal Skull-Clad Cleaver", icon = "INV_Axe_76" }
+Bistooltip_items[37853] = { name = ru and "Улучшенные поручи из выделанной кожи" or "Advanced Tooled-Leather Bands", icon = "INV_Bracer_18" }
+Bistooltip_items[37854] = { name = ru and "Древнетканые поножи" or "Woven Bracae Leggings", icon = "INV_Pants_Cloth_26" }
+Bistooltip_items[37856] = { name = ru and "Библиотечный нож для бумаги" or "Librarian's Paper Cutter", icon = "INV_WEAPON_SHORTBLADE_71" }
+Bistooltip_items[37858] = { name = ru and "Боевые рукавицы Пробужденного" or "Awakened Handguards", icon = "INV_Gauntlets_05" }
+Bistooltip_items[37861] = { name = ru and "Ожерелье Волшебных сфер" or "Necklace of Arcane Spheres", icon = "INV_Jewelry_Necklace_16" }
+Bistooltip_items[37862] = { name = ru and "Рукавицы загробника воды" or "Gauntlets of the Water Revenant", icon = "INV_Gauntlets_29" }
+Bistooltip_items[37867] = { name = ru and "Обмотки Телепортации" or "Footwraps of Teleportation", icon = "INV_Boots_Cloth_19" }
+Bistooltip_items[37868] = { name = ru and "Ремень эфириалов" or "Girdle of the Ethereal", icon = "INV_Belt_17" }
+Bistooltip_items[37870] = { name = ru and "Двуносые сапоги" or "Twin-Headed Boots", icon = "INV_Boots_Chain_12" }
+Bistooltip_items[37871] = { name = ru and "Ключ" or "The Key", icon = "INV_Axe_97" }
+Bistooltip_items[37873] = { name = ru and "Метка арестанта" or "Mark of the War Prisoner", icon = "INV_Jewelry_Talisman_13" }
+Bistooltip_items[37874] = { name = ru and "Рукавицы укрощения" or "Gauntlets of Capture", icon = "INV_Gauntlets_30" }
+Bistooltip_items[37875] = { name = ru and "Наплеч Аметистовой крепости" or "Spaulders of the Violet Hold", icon = "INV_Shoulder_77" }
+Bistooltip_items[37876] = { name = ru and "Поножи Синигосы" or "Cyanigosa's Leggings", icon = "INV_Pants_Cloth_10" }
+Bistooltip_items[37883] = { name = ru and "Посох коварства" or "Staff of Trickery", icon = "INV_Staff_84" }
+Bistooltip_items[37884] = { name = ru and "Наручники из лазурной ткани" or "Azure Cloth Bindings", icon = "INV_Bracer_17" }
+Bistooltip_items[37886] = { name = ru and "Боевые перчатки свирепого эмиссара" or "Handgrips of the Savage Emissary", icon = "INV_Gauntlets_26" }
+Bistooltip_items[37889] = { name = ru and "Уведомление из тюрьмы" or "Prison Manifest", icon = "INV_Misc_Book_08" }
+Bistooltip_items[37890] = { name = ru and "Набедренники пойманного вора" or "Chain Gang Legguards", icon = "INV_Pants_Mail_21" }
+Bistooltip_items[37891] = { name = ru and "Наколдованные железные кандалы" or "Cast Iron Shackles", icon = "INV_Bracer_07" }
+Bistooltip_items[38206] = { name = ru and "Жезл слепящего света" or "Wand of Blinding Light", icon = "INV_Wand_22" }
+Bistooltip_items[38360] = { name = ru and "Идол Тайного ужаса" or "Idol of Arcane Terror", icon = "INV_Misc_Root_02" }
+Bistooltip_items[38361] = { name = ru and "Молниевый жезл Торговой Компании" or "Venture Co. Lightning Rod", icon = "Spell_Fire_FelFire" }
+Bistooltip_items[38362] = { name = ru and "Манускрипт воздаяния Торговой Компании" or "Venture Co. Libram of Retribution", icon = "INV_Misc_StoneTablet_05" }
+Bistooltip_items[38363] = { name = ru and "Манускрипт защиты Торговой Компании" or "Venture Co. Libram of Protection", icon = "INV_Misc_Book_07" }
+Bistooltip_items[38365] = { name = ru and "Идол упреждающей атаки" or "Idol of Perspicacious Attacks", icon = "Ability_Druid_DemoralizingRoar" }
+Bistooltip_items[38366] = { name = ru and "Идол Незамутненных мыслей" or "Idol of Pure Thoughts", icon = "Ability_Druid_TreeofLife" }
+Bistooltip_items[38368] = { name = ru and "Тотем залива" or "Totem of the Bay", icon = "Spell_Shaman_EarthlivingWeapon" }
+Bistooltip_items[38373] = { name = ru and "Накладки для поножей из снежной шкуры" or "Frosthide Leg Armor", icon = "INV_Misc_ArmorKit_32" }
+Bistooltip_items[38374] = { name = ru and "Накладки для поножей из ледяной чешуи" or "Icescale Leg Armor", icon = "INV_Misc_ArmorKit_33" }
+Bistooltip_items[38614] = { name = ru and "Облачение скорби" or "Embrace of Sorrow", icon = "INV_Misc_Cape_13" }
+Bistooltip_items[38617] = { name = ru and "Кольцо несчастья" or "Woeful Band", icon = "INV_Jewelry_Ring_66" }
+Bistooltip_items[39139] = { name = ru and "Сокрушающие башмаки" or "Ravaging Sabatons", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[39140] = { name = ru and "Нож разрезания" or "Knife of Incision", icon = "INV_knife_1h_stratholme_d_01" }
+Bistooltip_items[39141] = { name = ru and "Кольцо отражения" or "Deflection Band", icon = "INV_Jewelry_Ring_53Naxxramas" }
+Bistooltip_items[39146] = { name = ru and "Ошейник растворения" or "Collar of Dissolution", icon = "INV_Jewelry_Necklace_27Naxxramas" }
+Bistooltip_items[39188] = { name = ru and "Рыцарственный нагрудный доспех" or "Chivalric Chestguard", icon = "INV_Chest_Plate18" }
+Bistooltip_items[39190] = { name = ru and "Кушак агонии" or "Agonal Sash", icon = "INV_Belt_07" }
+Bistooltip_items[39191] = { name = ru and "Шплинтованные поножи" or "Splint-Bound Leggings", icon = "INV_Pants_Leather_23" }
+Bistooltip_items[39192] = { name = ru and "Перчатки темных жестов" or "Gloves of Dark Gestures", icon = "INV_Gauntlets_64" }
+Bistooltip_items[39194] = { name = ru and "Шипованные ржавокольчужные рукавицы" or "Rusted-Link Spiked Gauntlets", icon = "INV_Gauntlets_59" }
+Bistooltip_items[39195] = { name = ru and "Наручи утраченных чувств" or "Bracers of Lost Sentiments", icon = "INV_Bracer_15" }
+Bistooltip_items[39196] = { name = ru and "Сапоги верующего" or "Boots of the Worshiper", icon = "INV_Boots_Cloth_05" }
+Bistooltip_items[39197] = { name = ru and "Рукавицы Мастера" or "Gauntlets of the Master", icon = "INV_Gauntlets_62" }
+Bistooltip_items[39199] = { name = ru and "Недреманное око" or "Watchful Eye", icon = "INV_Offhand_Naxxramas_03" }
+Bistooltip_items[39215] = { name = ru and "Сапоги последователя" or "Boots of the Follower", icon = "INV_Boots_08" }
+Bistooltip_items[39217] = { name = ru and "Поножи битвы отмщения" or "Avenging Combat Leggings", icon = "INV_Pants_Mail_17" }
+Bistooltip_items[39221] = { name = ru and "Копье Призрака" or "Wraith Spear", icon = "INV_Weapon_Halberd_04" }
+Bistooltip_items[39224] = { name = ru and "Поножи Раздора" or "Leggings of Discord", icon = "INV_Pants_Mail_21" }
+Bistooltip_items[39225] = { name = ru and "Плащ вооруженного столкновения" or "Cloak of Armed Strife", icon = "INV_Misc_Cape_Naxxramas_03" }
+Bistooltip_items[39229] = { name = ru and "Облачение Паука" or "Embrace of the Spider", icon = "INV_Trinket_Naxxramas04" }
+Bistooltip_items[39232] = { name = ru and "Подвеска несбывшихся надежд" or "Pendant of Lost Vocations", icon = "INV_Jewelry_Necklace_29Naxxramas" }
+Bistooltip_items[39233] = { name = ru and "Эгида проклятия" or "Aegis of Damnation", icon = "INV_Shield_28" }
+Bistooltip_items[39234] = { name = ru and "Чумонепроницаемые сапоги" or "Plague-Impervious Boots", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[39237] = { name = ru and "Наплеч Возобновленного сражения" or "Spaulders of Resumed Battle", icon = "INV_Shoulder_67" }
+Bistooltip_items[39239] = { name = ru and "Бригантина восставшего солдата" or "Chestplate of the Risen Soldier", icon = "INV_Chest_Plate10" }
+Bistooltip_items[39240] = { name = ru and "Проклятие Нота" or "Noth's Curse", icon = "INV_Helmet_108" }
+Bistooltip_items[39241] = { name = ru and "Темная накидка Плети" or "Dark Shroud of the Scourge", icon = "INV_Misc_Cape_Naxxramas_03" }
+Bistooltip_items[39244] = { name = ru and "Кольцо предопределения" or "Ring of the Fated", icon = "INV_Jewelry_Ring_50Naxxramas" }
+Bistooltip_items[39246] = { name = ru and "Амулет посмертного вскрытия" or "Amulet of Autopsy", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[39247] = { name = ru and "Манжеты Темных теней" or "Cuffs of Dark Shadows", icon = "INV_Bracer_18" }
+Bistooltip_items[39248] = { name = ru and "Мундир Заблудившейся стаи" or "Tunic of the Lost Pack", icon = "INV_Chest_Leather_02" }
+Bistooltip_items[39249] = { name = ru and "Латные наплечники кровопролития" or "Shoulderplates of Bloodshed", icon = "INV_Shoulder_75" }
+Bistooltip_items[39250] = { name = ru and "Кольцо святого очищения" or "Ring of Holy Cleansing", icon = "INV_Jewelry_Ring_50Naxxramas" }
+Bistooltip_items[39252] = { name = ru and "Наручники наставника" or "Preceptor's Bindings", icon = "INV_Bracer_17" }
+Bistooltip_items[39254] = { name = ru and "Бальные туфли" or "Saltarello Shoes", icon = "INV_Boots_Cloth_16" }
+Bistooltip_items[39257] = { name = ru and "Тень Лотхиба" or "Loatheb's Shadow", icon = "INV_Trinket_Naxxramas03" }
+Bistooltip_items[39258] = { name = ru and "Ножные латы Неминуемой гибели" or "Legplates of Inescapable Death", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[39260] = { name = ru and "Шлем испорченного разума" or "Helm of the Corrupted Mind", icon = "INV_Helmet_110" }
+Bistooltip_items[39267] = { name = ru and "Наплечные лезвия поганища" or "Abomination Shoulderblades", icon = "INV_Shoulder_75" }
+Bistooltip_items[39270] = { name = ru and "Укол ненависти" or "Hatestrike", icon = "INV_Sword_61" }
+Bistooltip_items[39272] = { name = ru and "Пелерина хирургии" or "Drape of Surgery", icon = "INV_Misc_Cape_Naxxramas_01" }
+Bistooltip_items[39276] = { name = ru and "Щит-череп разрушения" or "The Skull of Ruin", icon = "INV_Shield_26" }
+Bistooltip_items[39277] = { name = ru and "Перстень-печатка Гроббулюса" or "Sealing Ring of Grobbulus", icon = "INV_Jewelry_Ring_53Naxxramas" }
+Bistooltip_items[39278] = { name = ru and "Поручи тревоги" or "Bands of Anxiety", icon = "INV_Bracer_02" }
+Bistooltip_items[39279] = { name = ru and "Пузырящийся пояс разложения" or "Blistered Belt of Decay", icon = "INV_Belt_21" }
+Bistooltip_items[39285] = { name = ru and "Боевые перчатки смятения" or "Handgrips of Turmoil", icon = "INV_Gauntlets_40" }
+Bistooltip_items[39291] = { name = ru and "Мучение изгнанника" or "Torment of the Banished", icon = "INV_Sword_60" }
+Bistooltip_items[39292] = { name = ru and "Опровергатель" or "Repelling Charge", icon = "INV_Trinket_Naxxramas05" }
+Bistooltip_items[39294] = { name = ru and "Опаленный молнией шлем" or "Arc-Scorched Helmet", icon = "INV_Helmet128" }
+Bistooltip_items[39295] = { name = ru and "Клобук огненной зарницы" or "Cowl of Sheet Lightning", icon = "INV_Helmet_126" }
+Bistooltip_items[39296] = { name = ru and "Проклятый лук гвардейца" or "Accursed Bow of the Elite", icon = "INV_Weapon_Bow_13" }
+Bistooltip_items[39297] = { name = ru and "Плащ затемнения" or "Cloak of Darkening", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[39298] = { name = ru and "Воинский пояс Наставника" or "Waistguard of the Tutor", icon = "INV_Belt_12" }
+Bistooltip_items[39299] = { name = ru and "Перчатки Скоростной атаки" or "Rapid Attack Gloves", icon = "INV_Gauntlets_31" }
+Bistooltip_items[39308] = { name = ru and "Ремень Пощады" or "Girdle of Lenience", icon = "INV_Belt_25" }
+Bistooltip_items[39309] = { name = ru and "Поножи Инструктора" or "Leggings of the Instructor", icon = "INV_Pants_Cloth_14" }
+Bistooltip_items[39310] = { name = ru and "Оплечье всеобъемлющего разума" or "Mantle of the Extensive Mind", icon = "INV_Shoulder_72" }
+Bistooltip_items[39311] = { name = ru and "Скипетр бормочущих духов" or "Scepter of Murmuring Spirits", icon = "INV_Offhand_Naxxramas_02" }
+Bistooltip_items[39344] = { name = ru and "Убийца всего неживого" or "Slayer of the Lifeless", icon = "INV_Sword_62" }
+Bistooltip_items[39345] = { name = ru and "Ремень восставшего призрака" or "Girdle of the Ascended Phantom", icon = "INV_Belt_15" }
+Bistooltip_items[39386] = { name = ru and "Мундир Недоразумения" or "Tunic of Dislocation", icon = "INV_Chest_Leather_05" }
+Bistooltip_items[39389] = { name = ru and "Перстень Злонамеренного" or "Signet of the Malevolent", icon = "INV_Jewelry_Ring_52Naxxramas" }
+Bistooltip_items[39390] = { name = ru and "Наручники Возрождающихся призраков" or "Resurgent Phantom Bindings", icon = "INV_Bracer_08" }
+Bistooltip_items[39392] = { name = ru and "Сокрытый амулет Жизни" or "Veiled Amulet of Life", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[39395] = { name = ru and "Нечищенный великий шлем тана" or "Thane's Tainted Greathelm", icon = "INV_Helmet_110" }
+Bistooltip_items[39396] = { name = ru and "Платье Бломе" or "Gown of Blaumeux", icon = "INV_Chest_Cloth_49" }
+Bistooltip_items[39398] = { name = ru and "Прочная грудная клетка скелета" or "Massive Skeletal Ribcage", icon = "INV_Chest_Plate10" }
+Bistooltip_items[39399] = { name = ru and "Шлем бесчисленных легионов" or "Helm of the Vast Legions", icon = "INV_Helmet_108" }
+Bistooltip_items[39401] = { name = ru and "Обруч Смерти" or "Circle of Death", icon = "INV_Jewelry_Ring_51Naxxramas" }
+Bistooltip_items[39403] = { name = ru and "Шлем Непокорного" or "Helm of the Unsubmissive", icon = "INV_Helmet_110" }
+Bistooltip_items[39404] = { name = ru and "Плащ мастерства" or "Cloak of Mastery", icon = "INV_Misc_Cape_Naxxramas_03" }
+Bistooltip_items[39408] = { name = ru and "Поножи Сапфирона" or "Leggings of Sapphiron", icon = "INV_Pants_Cloth_15" }
+Bistooltip_items[39415] = { name = ru and "Покров Цитадели" or "Shroud of the Citadel", icon = "INV_Misc_Cape_Naxxramas_01" }
+Bistooltip_items[39416] = { name = ru and "Хватка Кел'Тузада" or "Kel'Thuzad's Reach", icon = "INV_Weapon_Hand_03" }
+Bistooltip_items[39417] = { name = ru and "Укус смерти" or "Death's Bite", icon = "INV_axe_2h_stratholme_d_01" }
+Bistooltip_items[39419] = { name = ru and "Покоритель нерубов" or "Nerubian Conquerer", icon = "INV_Weapon_Rifle_21" }
+Bistooltip_items[39420] = { name = ru and "Безвластие" or "Anarchy", icon = "INV_Weapon_Shortblade_37" }
+Bistooltip_items[39421] = { name = ru and "Самоцвет пленных вассалов" or "Gem of Imprisoned Vassals", icon = "INV_Jewelry_Necklace_27Naxxramas" }
+Bistooltip_items[39422] = { name = ru and "Посох чумного пса" or "Staff of the Plaguehound", icon = "INV_Staff_80" }
+Bistooltip_items[39423] = { name = ru and "Молот астрального мира" or "Hammer of the Astral Plane", icon = "INV_Mace_27" }
+Bistooltip_items[39424] = { name = ru and "Клинок души" or "The Soulblade", icon = "INV_knife_1h_stratholme_d_02" }
+Bistooltip_items[39425] = { name = ru and "Плащ умирания" or "Cloak of the Dying", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[39426] = { name = ru and "Жезл верховного лича" or "Wand of the Archlich", icon = "INV_Wand_1H_Stratholme_D_02" }
+Bistooltip_items[39427] = { name = ru and "Гибельная примета" or "Omen of Ruin", icon = "INV_knife_1h_stratholme_d_03" }
+Bistooltip_items[39467] = { name = ru and "Наручи фаворита" or "Minion Bracers", icon = "INV_Bracer_07" }
+Bistooltip_items[39468] = { name = ru and "Воля случая" or "The Stray", icon = "INV_Weapon_Hand_03" }
+Bistooltip_items[39470] = { name = ru and "Медальон впавшего в немилость" or "Medallion of the Disgraced", icon = "INV_Jewelry_Necklace_28Naxxramas" }
+Bistooltip_items[39472] = { name = ru and "Цепь потаенной энергии" or "Chain of Latent Energies", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[39473] = { name = ru and "Судорога" or "Contortion", icon = "INV_Wand_1H_Stratholme_D_01" }
+Bistooltip_items[39491] = { name = ru and "Героический венец ледяного огня" or "Heroes' Frostfire Circlet", icon = "INV_Crown_01" }
+Bistooltip_items[39492] = { name = ru and "Героическое одеяние ледяного огня" or "Heroes' Frostfire Robe", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[39493] = { name = ru and "Героические поножи ледяного огня" or "Heroes' Frostfire Leggings", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[39494] = { name = ru and "Героические наплечные пластины ледяного огня" or "Heroes' Frostfire Shoulderpads", icon = "INV_Shoulder_25" }
+Bistooltip_items[39495] = { name = ru and "Героические перчатки ледяного огня" or "Heroes' Frostfire Gloves", icon = "INV_Gauntlets_17" }
+Bistooltip_items[39496] = { name = ru and "Героический венец Проклятого Сердца" or "Heroes' Plagueheart Circlet", icon = "INV_Crown_01" }
+Bistooltip_items[39497] = { name = ru and "Героическое одеяние Проклятого Сердца" or "Heroes' Plagueheart Robe", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[39499] = { name = ru and "Героические наплечные пластины Проклятого Сердца" or "Heroes' Plagueheart Shoulderpads", icon = "INV_Shoulder_25" }
+Bistooltip_items[39500] = { name = ru and "Героические перчатки Проклятого Сердца" or "Heroes' Plagueheart Gloves", icon = "INV_Gauntlets_17" }
+Bistooltip_items[39514] = { name = ru and "Героическая корона веры" or "Heroes' Crown of Faith", icon = "INV_Crown_01" }
+Bistooltip_items[39515] = { name = ru and "Героическое одеяние веры" or "Heroes' Robe of Faith", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[39517] = { name = ru and "Героические поножи веры" or "Heroes' Leggings of Faith", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[39518] = { name = ru and "Героические наплечные пластины веры" or "Heroes' Shoulderpads of Faith", icon = "INV_Shoulder_25" }
+Bistooltip_items[39519] = { name = ru and "Героические перчатки веры" or "Heroes' Gloves of Faith", icon = "INV_Gauntlets_17" }
+Bistooltip_items[39521] = { name = ru and "Героический венец веры" or "Heroes' Circlet of Faith", icon = "INV_Crown_01" }
+Bistooltip_items[39523] = { name = ru and "Героическое облачение веры" or "Heroes' Raiments of Faith", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[39529] = { name = ru and "Героическое оплечье веры" or "Heroes' Mantle of Faith", icon = "INV_Shoulder_25" }
+Bistooltip_items[39530] = { name = ru and "Героические повязки веры" or "Heroes' Handwraps of Faith", icon = "INV_Gauntlets_17" }
+Bistooltip_items[39534] = { name = ru and "Наплечье духа молнии" or "Pauldrons of the Lightning Revenant", icon = "INV_Shoulder_92" }
+Bistooltip_items[39538] = { name = ru and "Героическое одеяние сновидца" or "Heroes' Dreamwalker Robe", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[39543] = { name = ru and "Героические рукавицы сновидца" or "Heroes' Dreamwalker Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39544] = { name = ru and "Героические перчатки сновидца" or "Heroes' Dreamwalker Gloves", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39545] = { name = ru and "Героический капюшон сновидца" or "Heroes' Dreamwalker Cover", icon = "INV_Helmet_15" }
+Bistooltip_items[39547] = { name = ru and "Героические одежды сновидца" or "Heroes' Dreamwalker Vestments", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39548] = { name = ru and "Героическое оплечье сновидца" or "Heroes' Dreamwalker Mantle", icon = "INV_Shoulder_14" }
+Bistooltip_items[39553] = { name = ru and "Героический наголовник сновидца" or "Heroes' Dreamwalker Headguard", icon = "INV_Helmet_15" }
+Bistooltip_items[39554] = { name = ru and "Героические облачения сновидца" or "Heroes' Dreamwalker Raiments", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[39555] = { name = ru and "Героические набедренники сновидца" or "Heroes' Dreamwalker Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[39556] = { name = ru and "Героические наплечные пластины сновидца" or "Heroes' Dreamwalker Shoulderpads", icon = "INV_Shoulder_14" }
+Bistooltip_items[39557] = { name = ru and "Героические боевые перчатки сновидца" or "Heroes' Dreamwalker Handgrips", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39558] = { name = ru and "Героическая кираса костяной косы" or "Heroes' Bonescythe Breastplate", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[39560] = { name = ru and "Героические рукавицы костяной косы" or "Heroes' Bonescythe Gauntlets", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39561] = { name = ru and "Героический полный шлем костяной косы" or "Heroes' Bonescythe Helmet", icon = "INV_Helmet_15" }
+Bistooltip_items[39564] = { name = ru and "Героические ножные латы костяной косы" or "Heroes' Bonescythe Legplates", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[39565] = { name = ru and "Героическое наплечье костяной косы" or "Heroes' Bonescythe Pauldrons", icon = "INV_Shoulder_14" }
+Bistooltip_items[39578] = { name = ru and "Героический головной убор расхитителя гробниц" or "Heroes' Cryptstalker Headpiece", icon = "INV_Helmet_15" }
+Bistooltip_items[39579] = { name = ru and "Героический мундир расхитителя гробниц" or "Heroes' Cryptstalker Tunic", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[39580] = { name = ru and "Героические набедренники расхитителя гробниц" or "Heroes' Cryptstalker Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[39581] = { name = ru and "Героический наплеч расхитителя гробниц" or "Heroes' Cryptstalker Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[39582] = { name = ru and "Героические боевые рукавицы расхитителя гробниц" or "Heroes' Cryptstalker Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39583] = { name = ru and "Героический головной убор Землекрушителя" or "Heroes' Earthshatter Headpiece", icon = "INV_Helmet_15" }
+Bistooltip_items[39588] = { name = ru and "Героический мундир Землекрушителя" or "Heroes' Earthshatter Tunic", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[39589] = { name = ru and "Героические набедренники Землекрушителя" or "Heroes' Earthshatter Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[39591] = { name = ru and "Героические боевые рукавицы Землекрушителя" or "Heroes' Earthshatter Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39592] = { name = ru and "Героический хауберк Землекрушителя" or "Heroes' Earthshatter Hauberk", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[39593] = { name = ru and "Героические перчатки Землекрушителя" or "Heroes' Earthshatter Gloves", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39594] = { name = ru and "Героический шлем Землекрушителя" or "Heroes' Earthshatter Helm", icon = "INV_Helmet_15" }
+Bistooltip_items[39595] = { name = ru and "Героический килт Землекрушителя" or "Heroes' Earthshatter Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[39597] = { name = ru and "Героический нагрудный доспех Землекрушителя" or "Heroes' Earthshatter Chestguard", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[39601] = { name = ru and "Героические захваты Землекрушителя" or "Heroes' Earthshatter Grips", icon = "INV_Gauntlets_25" }
+Bistooltip_items[39602] = { name = ru and "Героический большой шлем Землекрушителя" or "Heroes' Earthshatter Faceguard", icon = "INV_Helmet_15" }
+Bistooltip_items[39603] = { name = ru and "Героический боевой килт Землекрушителя" or "Heroes' Earthshatter War-Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[39605] = { name = ru and "Героический полный шлем неустрашимости" or "Heroes' Dreadnaught Helmet", icon = "INV_Helmet_58" }
+Bistooltip_items[39606] = { name = ru and "Героический боевой доспех неустрашимости" or "Heroes' Dreadnaught Battleplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39608] = { name = ru and "Героические латные наплечники неустрашимости" or "Heroes' Dreadnaught Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[39609] = { name = ru and "Героические рукавицы неустрашимости" or "Heroes' Dreadnaught Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[39610] = { name = ru and "Героический великий шлем неустрашимости" or "Heroes' Dreadnaught Greathelm", icon = "INV_Helmet_58" }
+Bistooltip_items[39611] = { name = ru and "Героическая кираса неустрашимости" or "Heroes' Dreadnaught Breastplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39612] = { name = ru and "Героические набедренники неустрашимости" or "Heroes' Dreadnaught Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[39613] = { name = ru and "Героическое наплечье неустрашимости" or "Heroes' Dreadnaught Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[39617] = { name = ru and "Героический кованый Плетью боевой доспех" or "Heroes' Scourgeborne Battleplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39618] = { name = ru and "Героические кованые Плетью рукавицы" or "Heroes' Scourgeborne Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[39619] = { name = ru and "Героический кованый Плетью шлем" or "Heroes' Scourgeborne Helmet", icon = "INV_Helmet_58" }
+Bistooltip_items[39620] = { name = ru and "Героические кованые Плетью ножные латы" or "Heroes' Scourgeborne Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[39621] = { name = ru and "Героические кованые Плетью латные наплечники" or "Heroes' Scourgeborne Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[39622] = { name = ru and "Героические боевые рукавицы неустрашимости" or "Heroes' Dreadnaught Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[39623] = { name = ru and "Героический кованый Плетью нагрудный доспех" or "Heroes' Scourgeborne Chestguard", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39624] = { name = ru and "Героические кованые Плетью боевые рукавицы" or "Heroes' Scourgeborne Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[39625] = { name = ru and "Героический кованый Плетью большой шлем" or "Heroes' Scourgeborne Faceguard", icon = "INV_Helmet_58" }
+Bistooltip_items[39626] = { name = ru and "Героические кованые Плетью набедренники" or "Heroes' Scourgeborne Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[39627] = { name = ru and "Героическое кованое Плетью наплечье" or "Heroes' Scourgeborne Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[39629] = { name = ru and "Героический мундир искупления" or "Heroes' Redemption Tunic", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39630] = { name = ru and "Героические наголенники искупления" or "Heroes' Redemption Greaves", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[39631] = { name = ru and "Героический наплеч искупления" or "Heroes' Redemption Spaulders", icon = "INV_Shoulder_29" }
+Bistooltip_items[39632] = { name = ru and "Героические перчатки искупления" or "Heroes' Redemption Gloves", icon = "INV_Gauntlets_28" }
+Bistooltip_items[39633] = { name = ru and "Героический нагрудник искупления" or "Heroes' Redemption Chestpiece", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39634] = { name = ru and "Героические рукавицы искупления" or "Heroes' Redemption Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[39637] = { name = ru and "Героические латные наплечники искупления" or "Heroes' Redemption Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[39638] = { name = ru and "Героическая кираса искупления" or "Heroes' Redemption Breastplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[39639] = { name = ru and "Героические боевые рукавицы искупления" or "Heroes' Redemption Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[39640] = { name = ru and "Героический большой шлем искупления" or "Heroes' Redemption Faceguard", icon = "INV_Helmet_58" }
+Bistooltip_items[39642] = { name = ru and "Героические наплечные щитки искупления" or "Heroes' Redemption Shoulderguards", icon = "INV_Shoulder_29" }
+Bistooltip_items[39653] = { name = ru and "Колье предательства" or "Choker of Betrayal", icon = "INV_Jewelry_Necklace_17" }
+Bistooltip_items[39655] = { name = ru and "Колье предавшего" or "Betrayer's Choker", icon = "INV_Jewelry_Necklace_17" }
+Bistooltip_items[39701] = { name = ru and "Шаги Рассвета" or "Dawnwalkers", icon = "INV_Boots_Cloth_05" }
+Bistooltip_items[39702] = { name = ru and "Золотое кольцо арахноида" or "Arachnoid Gold Band", icon = "INV_Bracer_02" }
+Bistooltip_items[39703] = { name = ru and "Захваты расторжения" or "Rescinding Grips", icon = "INV_Gauntlets_10" }
+Bistooltip_items[39704] = { name = ru and "Наплечье Насильственной смерти" or "Pauldrons of Unnatural Death", icon = "INV_Shoulder_75" }
+Bistooltip_items[39706] = { name = ru and "Башмаки Внезапного возмездия" or "Sabatons of Sudden Reprisal", icon = "INV_Boots_Plate_05" }
+Bistooltip_items[39712] = { name = ru and "Самоцветный жезл нерубов" or "Gemmed Wand of the Nerubians", icon = "INV_Wand_16" }
+Bistooltip_items[39714] = { name = ru and "Плетение смерти" or "Webbed Death", icon = "INV_Weapon_Shortblade_58" }
+Bistooltip_items[39716] = { name = ru and "Щит поглощения" or "Shield of Assimilation", icon = "INV_Shield_55" }
+Bistooltip_items[39717] = { name = ru and "Негнущиеся башмаки" or "Inexorable Sabatons", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[39718] = { name = ru and "Боевые рукавицы трупного скарабея" or "Corpse Scarab Handguards", icon = "INV_Gauntlets_03" }
+Bistooltip_items[39719] = { name = ru and "Оплечье певчих цикад" or "Mantle of the Locusts", icon = "INV_Shoulder_72" }
+Bistooltip_items[39720] = { name = ru and "Поножи истощения" or "Leggings of Atrophy", icon = "INV_Pants_Cloth_14" }
+Bistooltip_items[39721] = { name = ru and "Изысканный кушак" or "Sash of the Parlor", icon = "INV_Belt_07" }
+Bistooltip_items[39724] = { name = ru and "Нагрудный доспех сектанта" or "Cult's Chestguard", icon = "INV_Chest_Chain_14" }
+Bistooltip_items[39725] = { name = ru and "Эполеты скорбящего слуги" or "Epaulets of the Grieving Servant", icon = "INV_Shoulder_75" }
+Bistooltip_items[39726] = { name = ru and "Рукавицы черствого сердца" or "Callous-Hearted Gauntlets", icon = "INV_Gauntlets_62" }
+Bistooltip_items[39727] = { name = ru and "Выворачивающие боевые рукавицы" or "Dislocating Handguards", icon = "INV_GAUNTLETS_58" }
+Bistooltip_items[39729] = { name = ru and "Наручи деспота" or "Bracers of the Tyrant", icon = "INV_Bracer_15" }
+Bistooltip_items[39730] = { name = ru and "Вдовья ярость" or "Widow's Fury", icon = "INV_Sword_98" }
+Bistooltip_items[39731] = { name = ru and "Наручники щепетильности" or "Punctilious Bindings", icon = "INV_Bracer_13" }
+Bistooltip_items[39733] = { name = ru and "Перчатки показного уважения" or "Gloves of Token Respect", icon = "INV_Gauntlets_06" }
+Bistooltip_items[39734] = { name = ru and "Наголенники искупления" or "Atonement Greaves", icon = "INV_Boots_Chain_12" }
+Bistooltip_items[39735] = { name = ru and "Пояс ложного достоинства" or "Belt of False Dignity", icon = "INV_Belt_11" }
+Bistooltip_items[39756] = { name = ru and "Мундир предрассудков" or "Tunic of Prejudice", icon = "INV_Chest_Leather_15" }
+Bistooltip_items[39757] = { name = ru and "Идол Поклонения" or "Idol of Worship", icon = "INV_QirajIdol_Strife" }
+Bistooltip_items[39758] = { name = ru and "Челюсть" or "The Jawbone", icon = "INV_Mace_83" }
+Bistooltip_items[39759] = { name = ru and "Отделяемый хитиновый ремень" or "Ablative Chitin Girdle", icon = "INV_Belt_33" }
+Bistooltip_items[39761] = { name = ru and "Поножи заразного быстролапа" or "Infectious Skitterer Leggings", icon = "INV_Pants_Mail_21" }
+Bistooltip_items[39762] = { name = ru and "Пояс разорванной паутины" or "Torn Web Wrapping", icon = "INV_Belt_22" }
+Bistooltip_items[39763] = { name = ru and "Удар призрака" or "Wraith Strike", icon = "INV_Weapon_Hand_09" }
+Bistooltip_items[39764] = { name = ru and "Наручники несчастной жертвы" or "Bindings of the Hapless Prey", icon = "INV_Bracer_14" }
+Bistooltip_items[39765] = { name = ru and "Наручники грешника" or "Sinner's Bindings", icon = "INV_Bracer_07" }
+Bistooltip_items[39766] = { name = ru and "Порождение матриарха" or "Matriarch's Spawn", icon = "INV_Offhand_Naxxramas_D_01" }
+Bistooltip_items[39767] = { name = ru and "Боевой доспех неослабности" or "Undiminished Battleplate", icon = "INV_Chest_Plate08" }
+Bistooltip_items[39996] = { name = ru and "Рельефный алый рубин" or "Bold Scarlet Ruby", icon = "INV_Jewelcrafting_Gem_28" }
+Bistooltip_items[39997] = { name = ru and "Изысканный алый рубин" or "Delicate Scarlet Ruby", icon = "INV_Jewelcrafting_Gem_28" }
+Bistooltip_items[39998] = { name = ru and "Рунический алый рубин" or "Runed Scarlet Ruby", icon = "INV_Jewelcrafting_Gem_28" }
+Bistooltip_items[39999] = { name = ru and "Яркий алый рубин" or "Bright Scarlet Ruby", icon = "INV_Jewelcrafting_Gem_28" }
+Bistooltip_items[40002] = { name = ru and "Растрескавшийся алый рубин" or "Fractured Scarlet Ruby", icon = "INV_Jewelcrafting_Gem_28" }
+Bistooltip_items[40003] = { name = ru and "Ясный алый рубин" or "Precise Scarlet Ruby", icon = "INV_Jewelcrafting_Gem_28" }
+Bistooltip_items[40008] = { name = ru and "Цельный небесный сапфир" or "Solid Sky Sapphire", icon = "INV_Jewelcrafting_Gem_27" }
+Bistooltip_items[40012] = { name = ru and "Сверкающее сияние осени" or "Brilliant Autumn's Glow", icon = "INV_Jewelcrafting_Gem_26" }
+Bistooltip_items[40014] = { name = ru and "Прочное сияние осени" or "Rigid Autumn's Glow", icon = "INV_Jewelcrafting_Gem_26" }
+Bistooltip_items[40017] = { name = ru and "Мягкое сияние осени" or "Quick Autumn's Glow", icon = "INV_Jewelcrafting_Gem_26" }
+Bistooltip_items[40022] = { name = ru and "Царственный сумеречный опал" or "Sovereign Twilight Opal", icon = "INV_Jewelcrafting_Gem_29" }
+Bistooltip_items[40023] = { name = ru and "Изменчивый сумеречный опал" or "Shifting Twilight Opal", icon = "INV_Jewelcrafting_Gem_29" }
+Bistooltip_items[40026] = { name = ru and "Очищенный сумеречный опал" or "Purified Twilight Opal", icon = "INV_Jewelcrafting_Gem_29" }
+Bistooltip_items[40027] = { name = ru and "Королевский сумеречный опал" or "Royal Twilight Opal", icon = "INV_Jewelcrafting_Gem_29" }
+Bistooltip_items[40034] = { name = ru and "Сумеречный опал стража" or "Guardian's Twilight Opal", icon = "INV_Jewelcrafting_Gem_29" }
+Bistooltip_items[40037] = { name = ru and "Покрытый письменами императорский топаз" or "Inscribed Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40038] = { name = ru and "Гравированный императорский топаз" or "Etched Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40041] = { name = ru and "Броский императорский топаз" or "Fierce Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40043] = { name = ru and "Смертоносный императорский топаз" or "Deadly Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40044] = { name = ru and "Блистающий императорский топаз" or "Glinting Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40047] = { name = ru and "Светоносный императорский топаз" or "Luminous Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40048] = { name = ru and "Могущественный императорский топаз" or "Potent Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40049] = { name = ru and "Сокрытый императорский топаз" or "Veiled Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40051] = { name = ru and "Тревожный императорский топаз" or "Reckless Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40052] = { name = ru and "Гибельный императорский топаз" or "Wicked Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40053] = { name = ru and "Нетронутый императорский топаз" or "Pristine Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40055] = { name = ru and "Застывший императорский топаз" or "Stark Monarch Topaz", icon = "INV_Jewelcrafting_Gem_30" }
+Bistooltip_items[40060] = { name = ru and "Изуродованные конечности" or "Distorted Limbs", icon = "INV_Pants_Cloth_26" }
+Bistooltip_items[40061] = { name = ru and "Вибрирующий мундир" or "Quivering Tunic", icon = "INV_Chest_Chain_17" }
+Bistooltip_items[40062] = { name = ru and "Переваренные шелковые одеяния" or "Digested Silken Robes", icon = "INV_Chest_Cloth_44" }
+Bistooltip_items[40063] = { name = ru and "Оплечье разорванного родства" or "Mantle of Shattered Kinship", icon = "INV_Shoulder_11" }
+Bistooltip_items[40064] = { name = ru and "Амулет грома и молний" or "Thunderstorm Amulet", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[40065] = { name = ru and "Испытание глупца" or "Fool's Trial", icon = "INV_Jewelry_Necklace_29Naxxramas" }
+Bistooltip_items[40069] = { name = ru and "Наследие" or "Heritage", icon = "INV_Jewelry_Necklace_27Naxxramas" }
+Bistooltip_items[40071] = { name = ru and "Цепи благоговения" or "Chains of Adoration", icon = "INV_Jewelry_Necklace_28Naxxramas" }
+Bistooltip_items[40074] = { name = ru and "Кольцо Сильнорукого" or "Strong-Handed Ring", icon = "INV_Jewelry_Ring_53Naxxramas" }
+Bistooltip_items[40075] = { name = ru and "Жестокость" or "Ruthlessness", icon = "INV_Jewelry_Ring_48Naxxramas" }
+Bistooltip_items[40080] = { name = ru and "Пропавшая драгоценность" or "Lost Jewel", icon = "INV_Jewelry_Ring_51Naxxramas" }
+Bistooltip_items[40088] = { name = ru and "Насыщенный лесной изумруд" or "Vivid Forest Emerald", icon = "INV_Jewelcrafting_Gem_25" }
+Bistooltip_items[40089] = { name = ru and "Отверделый лесной изумруд" or "Enduring Forest Emerald", icon = "INV_Jewelcrafting_Gem_25" }
+Bistooltip_items[40094] = { name = ru and "Ослепительный лесной изумруд" or "Dazzling Forest Emerald", icon = "INV_Jewelcrafting_Gem_25" }
+Bistooltip_items[40099] = { name = ru and "Сияющий лесной изумруд" or "Shining Forest Emerald", icon = "INV_Jewelcrafting_Gem_25" }
+Bistooltip_items[40100] = { name = ru and "Лучистый лесной изумруд" or "Lambent Forest Emerald", icon = "INV_Jewelcrafting_Gem_25" }
+Bistooltip_items[40104] = { name = ru and "Замысловатый лесной изумруд" or "Intricate Forest Emerald", icon = "INV_Jewelcrafting_Gem_25" }
+Bistooltip_items[40105] = { name = ru and "Усиленный лесной изумруд" or "Energized Forest Emerald", icon = "INV_Jewelcrafting_Gem_25" }
+Bistooltip_items[40107] = { name = ru and "Истертый песком обруч" or "Sand-Worn Band", icon = "INV_Jewelry_Ring_50Naxxramas" }
+Bistooltip_items[40108] = { name = ru and "Воплощение красоты" or "Seized Beauty", icon = "INV_Jewelry_Ring_49Naxxramas" }
+Bistooltip_items[40111] = { name = ru and "Рельефный багровый рубин" or "Bold Cardinal Ruby", icon = "INV_Jewelcrafting_Gem_37" }
+Bistooltip_items[40112] = { name = ru and "Изысканный багровый рубин" or "Delicate Cardinal Ruby", icon = "INV_Jewelcrafting_Gem_37" }
+Bistooltip_items[40113] = { name = ru and "Рунический багровый рубин" or "Runed Cardinal Ruby", icon = "INV_Jewelcrafting_Gem_37" }
+Bistooltip_items[40114] = { name = ru and "Яркий багровый рубин" or "Bright Cardinal Ruby", icon = "INV_Jewelcrafting_Gem_37" }
+Bistooltip_items[40117] = { name = ru and "Растрескавшийся багровый рубин" or "Fractured Cardinal Ruby", icon = "INV_Jewelcrafting_Gem_37" }
+Bistooltip_items[40118] = { name = ru and "Ясный багровый рубин" or "Precise Cardinal Ruby", icon = "INV_Jewelcrafting_Gem_37" }
+Bistooltip_items[40119] = { name = ru and "Цельный величественный циркон" or "Solid Majestic Zircon", icon = "INV_Jewelcrafting_Gem_42" }
+Bistooltip_items[40123] = { name = ru and "Сверкающий царский янтарь" or "Brilliant King's Amber", icon = "INV_Jewelcrafting_Gem_38" }
+Bistooltip_items[40125] = { name = ru and "Прочный царский янтарь" or "Rigid King's Amber", icon = "INV_Jewelcrafting_Gem_38" }
+Bistooltip_items[40128] = { name = ru and "Мягкий царский янтарь" or "Quick King's Amber", icon = "INV_Jewelcrafting_Gem_38" }
+Bistooltip_items[40129] = { name = ru and "Царственный страхолит" or "Sovereign Dreadstone", icon = "inv_jewelcrafting_gem_40" }
+Bistooltip_items[40130] = { name = ru and "Изменчивый страхолит" or "Shifting Dreadstone", icon = "inv_jewelcrafting_gem_40" }
+Bistooltip_items[40133] = { name = ru and "Очищенный страхолит" or "Purified Dreadstone", icon = "inv_jewelcrafting_gem_40" }
+Bistooltip_items[40134] = { name = ru and "Королевский страхолит" or "Royal Dreadstone", icon = "inv_jewelcrafting_gem_40" }
+Bistooltip_items[40141] = { name = ru and "Страхолит стража" or "Guardian's Dreadstone", icon = "inv_jewelcrafting_gem_40" }
+Bistooltip_items[40142] = { name = ru and "Покрытый письменами аметрин" or "Inscribed Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40143] = { name = ru and "Гравированный аметрин" or "Etched Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40146] = { name = ru and "Броский аметрин" or "Fierce Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40147] = { name = ru and "Смертоносный аметрин" or "Deadly Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40148] = { name = ru and "Блистающий аметрин" or "Glinting Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40151] = { name = ru and "Светоносный аметрин" or "Luminous Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40152] = { name = ru and "Могущественный аметрин" or "Potent Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40153] = { name = ru and "Сокрытый аметрин" or "Veiled Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40155] = { name = ru and "Тревожный аметрин" or "Reckless Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40156] = { name = ru and "Гибельный аметрин" or "Wicked Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40159] = { name = ru and "Застывший аметрин" or "Stark Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40162] = { name = ru and "Идеально ограненный аметрин" or "Accurate Ametrine", icon = "inv_jewelcrafting_gem_39" }
+Bistooltip_items[40166] = { name = ru and "Насыщенное Око Зула" or "Vivid Eye of Zul", icon = "inv_jewelcrafting_gem_41" }
+Bistooltip_items[40175] = { name = ru and "Ослепительное Око Зула" or "Dazzling Eye of Zul", icon = "inv_jewelcrafting_gem_41" }
+Bistooltip_items[40179] = { name = ru and "Усиленное Око Зула" or "Energized Eye of Zul", icon = "inv_jewelcrafting_gem_41" }
+Bistooltip_items[40184] = { name = ru and "Хромоноги" or "Crippled Treads", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[40185] = { name = ru and "Наплечные щитки Подходящего момента" or "Shoulderguards of Opportunity", icon = "INV_Shoulder_75" }
+Bistooltip_items[40186] = { name = ru and "Тесные поручи" or "Thrusting Bands", icon = "INV_Bracer_07" }
+Bistooltip_items[40187] = { name = ru and "Башмаки острой боли" or "Poignant Sabatons", icon = "INV_Boots_Plate_03" }
+Bistooltip_items[40188] = { name = ru and "Рукавицы Непослушного" or "Gauntlets of the Disobedient", icon = "INV_Gauntlets_62" }
+Bistooltip_items[40189] = { name = ru and "Ужасающая ярость" or "Angry Dread", icon = "INV_Mace_73" }
+Bistooltip_items[40190] = { name = ru and "Вращающееся острие судьбы" or "Spinning Fate", icon = "INV_ThrowingKnife_08" }
+Bistooltip_items[40191] = { name = ru and "Манускрипт сияния" or "Libram of Radiance", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[40192] = { name = ru and "Проклятый хребет" or "Accursed Spine", icon = "INV_Offhand_Utgarde_D_01" }
+Bistooltip_items[40194] = { name = ru and "Одеяния снежного покрова" or "Blanketing Robes of Snow", icon = "INV_Chest_Cloth_73" }
+Bistooltip_items[40196] = { name = ru and "Набедренники безмятежного целителя" or "Legguards of the Undisturbed", icon = "INV_Pants_Mail_10" }
+Bistooltip_items[40197] = { name = ru and "Перчатки павшего волшебника" or "Gloves of the Fallen Wizard", icon = "INV_Gauntlets_17" }
+Bistooltip_items[40198] = { name = ru and "Поручи порочности" or "Bands of Impurity", icon = "INV_Bracer_13" }
+Bistooltip_items[40200] = { name = ru and "Пояс могущественного заклинания" or "Belt of Potent Chanting", icon = "INV_Belt_25" }
+Bistooltip_items[40201] = { name = ru and "Поножи семимильных шагов" or "Leggings of Colossal Strides", icon = "INV_Pants_03" }
+Bistooltip_items[40203] = { name = ru and "Кираса нестерпимого гнева" or "Breastplate of Tormented Rage", icon = "INV_Chest_Plate09" }
+Bistooltip_items[40204] = { name = ru and "Апостольские набедренники" or "Legguards of the Apostle", icon = "INV_Pants_Plate_20" }
+Bistooltip_items[40205] = { name = ru and "Камуфляжный пояс" or "Stalk-Skin Belt", icon = "INV_Belt_15" }
+Bistooltip_items[40206] = { name = ru and "Пружинные прыгуны" or "Iron-Spring Jumpers", icon = "INV_Boots_Plate_02" }
+Bistooltip_items[40207] = { name = ru and "Печать осведомленности" or "Sigil of Awareness", icon = "INV_Shield_56" }
+Bistooltip_items[40208] = { name = ru and "Укус могильщика" or "Cryptfiend's Bite", icon = "INV_Weapon_Halberd_26" }
+Bistooltip_items[40209] = { name = ru and "Наручники дряхлости" or "Bindings of the Decrepit", icon = "INV_Bracer_17" }
+Bistooltip_items[40233] = { name = ru and "Носитель нежизни" or "The Undeath Carrier", icon = "INV_Staff_86" }
+Bistooltip_items[40234] = { name = ru and "Гнилые одежды Хейгана" or "Heigan's Putrid Vestments", icon = "INV_Chest_Cloth_41" }
+Bistooltip_items[40236] = { name = ru and "Безмятежные отголоски" or "Serene Echoes", icon = "INV_Boots_Cloth_16" }
+Bistooltip_items[40237] = { name = ru and "Потрепанные в извержении сапоги" or "Eruption-Scarred Boots", icon = "INV_Boots_Chain_13" }
+Bistooltip_items[40238] = { name = ru and "Перчатки пляшущего медведя" or "Gloves of the Dancing Bear", icon = "INV_Gauntlets_13" }
+Bistooltip_items[40239] = { name = ru and "Длань Неруба" or "The Hand of Nerub", icon = "INV_Weapon_Hand_05" }
+Bistooltip_items[40240] = { name = ru and "Наголенники бурной воды" or "Greaves of Turbulence", icon = "INV_Pants_Plate_07" }
+Bistooltip_items[40241] = { name = ru and "Ремень единства" or "Girdle of Unity", icon = "INV_Belt_28" }
+Bistooltip_items[40242] = { name = ru and "Гротескные боевые перчатки" or "Grotesque Handgrips", icon = "INV_Gauntlets_05" }
+Bistooltip_items[40243] = { name = ru and "Обмотки подлого обмана" or "Footwraps of Vile Deceit", icon = "INV_Boots_Cloth_02" }
+Bistooltip_items[40244] = { name = ru and "Несбыточный сон" or "The Impossible Dream", icon = "INV_Mace_84" }
+Bistooltip_items[40245] = { name = ru and "Тускнеющий Свет" or "Fading Glow", icon = "INV_Wand_1H_Stratholme_D_02" }
+Bistooltip_items[40246] = { name = ru and "Сапоги порывистого идеалиста" or "Boots of Impetuous Ideals", icon = "INV_Boots_Cloth_12" }
+Bistooltip_items[40249] = { name = ru and "Жилет жизненной силы" or "Vest of Vitality", icon = "INV_Chest_Leather_01" }
+Bistooltip_items[40250] = { name = ru and "Старый зимний плащ" or "Aged Winter Cloak", icon = "INV_Misc_Cape_Naxxramas_01" }
+Bistooltip_items[40251] = { name = ru and "Накидка блеска" or "Shroud of Luminosity", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[40252] = { name = ru and "Плащ затемненного солнца" or "Cloak of the Shadowed Sun", icon = "INV_Misc_Cape_Naxxramas_03" }
+Bistooltip_items[40253] = { name = ru and "Шаль старой девы" or "Shawl of the Old Maid", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[40254] = { name = ru and "Плащ предотвращенной беды" or "Cloak of Averted Crisis", icon = "INV_Misc_Cape_Naxxramas_03" }
+Bistooltip_items[40255] = { name = ru and "Исчезающее проклятие" or "Dying Curse", icon = "INV_Trinket_Naxxramas03" }
+Bistooltip_items[40256] = { name = ru and "Мрачный перезвон" or "Grim Toll", icon = "INV_Trinket_Naxxramas04" }
+Bistooltip_items[40257] = { name = ru and "Кодекс защитника" or "Defender's Code", icon = "INV_Trinket_Naxxramas05" }
+Bistooltip_items[40258] = { name = ru and "Талисман предусмотрительности" or "Forethought Talisman", icon = "INV_Trinket_Naxxramas01" }
+Bistooltip_items[40259] = { name = ru and "Воинский пояс божественной милости" or "Waistguard of Divine Grace", icon = "INV_Belt_28" }
+Bistooltip_items[40260] = { name = ru and "Пояс Страдающих" or "Belt of the Tortured", icon = "INV_Belt_15" }
+Bistooltip_items[40261] = { name = ru and "Грубые обесцвеченные захваты" or "Crude Discolored Battlegrips", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40262] = { name = ru and "Перчатки обдуманного риска" or "Gloves of Calculated Risk", icon = "INV_Gauntlets_26" }
+Bistooltip_items[40263] = { name = ru and "Бестелесный ремень" or "Fleshless Girdle", icon = "INV_Belt_34" }
+Bistooltip_items[40264] = { name = ru and "Гигантский молот Расщепления" or "Split Greathammer", icon = "INV_Mace_78" }
+Bistooltip_items[40265] = { name = ru and "Песнь стрелы" or "Arrowsong", icon = "INV_Weapon_Bow_40" }
+Bistooltip_items[40266] = { name = ru and "Препона Героя" or "Hero's Surrender", icon = "INV_Shield_56" }
+Bistooltip_items[40267] = { name = ru and "Тотем сглаза" or "Totem of Hex", icon = "Spell_Nature_DiseaseCleansingTotem" }
+Bistooltip_items[40268] = { name = ru and "Манускрипт терпимости" or "Libram of Tolerance", icon = "INV_Relics_LibramofTruth" }
+Bistooltip_items[40269] = { name = ru and "Сапоги убеждения" or "Boots of Persuasion", icon = "INV_Boots_Cloth_12" }
+Bistooltip_items[40270] = { name = ru and "Сапоги гноящихся ран" or "Boots of Septic Wounds", icon = "INV_Boots_08" }
+Bistooltip_items[40271] = { name = ru and "Кушак одиночества" or "Sash of Solitude", icon = "INV_Belt_07" }
+Bistooltip_items[40272] = { name = ru and "Ремень гамбита" or "Girdle of the Gambit", icon = "INV_Belt_28" }
+Bistooltip_items[40273] = { name = ru and "Лишняя конечность" or "Surplus Limb", icon = "INV_Offhand_Stratholme_A_02" }
+Bistooltip_items[40274] = { name = ru and "Наручи Свободы" or "Bracers of Liberation", icon = "INV_Bracer_19" }
+Bistooltip_items[40275] = { name = ru and "Испорченный клепаный пояс" or "Depraved Linked Belt", icon = "INV_Belt_18" }
+Bistooltip_items[40277] = { name = ru and "Мундир Вседозволенности" or "Tunic of Indulgence", icon = "INV_Chest_Leather_05" }
+Bistooltip_items[40278] = { name = ru and "Ремень рыцарских подвигов" or "Girdle of Chivalry", icon = "INV_Belt_34" }
+Bistooltip_items[40279] = { name = ru and "Нагрудный доспех Изнемогших" or "Chestguard of the Exhausted", icon = "INV_Chest_Plate09" }
+Bistooltip_items[40280] = { name = ru and "Источник кошмаров" or "Origin of Nightmares", icon = "INV_Staff_90" }
+Bistooltip_items[40281] = { name = ru and "Туманные сумерки" or "Twilight Mist", icon = "INV_Weapon_Shortblade_77" }
+Bistooltip_items[40282] = { name = ru and "Поручи Потока слизи" or "Slime Stream Bands", icon = "INV_Bracer_02" }
+Bistooltip_items[40283] = { name = ru and "Грязенепроницаемый мундир" or "Fallout Impervious Tunic", icon = "INV_Chest_Chain_16" }
+Bistooltip_items[40284] = { name = ru and "Разносчик чумы" or "Plague Igniter", icon = "INV_Wand_1H_Stratholme_D_01" }
+Bistooltip_items[40286] = { name = ru and "Оплечье Совращенного" or "Mantle of the Corrupted", icon = "INV_Shoulder_72" }
+Bistooltip_items[40287] = { name = ru and "Клобук тщеславия" or "Cowl of Vanity", icon = "INV_Helmet_133" }
+Bistooltip_items[40288] = { name = ru and "Наплеч бессвязности" or "Spaulders of Incoherence", icon = "INV_Shoulder_73" }
+Bistooltip_items[40289] = { name = ru and "Нарамник сочувствия" or "Sympathetic Amice", icon = "INV_Shoulder_72" }
+Bistooltip_items[40294] = { name = ru and "Клепаные поножи поганища" or "Riveted Abomination Leggings", icon = "INV_Pants_Plate_02" }
+Bistooltip_items[40296] = { name = ru and "Укрытие безмолвия" or "Cover of Silence", icon = "INV_Helmet_108" }
+Bistooltip_items[40297] = { name = ru and "Башмаки выносливости" or "Sabatons of Endurance", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[40298] = { name = ru and "Большой шлем павших" or "Faceguard of the Succumbed", icon = "INV_Helmet_110" }
+Bistooltip_items[40299] = { name = ru and "Наплечье покинутого" or "Pauldrons of the Abandoned", icon = "INV_Shoulder_73" }
+Bistooltip_items[40300] = { name = ru and "Закатное острие" or "Spire of Sunset", icon = "INV_Staff_82" }
+Bistooltip_items[40301] = { name = ru and "Опояска полярности" or "Cincture of Polarity", icon = "INV_Belt_10" }
+Bistooltip_items[40302] = { name = ru and "Рукавицы благодетеля" or "Benefactor's Gauntlets", icon = "INV_Gauntlets_05" }
+Bistooltip_items[40303] = { name = ru and "Повязки преследуемого" or "Wraps of the Persecuted", icon = "INV_Gauntlets_16" }
+Bistooltip_items[40304] = { name = ru and "Головной убор цветущего гриба" or "Headpiece of Fungal Bloom", icon = "INV_Helmet_108" }
+Bistooltip_items[40305] = { name = ru and "Наплеч самовлюбленности" or "Spaulders of Egotism", icon = "INV_Shoulder_73" }
+Bistooltip_items[40306] = { name = ru and "Наручи нечестивого рыцаря" or "Bracers of the Unholy Knight", icon = "INV_Bracer_18" }
+Bistooltip_items[40315] = { name = ru and "Наплечные пластины тайных искусств" or "Shoulderpads of Secret Arts", icon = "INV_Shoulder_73" }
+Bistooltip_items[40316] = { name = ru and "Рукавицы направляющего касания" or "Gauntlets of Guiding Touch", icon = "INV_Gauntlets_15" }
+Bistooltip_items[40317] = { name = ru and "Ремень Разувия" or "Girdle of Razuvious", icon = "INV_Belt_34" }
+Bistooltip_items[40318] = { name = ru and "Ножные латы сдвоенных ударов" or "Legplates of Double Strikes", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[40319] = { name = ru and "Нагрудник подозрения" or "Chestpiece of Suspicion", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40321] = { name = ru and "Идол падающей звезды" or "Idol of the Shooting Star", icon = "INV_Relics_IdolofRejuvenation" }
+Bistooltip_items[40322] = { name = ru and "Тотем поединка" or "Totem of Dueling", icon = "Spell_Nature_GroundingTotem" }
+Bistooltip_items[40323] = { name = ru and "Досточтимые наручники" or "Esteemed Bindings", icon = "INV_Bracer_08" }
+Bistooltip_items[40324] = { name = ru and "Поручи взаимного уважения" or "Bands of Mutual Respect", icon = "INV_Bracer_12" }
+Bistooltip_items[40325] = { name = ru and "Наручники Пытливого ума" or "Bindings of the Expansive Mind", icon = "INV_Bracer_13" }
+Bistooltip_items[40326] = { name = ru and "Сапоги тщетных мечтаний" or "Boots of Forlorn Wishes", icon = "INV_Boots_Cloth_16" }
+Bistooltip_items[40327] = { name = ru and "Ремень Возмещения" or "Girdle of Recuperation", icon = "INV_Belt_19" }
+Bistooltip_items[40328] = { name = ru and "Шлем необходимой защиты" or "Helm of Vital Protection", icon = "INV_Helmet_110" }
+Bistooltip_items[40329] = { name = ru and "Капюшон исхода" or "Hood of the Exodus", icon = "INV_Helmet_108" }
+Bistooltip_items[40330] = { name = ru and "Наручи непрерывных атак" or "Bracers of Unrelenting Attack", icon = "INV_Bracer_15" }
+Bistooltip_items[40331] = { name = ru and "Поножи неудавшегося побега" or "Leggings of Failed Escape", icon = "INV_Pants_Mail_06" }
+Bistooltip_items[40332] = { name = ru and "Наручи подстрекательства" or "Abetment Bracers", icon = "INV_Bracer_19" }
+Bistooltip_items[40333] = { name = ru and "Поножи быстротечности" or "Leggings of Fleeting Moments", icon = "INV_Pants_Mail_21" }
+Bistooltip_items[40334] = { name = ru and "Отягощенные латные наплечники" or "Burdened Shoulderplates", icon = "INV_Shoulder_75" }
+Bistooltip_items[40335] = { name = ru and "Касание ужаса" or "Touch of Horror", icon = "INV_Mace_80" }
+Bistooltip_items[40336] = { name = ru and "Жизнь и смерть" or "Life and Death", icon = "INV_Sword_121" }
+Bistooltip_items[40337] = { name = ru and "Манускрипт восстановления" or "Libram of Resurgence", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[40338] = { name = ru and "Наручники чаяния" or "Bindings of Yearning", icon = "INV_Bracer_17" }
+Bistooltip_items[40339] = { name = ru and "Клобук Готика" or "Gothik's Cowl", icon = "INV_Helmet_133" }
+Bistooltip_items[40340] = { name = ru and "Шлем высвобожденной энергии" or "Helm of Unleashed Energy", icon = "INV_Helmet_18" }
+Bistooltip_items[40341] = { name = ru and "Кандальный кушак" or "Shackled Cinch", icon = "INV_Belt_25" }
+Bistooltip_items[40342] = { name = ru and "Идол Пробуждения" or "Idol of Awakening", icon = "INV_Misc_TheGoldenCheep" }
+Bistooltip_items[40343] = { name = ru and "Армагеддон" or "Armageddon", icon = "INV_Sword_104" }
+Bistooltip_items[40344] = { name = ru and "Шлем могилы" or "Helm of the Grave", icon = "INV_Helmet_18" }
+Bistooltip_items[40345] = { name = ru and "Нарушенное обещание" or "Broken Promise", icon = "INV_Sword_115" }
+Bistooltip_items[40346] = { name = ru and "Последнее путешествие" or "Final Voyage", icon = "INV_Weapon_Crossbow_25" }
+Bistooltip_items[40347] = { name = ru and "Рукавицы Зелиека" or "Zeliek's Gauntlets", icon = "INV_Gauntlets_54" }
+Bistooltip_items[40349] = { name = ru and "Перчатки мирной кончины" or "Gloves of Peaceful Death", icon = "INV_Gauntlets_24" }
+Bistooltip_items[40350] = { name = ru and "Урна утраченных воспоминаний" or "Urn of Lost Memories", icon = "INV_Offhand_Naxxramas_04" }
+Bistooltip_items[40351] = { name = ru and "Оплечье утомленного мудреца" or "Mantle of the Fatigued Sage", icon = "INV_Shoulder_72" }
+Bistooltip_items[40352] = { name = ru and "Поножи ненасытных теней" or "Leggings of Voracious Shadows", icon = "INV_Pants_Mail_17" }
+Bistooltip_items[40362] = { name = ru and "Перчатки Стремительной реакции" or "Gloves of Fast Reactions", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40363] = { name = ru and "Инкрустированные костью набедренники" or "Bone-Inlaid Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40365] = { name = ru and "Кираса леденящей боли" or "Breastplate of Frozen Pain", icon = "INV_Chest_Plate09" }
+Bistooltip_items[40366] = { name = ru and "Пластинчатый шлем Великого змея" or "Platehelm of the Great Wyrm", icon = "INV_Helmet_110" }
+Bistooltip_items[40367] = { name = ru and "Сапоги великого создания" or "Boots of the Great Construct", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[40368] = { name = ru and "Убийство" or "Murder", icon = "INV_Weapon_Shortblade_84" }
+Bistooltip_items[40369] = { name = ru and "Амулет холодного взрыва" or "Icy Blast Amulet", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[40370] = { name = ru and "Привратник" or "Gatekeeper", icon = "INV_Jewelry_Ring_53Naxxramas" }
+Bistooltip_items[40371] = { name = ru and "Знак отличия Бандита" or "Bandit's Insignia", icon = "INV_Trinket_Naxxramas03" }
+Bistooltip_items[40374] = { name = ru and "Космические огни" or "Cosmic Lights", icon = "INV_Jewelry_Necklace_27Naxxramas" }
+Bistooltip_items[40375] = { name = ru and "Кольцо увядающей красоты" or "Ring of Decaying Beauty", icon = "INV_Jewelry_Ring_50Naxxramas" }
+Bistooltip_items[40376] = { name = ru and "Бриджи поверженного дракона" or "Legwraps of the Defeated Dragon", icon = "INV_Pants_Cloth_16" }
+Bistooltip_items[40377] = { name = ru and "Наплечье Благородного происхождения" or "Noble Birthright Pauldrons", icon = "INV_Shoulder_75" }
+Bistooltip_items[40378] = { name = ru and "Бесконечная жалость" or "Ceaseless Pity", icon = "INV_Jewelry_Necklace_29Naxxramas" }
+Bistooltip_items[40379] = { name = ru and "Набедренники последней обители" or "Legguards of the Boneyard", icon = "INV_Pants_Leather_11" }
+Bistooltip_items[40380] = { name = ru and "Перчатки величия" or "Gloves of Grandeur", icon = "INV_Gauntlets_14" }
+Bistooltip_items[40381] = { name = ru and "Отзывчивость" or "Sympathy", icon = "INV_Chest_Cloth_32" }
+Bistooltip_items[40382] = { name = ru and "Душа умершего" or "Soul of the Dead", icon = "INV_Trinket_Naxxramas03" }
+Bistooltip_items[40383] = { name = ru and "Хватка бедствия" or "Calamity's Grasp", icon = "INV_Weapon_Hand_20" }
+Bistooltip_items[40384] = { name = ru and "Предатель человечества" or "Betrayer of Humanity", icon = "INV_Axe_99" }
+Bistooltip_items[40385] = { name = ru and "Посланник Смертных" or "Envoy of Mortality", icon = "INV_Weapon_Rifle_24" }
+Bistooltip_items[40386] = { name = ru and "Жестокое возмездие" or "Sinister Revenge", icon = "INV_Weapon_Shortblade_92" }
+Bistooltip_items[40387] = { name = ru and "Безграничное честолюбие" or "Boundless Ambition", icon = "INV_Jewelry_Necklace_27Naxxramas" }
+Bistooltip_items[40388] = { name = ru and "Конец пути" or "Journey's End", icon = "INV_Staff_89" }
+Bistooltip_items[40395] = { name = ru and "Факел священного огня" or "Torch of Holy Fire", icon = "INV_Mace_82" }
+Bistooltip_items[40396] = { name = ru and "Переломный момент" or "The Turning Tide", icon = "INV_Sword_130" }
+Bistooltip_items[40398] = { name = ru and "Поножи смертельной самонадеянности" or "Leggings of Mortal Arrogance", icon = "INV_Pants_Cloth_26" }
+Bistooltip_items[40399] = { name = ru and "Перстень показного страдания" or "Signet of Manifested Pain", icon = "INV_Jewelry_Ring_51Naxxramas" }
+Bistooltip_items[40400] = { name = ru and "Стена Ужаса" or "Wall of Terror", icon = "INV_Shield_32" }
+Bistooltip_items[40401] = { name = ru and "Голос разума" or "Voice of Reason", icon = "INV_Shield_63" }
+Bistooltip_items[40402] = { name = ru and "Последний смешок" or "Last Laugh", icon = "INV_Axe_61" }
+Bistooltip_items[40403] = { name = ru and "Пелерина Смертельного врага" or "Drape of the Deadly Foe", icon = "INV_Misc_Cape_Naxxramas_03" }
+Bistooltip_items[40405] = { name = ru and "Накидка недостойного волшебника" or "Cape of the Unworthy Wizard", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[40406] = { name = ru and "Неизбежное поражение" or "Inevitable Defeat", icon = "INV_Mace_1H_Stratholme_D_01" }
+Bistooltip_items[40407] = { name = ru and "Безмолвный сокрушитель" or "Silent Crusader", icon = "INV_Sword_120" }
+Bistooltip_items[40408] = { name = ru and "Навязчивый зов" or "Haunting Call", icon = "INV_Weapon_Shortblade_82" }
+Bistooltip_items[40409] = { name = ru and "Сапоги беглого узника" or "Boots of the Escaped Captive", icon = "INV_Boots_Chain_01" }
+Bistooltip_items[40410] = { name = ru and "Покров Вурдалака" or "Shadow of the Ghoul", icon = "INV_Misc_Cape_Naxxramas_01" }
+Bistooltip_items[40414] = { name = ru and "Наплечные щитки неустрашимого" or "Shoulderguards of the Undaunted", icon = "INV_Shoulder_75" }
+Bistooltip_items[40415] = { name = ru and "Доблестные перчатки ледяного огня" or "Valorous Frostfire Gloves", icon = "INV_Gauntlets_17" }
+Bistooltip_items[40416] = { name = ru and "Доблестный венец ледяного огня" or "Valorous Frostfire Circlet", icon = "INV_Crown_01" }
+Bistooltip_items[40417] = { name = ru and "Доблестные поножи ледяного огня" or "Valorous Frostfire Leggings", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[40418] = { name = ru and "Доблестное атласное одеяние ледяного огня" or "Valorous Frostfire Robe", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[40419] = { name = ru and "Доблестные наплечные пластины ледяного огня" or "Valorous Frostfire Shoulderpads", icon = "INV_Shoulder_25" }
+Bistooltip_items[40420] = { name = ru and "Доблестные перчатки проклятого сердца" or "Valorous Plagueheart Gloves", icon = "INV_Gauntlets_17" }
+Bistooltip_items[40421] = { name = ru and "Доблестный венец проклятого сердца" or "Valorous Plagueheart Circlet", icon = "INV_Crown_01" }
+Bistooltip_items[40422] = { name = ru and "Доблестные поножи проклятого сердца" or "Valorous Plagueheart Leggings", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[40423] = { name = ru and "Доблестное атласное одеяние проклятого сердца" or "Valorous Plagueheart Robe", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[40424] = { name = ru and "Доблестные наплечные пластины проклятого сердца" or "Valorous Plagueheart Shoulderpads", icon = "INV_Shoulder_25" }
+Bistooltip_items[40426] = { name = ru and "Перстень Покоя" or "Signet of the Accord", icon = "INV_Jewelry_Ring_70" }
+Bistooltip_items[40427] = { name = ru and "Обруч Тайных потоков" or "Circle of Arcane Streams", icon = "Spell_Arcane_Blast" }
+Bistooltip_items[40429] = { name = ru and "Багровая сталь" or "Crimson Steel", icon = "INV_Weapon_Hand_18" }
+Bistooltip_items[40430] = { name = ru and "Величественная статуэтка дракона" or "Majestic Dragon Figurine", icon = "INV_Misc_Head_Dragon_Green" }
+Bistooltip_items[40431] = { name = ru and "Неистовство Пяти полетов" or "Fury of the Five Flights", icon = "Spell_Shadow_RainOfFire" }
+Bistooltip_items[40432] = { name = ru and "Изображение души дракона" or "Illustration of the Dragon Soul", icon = "INV_Offhand_Hyjal_D_01" }
+Bistooltip_items[40433] = { name = ru and "Кольцо Драконьего Покоя" or "Wyrmrest Band", icon = "INV_Jewelry_Ring_67" }
+Bistooltip_items[40437] = { name = ru and "Наплечные пластины маскировки" or "Concealment Shoulderpads", icon = "INV_Shoulder_73" }
+Bistooltip_items[40438] = { name = ru and "Эполеты чертога совета" or "Council Chamber Epaulets", icon = "INV_Shoulder_80" }
+Bistooltip_items[40439] = { name = ru and "Оплечье Вечного стража" or "Mantle of the Eternal Sentinel", icon = "INV_Shoulder_73" }
+Bistooltip_items[40445] = { name = ru and "Доблестные перчатки веры" or "Valorous Gloves of Faith", icon = "INV_Gauntlets_17" }
+Bistooltip_items[40446] = { name = ru and "Набедренники Драконьего племени" or "Dragon Brood Legguards", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[40447] = { name = ru and "Доблестная корона веры" or "Valorous Crown of Faith", icon = "INV_Crown_01" }
+Bistooltip_items[40448] = { name = ru and "Доблестные поножи веры" or "Valorous Leggings of Faith", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[40449] = { name = ru and "Доблестное атласное одеяние веры" or "Valorous Robe of Faith", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[40450] = { name = ru and "Доблестные наплечные пластины веры" or "Valorous Shoulderpads of Faith", icon = "INV_Shoulder_25" }
+Bistooltip_items[40451] = { name = ru and "Стекловидный шлем снайпера" or "Hyaline Helm of the Sniper", icon = "INV_Helmet_18" }
+Bistooltip_items[40453] = { name = ru and "Бригантина Великих Аспектов" or "Chestplate of the Great Aspects", icon = "INV_Chest_Plate18" }
+Bistooltip_items[40454] = { name = ru and "Доблестные повязки веры" or "Valorous Handwraps of Faith", icon = "INV_Gauntlets_17" }
+Bistooltip_items[40456] = { name = ru and "Доблестный венец веры" or "Valorous Circlet of Faith", icon = "INV_Crown_01" }
+Bistooltip_items[40457] = { name = ru and "Доблестные штаны веры" or "Valorous Pants of Faith", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[40458] = { name = ru and "Доблестное облачение веры" or "Valorous Raiments of Faith", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[40459] = { name = ru and "Доблестное оплечье веры" or "Valorous Mantle of Faith", icon = "INV_Shoulder_25" }
+Bistooltip_items[40460] = { name = ru and "Доблестные боевые рукавицы сновидца" or "Valorous Dreamwalker Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40461] = { name = ru and "Доблестный головной убор сновидца" or "Valorous Dreamwalker Headpiece", icon = "INV_Helmet_15" }
+Bistooltip_items[40462] = { name = ru and "Доблестные поножи сновидца" or "Valorous Dreamwalker Leggings", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40463] = { name = ru and "Доблестное атласное одеяние сновидца" or "Valorous Dreamwalker Robe", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40465] = { name = ru and "Доблестный наплеч сновидца" or "Valorous Dreamwalker Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[40466] = { name = ru and "Доблестные перчатки сновидца" or "Valorous Dreamwalker Gloves", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40467] = { name = ru and "Доблестный убор сновидца" or "Valorous Dreamwalker Cover", icon = "INV_Helmet_15" }
+Bistooltip_items[40468] = { name = ru and "Доблестные брюки сновидца" or "Valorous Dreamwalker Trousers", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40469] = { name = ru and "Доблестные одежды сновидца" or "Valorous Dreamwalker Vestments", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40470] = { name = ru and "Доблестное оплечье сновидца" or "Valorous Dreamwalker Mantle", icon = "INV_Shoulder_14" }
+Bistooltip_items[40471] = { name = ru and "Доблестное облачение сновидца" or "Valorous Dreamwalker Raiments", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40472] = { name = ru and "Доблестные боевые перчатки сновидца" or "Valorous Dreamwalker Handgrips", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40473] = { name = ru and "Доблестный наголовник сновидца" or "Valorous Dreamwalker Headguard", icon = "INV_Helmet_15" }
+Bistooltip_items[40474] = { name = ru and "Кольцо Волнолова" or "Surge Needle Ring", icon = "INV_JEWELRY_RING_78" }
+Bistooltip_items[40475] = { name = ru and "Баррикада вечности" or "Barricade of Eternity", icon = "INV_Shield_60" }
+Bistooltip_items[40486] = { name = ru and "Ожерелье блистающих покоев" or "Necklace of the Glittering Chamber", icon = "INV_Jewelry_Necklace_32" }
+Bistooltip_items[40488] = { name = ru and "Скипетр Ледяного пика" or "Ice Spire Scepter", icon = "INV_Mace_77" }
+Bistooltip_items[40489] = { name = ru and "Большой посох Нексуса" or "Greatstaff of the Nexus", icon = "INV_Staff_83" }
+Bistooltip_items[40490] = { name = ru and "Некромантские накулачники" or "Necromantic Wristguards", icon = "INV_Bracer_09" }
+Bistooltip_items[40491] = { name = ru and "Буря с градом" or "Hailstorm", icon = "INV_Sword_122" }
+Bistooltip_items[40493] = { name = ru and "Доблестные набедренники сновидца" or "Valorous Dreamwalker Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40494] = { name = ru and "Доблестные наплечные пластины сновидца" or "Valorous Dreamwalker Shoulderpads", icon = "INV_Shoulder_14" }
+Bistooltip_items[40495] = { name = ru and "Доблестная кираса костяной косы" or "Valorous Bonescythe Breastplate", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40496] = { name = ru and "Доблестные рукавицы костяной косы" or "Valorous Bonescythe Gauntlets", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40497] = { name = ru and "Черный лед" or "Black Ice", icon = "INV_Weapon_Halberd17" }
+Bistooltip_items[40499] = { name = ru and "Доблестный шлем костяной косы" or "Valorous Bonescythe Helmet", icon = "INV_Helmet_15" }
+Bistooltip_items[40500] = { name = ru and "Доблестные ножные латы костяной косы" or "Valorous Bonescythe Legplates", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40502] = { name = ru and "Доблестное наплечье костяной косы" or "Valorous Bonescythe Pauldrons", icon = "INV_Shoulder_14" }
+Bistooltip_items[40503] = { name = ru and "Доблестный мундир расхитителя гробниц" or "Valorous Cryptstalker Tunic", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40504] = { name = ru and "Доблестные боевые рукавицы расхитителя гробниц" or "Valorous Cryptstalker Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40505] = { name = ru and "Доблестный головной убор расхитителя гробниц" or "Valorous Cryptstalker Headpiece", icon = "INV_Helmet_15" }
+Bistooltip_items[40506] = { name = ru and "Доблестные набедренники расхитителя гробниц" or "Valorous Cryptstalker Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40507] = { name = ru and "Доблестный наплеч расхитителя гробниц" or "Valorous Cryptstalker Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[40508] = { name = ru and "Доблестный мундир Землекрушителя" or "Valorous Earthshatter Tunic", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40509] = { name = ru and "Доблестные боевые рукавицы Землекрушителя" or "Valorous Earthshatter Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40510] = { name = ru and "Доблестный головной убор Землекрушителя" or "Valorous Earthshatter Headpiece", icon = "INV_Helmet_15" }
+Bistooltip_items[40512] = { name = ru and "Доблестные набедренники Землекрушителя" or "Valorous Earthshatter Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40513] = { name = ru and "Доблестный наплеч Землекрушителя" or "Valorous Earthshatter Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[40514] = { name = ru and "Доблестный хауберк Землекрушителя" or "Valorous Earthshatter Hauberk", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40515] = { name = ru and "Доблестные перчатки Землекрушителя" or "Valorous Earthshatter Gloves", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40516] = { name = ru and "Доблестный шлем Землекрушителя" or "Valorous Earthshatter Helm", icon = "INV_Helmet_15" }
+Bistooltip_items[40517] = { name = ru and "Доблестный килт Землекрушителя" or "Valorous Earthshatter Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40518] = { name = ru and "Доблестные наплечные пластины землекрушителя" or "Valorous Earthshatter Shoulderpads", icon = "INV_Shoulder_14" }
+Bistooltip_items[40519] = { name = ru and "Шаги Малигоса" or "Footsteps of Malygos", icon = "INV_Boots_Chain_13" }
+Bistooltip_items[40520] = { name = ru and "Доблестные захваты Землекрушителя" or "Valorous Earthshatter Grips", icon = "INV_Gauntlets_25" }
+Bistooltip_items[40521] = { name = ru and "Доблестный большой шлем Землекрушителя" or "Valorous Earthshatter Faceguard", icon = "INV_Helmet_15" }
+Bistooltip_items[40522] = { name = ru and "Доблестный боевой килт Землекрушителя" or "Valorous Earthshatter War-Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[40523] = { name = ru and "Доблестный нагрудный доспех Землекрушителя" or "Valorous Earthshatter Chestguard", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[40524] = { name = ru and "Доблестные наплечные щитки Землекрушителя" or "Valorous Earthshatter Shoulderguards", icon = "INV_Shoulder_14" }
+Bistooltip_items[40525] = { name = ru and "Доблестный боевой доспех неустрашимости" or "Valorous Dreadnaught Battleplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[40526] = { name = ru and "Платье хранителя магии" or "Gown of the Spell-Weaver", icon = "INV_Chest_Cloth_73" }
+Bistooltip_items[40527] = { name = ru and "Доблестные рукавицы неустрашимости" or "Valorous Dreadnaught Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40528] = { name = ru and "Доблестный полный шлем неустрашимости" or "Valorous Dreadnaught Helmet", icon = "INV_Helmet_58" }
+Bistooltip_items[40529] = { name = ru and "Доблестные ножные латы неустрашимости" or "Valorous Dreadnaught Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40530] = { name = ru and "Доблестные латные наплечники неустрашимости" or "Valorous Dreadnaught Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[40531] = { name = ru and "Знак Норганнона" or "Mark of Norgannon", icon = "Ability_Hunter_Readiness" }
+Bistooltip_items[40539] = { name = ru and "Нагрудный доспех Отшельника" or "Chestguard of the Recluse", icon = "INV_Chest_Leather_01" }
+Bistooltip_items[40541] = { name = ru and "Боевые рукавицы мерзлого проворства" or "Frosted Adroit Handguards", icon = "INV_Gauntlets_22" }
+Bistooltip_items[40543] = { name = ru and "Шлем синего аспекта" or "Blue Aspect Helm", icon = "INV_Helmet_18" }
+Bistooltip_items[40544] = { name = ru and "Доблестная кираса неустрашимости" or "Valorous Dreadnaught Breastplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[40545] = { name = ru and "Доблестные боевые рукавицы неустрашимости" or "Valorous Dreadnaught Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40546] = { name = ru and "Доблестный великий шлем неустрашимости" or "Valorous Dreadnaught Greathelm", icon = "INV_Helmet_58" }
+Bistooltip_items[40547] = { name = ru and "Доблестные набедренники неустрашимости" or "Valorous Dreadnaught Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40548] = { name = ru and "Доблестное наплечье неустрашимости" or "Valorous Dreadnaught Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[40549] = { name = ru and "Сапоги возобновленного полета" or "Boots of the Renewed Flight", icon = "INV_Boots_Leather_02" }
+Bistooltip_items[40550] = { name = ru and "Доблестный кованый Плетью боевой доспех" or "Valorous Scourgeborne Battleplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[40552] = { name = ru and "Доблестные кованые Плетью рукавицы" or "Valorous Scourgeborne Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40554] = { name = ru and "Доблестные кованый Плетью шлем" or "Valorous Scourgeborne Helmet", icon = "INV_Helmet_58" }
+Bistooltip_items[40555] = { name = ru and "Оплечье Рассеивания" or "Mantle of Dissemination", icon = "INV_Shoulder_72" }
+Bistooltip_items[40556] = { name = ru and "Доблестные кованые Плетью ножные латы" or "Valorous Scourgeborne Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40557] = { name = ru and "Доблестные кованые Плетью наплечники" or "Valorous Scourgeborne Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[40558] = { name = ru and "Магические тяжелоступы" or "Arcanic Tramplers", icon = "INV_Boots_Cloth_16" }
+Bistooltip_items[40559] = { name = ru and "Доблестный кованый Плетью нагрудный доспех" or "Valorous Scourgeborne Chestguard", icon = "INV_Chest_Plate02" }
+Bistooltip_items[40560] = { name = ru and "Поножи безудержного заклинателя" or "Leggings of the Wanton Spellcaster", icon = "INV_Pants_Cloth_24" }
+Bistooltip_items[40561] = { name = ru and "Ремешок безрассудной магии" or "Leash of Heedless Magic", icon = "INV_Belt_10" }
+Bistooltip_items[40562] = { name = ru and "Капюшон рациональности" or "Hood of Rationality", icon = "INV_Helmet_133" }
+Bistooltip_items[40563] = { name = ru and "Доблестные кованые Плетью боевые рукавицы" or "Valorous Scourgeborne Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40564] = { name = ru and "Перчатки зимних забав" or "Winter Spectacle Gloves", icon = "INV_Gauntlets_15" }
+Bistooltip_items[40565] = { name = ru and "Доблестный кованый Плетью большой шлем" or "Valorous Scourgeborne Faceguard", icon = "INV_Helmet_58" }
+Bistooltip_items[40566] = { name = ru and "Аккуратно сплетенный пояс Здравомыслия" or "Unravelling Strands of Sanity", icon = "INV_Belt_25" }
+Bistooltip_items[40567] = { name = ru and "Доблестные кованые Плетью набедренники" or "Valorous Scourgeborne Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40568] = { name = ru and "Доблестное кованое Плетью наплечье" or "Valorous Scourgeborne Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[40569] = { name = ru and "Доблестный мундир искупления" or "Valorous Redemption Tunic", icon = "INV_Chest_Plate02" }
+Bistooltip_items[40570] = { name = ru and "Доблестные перчатки искупления" or "Valorous Redemption Gloves", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40571] = { name = ru and "Доблестный головной убор искупления" or "Valorous Redemption Headpiece", icon = "INV_Helmet_58" }
+Bistooltip_items[40572] = { name = ru and "Доблестные наголенники искупления" or "Valorous Redemption Greaves", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40573] = { name = ru and "Доблестный наплеч искупления" or "Valorous Redemption Spaulders", icon = "INV_Shoulder_29" }
+Bistooltip_items[40574] = { name = ru and "Доблестный нагрудник искупления" or "Valorous Redemption Chestpiece", icon = "INV_Chest_Plate02" }
+Bistooltip_items[40575] = { name = ru and "Доблестные рукавицы искупления" or "Valorous Redemption Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40576] = { name = ru and "Доблестный шлем искупления" or "Valorous Redemption Helm", icon = "INV_Helmet_58" }
+Bistooltip_items[40577] = { name = ru and "Доблестные ножные латы искупления" or "Valorous Redemption Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40578] = { name = ru and "Доблестные латные наплечники искупления" or "Valorous Redemption Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[40579] = { name = ru and "Доблестная кираса искупления" or "Valorous Redemption Breastplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[40580] = { name = ru and "Доблестные боевые рукавицы искупления" or "Valorous Redemption Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[40581] = { name = ru and "Доблестный большой шлем искупления" or "Valorous Redemption Faceguard", icon = "INV_Helmet_58" }
+Bistooltip_items[40583] = { name = ru and "Доблестные набедренники искупления" or "Valorous Redemption Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[40584] = { name = ru and "Доблестные наплечные щитки искупления" or "Valorous Redemption Shoulderguards", icon = "INV_Shoulder_29" }
+Bistooltip_items[40585] = { name = ru and "Печатка Кирин-Тора" or "Signet of the Kirin Tor", icon = "INV_JEWELRY_RING_73" }
+Bistooltip_items[40586] = { name = ru and "Перстень Кирин-Тора" or "Band of the Kirin Tor", icon = "INV_JEWELRY_RING_74" }
+Bistooltip_items[40588] = { name = ru and "Мундир Стража артефакта" or "Tunic of the Artifact Guardian", icon = "INV_Chest_Chain_11" }
+Bistooltip_items[40589] = { name = ru and "Ножные латы владычества" or "Legplates of Sovereignty", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[40590] = { name = ru and "Наплечье высокого гнезда" or "Elevated Lair Pauldrons", icon = "INV_Shoulder_75" }
+Bistooltip_items[40591] = { name = ru and "Башмаки меланхолии" or "Melancholy Sabatons", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[40592] = { name = ru and "Сапоги исцеляющей энергии" or "Boots of Healing Energies", icon = "INV_Boots_Chain_08" }
+Bistooltip_items[40594] = { name = ru and "Наплеч безжизненности" or "Spaulders of Catatonia", icon = "INV_Shoulder_75" }
+Bistooltip_items[40602] = { name = ru and "Одеяния перемен" or "Robes of Mutation", icon = "INV_Chest_Cloth_32" }
+Bistooltip_items[40678] = { name = ru and "Подвеска Отверженного героя" or "Pendant of the Outcast Hero", icon = "INV_Jewelry_Necklace_29Naxxramas" }
+Bistooltip_items[40679] = { name = ru and "Цепочечный военный латный воротник" or "Chained Military Gorget", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[40680] = { name = ru and "Обвивающие цепи полированного золота" or "Encircling Burnished Gold Chains", icon = "INV_Jewelry_Necklace_27Naxxramas" }
+Bistooltip_items[40681] = { name = ru and "Плетеное колье Света" or "Lattice Choker of Light", icon = "INV_Jewelry_Necklace_28Naxxramas" }
+Bistooltip_items[40682] = { name = ru and "Солнечные часы изгнанника" or "Sundial of the Exiled", icon = "Ability_Hunter_Readiness" }
+Bistooltip_items[40684] = { name = ru and "Правдивое зеркальце" or "Mirror of Truth", icon = "INV_Jewelry_Talisman_08" }
+Bistooltip_items[40685] = { name = ru and "Яйцо смертной сущности" or "The Egg of Mortal Essence", icon = "INV_Egg_05" }
+Bistooltip_items[40688] = { name = ru and "Варварский шнурованный ремень Верданго" or "Verdungo's Barbarian Cord", icon = "INV_Belt_13" }
+Bistooltip_items[40689] = { name = ru and "Воинский пояс одушевленного железа" or "Waistguard of Living Iron", icon = "INV_Belt_29" }
+Bistooltip_items[40691] = { name = ru and "Медитационная опояска Магрота" or "Magroth's Meditative Cincture", icon = "INV_Belt_15" }
+Bistooltip_items[40692] = { name = ru and "Серебряный кольчужный пояс Верисы" or "Vereesa's Silver Chain Belt", icon = "INV_Belt_18" }
+Bistooltip_items[40693] = { name = ru and "Бисерный пояс шаманского видения" or "Beadwork Belt of Shamanic Vision", icon = "INV_Belt_23" }
+Bistooltip_items[40694] = { name = ru and "Пояс Джораха из шкуры кроколиска" or "Jorach's Crocolisk Skin Belt", icon = "INV_Belt_26" }
+Bistooltip_items[40696] = { name = ru and "Плисовый кушак Гузбы" or "Plush Sash of Guzbah", icon = "INV_Belt_07" }
+Bistooltip_items[40697] = { name = ru and "Ремень изысканных храмовых садов" or "Elegant Temple Gardens' Girdle", icon = "INV_Belt_08" }
+Bistooltip_items[40698] = { name = ru and "Охранитель Аметистовой цитадели" or "Ward of the Violet Citadel", icon = "INV_Offhand_Dalaran_D_01" }
+Bistooltip_items[40699] = { name = ru and "Книга малоизвестных снадобий" or "Handbook of Obscure Remedies", icon = "INV_Misc_Book_06" }
+Bistooltip_items[40700] = { name = ru and "Защитная баррикада Света" or "Protective Barricade of the Light", icon = "INV_Shield_60" }
+Bistooltip_items[40701] = { name = ru and "Брошенная пластина брони Крайгила" or "Crygil's Discarded Plate Panel", icon = "INV_Shield_41" }
+Bistooltip_items[40702] = { name = ru and "Потрошитель Рольфсена" or "Rolfsen's Ripper", icon = "INV_Weapon_Shortblade_88" }
+Bistooltip_items[40703] = { name = ru and "Травокос" or "Grasscutter", icon = "INV_Sword_123" }
+Bistooltip_items[40704] = { name = ru and "Гордыня" or "Pride", icon = "INV_Weapon_Hand_06" }
+Bistooltip_items[40705] = { name = ru and "Манускрипт обновления" or "Libram of Renewal", icon = "INV_Relics_LibramofGrace" }
+Bistooltip_items[40707] = { name = ru and "Манускрипт преграды" or "Libram of Obstruction", icon = "INV_Relics_LibramofTruth" }
+Bistooltip_items[40708] = { name = ru and "Тотем Обители стихий" or "Totem of the Elemental Plane", icon = "Spell_Nature_UnrelentingStorm" }
+Bistooltip_items[40709] = { name = ru and "Тотем растущих лесов" or "Totem of Forest Growth", icon = "INV_Relics_TotemofLife" }
+Bistooltip_items[40712] = { name = ru and "Идол постоянного обновления" or "Idol of Steadfast Renewal", icon = "Spell_Arcane_Arcane03" }
+Bistooltip_items[40713] = { name = ru and "Идол прожорливого зверя" or "Idol of the Ravenous Beast", icon = "INV_Relics_IdolofFerocity" }
+Bistooltip_items[40714] = { name = ru and "Печать недрогнувшего рыцаря" or "Sigil of the Unfaltering Knight", icon = "INV_Shield_56" }
+Bistooltip_items[40715] = { name = ru and "Печать Неспокойных снов" or "Sigil of Haunted Dreams", icon = "INV_Shield_56" }
+Bistooltip_items[40716] = { name = ru and "Крылатые клинки Лиллехоффа" or "Lillehoff's Winged Blades", icon = "INV_ThrowingKnife_07" }
+Bistooltip_items[40717] = { name = ru and "Кольцо непобедимости" or "Ring of Invincibility", icon = "INV_Jewelry_Ring_47" }
+Bistooltip_items[40718] = { name = ru and "Перстень неприступной крепости" or "Signet of the Impregnable Fortress", icon = "INV_Jewelry_Ring_46" }
+Bistooltip_items[40719] = { name = ru and "Кольцо растекающейся магии" or "Band of Channeled Magic", icon = "INV_Jewelry_Ring_68" }
+Bistooltip_items[40720] = { name = ru and "Обновление жизни" or "Renewal of Life", icon = "INV_Jewelry_Ring_69" }
+Bistooltip_items[40721] = { name = ru and "Плащ из шкуры молотоголовой акулы" or "Hammerhead Sharkskin Cloak", icon = "INV_Misc_Cape_05" }
+Bistooltip_items[40722] = { name = ru and "Платиновый сетчатый плащ" or "Platinum Mesh Cloak", icon = "INV_Misc_Cape_20" }
+Bistooltip_items[40723] = { name = ru and "Маскировка Кумихо" or "Disguise of the Kumiho", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[40724] = { name = ru and "Плащ из перьев кеа" or "Cloak of Kea Feathers", icon = "INV_Misc_Cape_17" }
+Bistooltip_items[40733] = { name = ru and "Боевые поручи дозорной-охотницы" or "Wristbands of the Sentinel Huntress", icon = "INV_Bracer_15" }
+Bistooltip_items[40734] = { name = ru and "Наручи даларанских брустверов" or "Bracers of Dalaran's Parapets", icon = "INV_Bracer_14" }
+Bistooltip_items[40736] = { name = ru and "Боевые наручи башенного лучника" or "Armguard of the Tower Archer", icon = "INV_Bracer_02" }
+Bistooltip_items[40738] = { name = ru and "Напульсники головореза" or "Wristwraps of the Cutthroat", icon = "INV_Bracer_16" }
+Bistooltip_items[40740] = { name = ru and "Напульсники астрального путешественника" or "Wraps of the Astral Traveler", icon = "INV_Bracer_18" }
+Bistooltip_items[40741] = { name = ru and "Манжеты тайного правителя" or "Cuffs of the Shadow Ascendant", icon = "INV_Bracer_07" }
+Bistooltip_items[40742] = { name = ru and "Стальные сапоги со шпорами" or "Bladed Steelboots", icon = "INV_Boots_Plate_02" }
+Bistooltip_items[40743] = { name = ru and "Сотрясающие землю ботинки Кизока" or "Kyzoc's Ground Stompers", icon = "INV_Boots_Plate_08" }
+Bistooltip_items[40746] = { name = ru and "Сапоги-ледоступы" or "Pack-Ice Striders", icon = "INV_Boots_Chain_03" }
+Bistooltip_items[40748] = { name = ru and "Сапоги капитана Эллис" or "Boots of Captain Ellis", icon = "INV_Boots_08" }
+Bistooltip_items[40750] = { name = ru and "Экспедиционные сапоги Ксинтора" or "Xintor's Expeditionary Boots", icon = "INV_Boots_Cloth_03" }
+Bistooltip_items[40751] = { name = ru and "Туфли света небес" or "Slippers of the Holy Light", icon = "INV_Boots_Cloth_09" }
+Bistooltip_items[40767] = { name = ru and "Усилитель звука" or "Sonic Booster", icon = "INV_Gizmo_GoblinBoomBox_01" }
+Bistooltip_items[40822] = { name = ru and "Печать Заледеневшей совести" or "Sigil of the Frozen Conscience", icon = "INV_Shield_56" }
+Bistooltip_items[40867] = { name = ru and "Печать Дикого оленя" or "Sigil of the Wild Buck", icon = "INV_Shield_56" }
+Bistooltip_items[40877] = { name = ru and "Ремень триумфа злобного гладиатора" or "Hateful Gladiator's Girdle of Triumph", icon = "INV_Belt_14" }
+Bistooltip_items[40878] = { name = ru and "Наголенники триумфа злобного гладиатора" or "Hateful Gladiator's Greaves of Triumph", icon = "INV_Boots_Plate_01" }
+Bistooltip_items[40887] = { name = ru and "Наручи триумфа злобного гладиатора" or "Hateful Gladiator's Bracers of Triumph", icon = "INV_Bracer_17" }
+Bistooltip_items[41167] = { name = ru and "Прицел \"Пронзатель сердец\"" or "Heartseeker Scope", icon = "INV_Misc_Spyglass_02" }
+Bistooltip_items[41168] = { name = ru and "Бронированный боевой дробовик" or "Armor Plated Combat Shotgun", icon = "INV_Weapon_Rifle_19" }
+Bistooltip_items[41257] = { name = ru and "Разрушитель из титановой стали" or "Titansteel Destroyer", icon = "INV_Mace_84" }
+Bistooltip_items[41285] = { name = ru and "Хаотический алмаз небесного сияния" or "Chaotic Skyflare Diamond", icon = "INV_Jewelcrafting_IceDiamond_02" }
+Bistooltip_items[41344] = { name = ru and "Шлем властности" or "Helm of Command", icon = "INV_Helmet_130" }
+Bistooltip_items[41345] = { name = ru and "Устрашающие ножные латы" or "Daunting Legplates", icon = "INV_Pants_Plate_16" }
+Bistooltip_items[41355] = { name = ru and "Наручники отмщения" or "Vengeance Bindings", icon = "INV_Bracer_09" }
+Bistooltip_items[41380] = { name = ru and "Алмаз строгого землеправителя" or "Austere Earthsiege Diamond", icon = "INV_Jewelcrafting_ShadowSpirit_02" }
+Bistooltip_items[41383] = { name = ru and "Костекрушитель из титановой стали" or "Titansteel Bonecrusher", icon = "INV_Mace_87" }
+Bistooltip_items[41384] = { name = ru and "Булава стража из титановой стали" or "Titansteel Guardian", icon = "INV_Mace_87" }
+Bistooltip_items[41386] = { name = ru and "Шипастый шлем из титановой стали" or "Spiked Titansteel Helm", icon = "INV_Helmet_134" }
+Bistooltip_items[41387] = { name = ru and "Закаленный шлем из титановой стали" or "Tempered Titansteel Helm", icon = "INV_Helmet_134" }
+Bistooltip_items[41392] = { name = ru and "Закаленные сапоги из титановой стали" or "Tempered Titansteel Treads", icon = "INV_Boots_Plate_08" }
+Bistooltip_items[41398] = { name = ru and "Алмаз жестокого землеправителя" or "Relentless Earthsiege Diamond", icon = "INV_Jewelcrafting_ShadowSpirit_02" }
+Bistooltip_items[41401] = { name = ru and "Провидческий алмаз землеправителя" or "Insightful Earthsiege Diamond", icon = "INV_Jewelcrafting_ShadowSpirit_02" }
+Bistooltip_items[41550] = { name = ru and "Наплечники из сумеречной ткани" or "Duskweave Shoulders", icon = "INV_Shoulder_72" }
+Bistooltip_items[41553] = { name = ru and "Черные поножи из сумеречной ткани" or "Black Duskweave Leggings", icon = "INV_Pants_Cloth_11" }
+Bistooltip_items[41555] = { name = ru and "Черные напульсники из сумеречной ткани" or "Black Duskweave Wristwraps", icon = "INV_Bracer_11" }
+Bistooltip_items[41602] = { name = ru and "Сверкающая чародейская нить" or "Brilliant Spellthread", icon = "Spell_Nature_AstralRecalGroup" }
+Bistooltip_items[41604] = { name = ru and "Сапфировая чародейская нить" or "Sapphire Spellthread", icon = "Spell_Nature_AstralRecalGroup" }
+Bistooltip_items[41609] = { name = ru and "Тончайший плащ" or "Wispcloak", icon = "INV_Misc_Cape_02" }
+Bistooltip_items[41610] = { name = ru and "Плащ смертельной стужи" or "Deathchill Cloak", icon = "INV_Misc_Cape_02" }
+Bistooltip_items[41827] = { name = ru and "Пояс триумфа злобного гладиатора" or "Hateful Gladiator's Belt of Triumph", icon = "INV_Belt_12" }
+Bistooltip_items[41828] = { name = ru and "Сапоги триумфа злобного гладиатора" or "Hateful Gladiator's Boots of Triumph", icon = "INV_Boots_Cloth_05" }
+Bistooltip_items[41830] = { name = ru and "Наручные обмотки триумфа злобного гладиатора" or "Hateful Gladiator's Armwraps of Triumph", icon = "INV_Bracer_09" }
+Bistooltip_items[41878] = { name = ru and "Манжеты спасения злобного гладиатора" or "Hateful Gladiator's Cuffs of Salvation", icon = "INV_Bracer_02" }
+Bistooltip_items[41879] = { name = ru and "Туфли спасения злобного гладиатора" or "Hateful Gladiator's Slippers of Salvation", icon = "INV_Boots_Cloth_12" }
+Bistooltip_items[41907] = { name = ru and "Манжеты господства злобного гладиатора" or "Hateful Gladiator's Cuffs of Dominance", icon = "INV_Bracer_02" }
+Bistooltip_items[41984] = { name = ru and "Шляпа безрадостной судьбы" or "Hat of Wintry Doom", icon = "INV_Helmet_29" }
+Bistooltip_items[42021] = { name = ru and "Подвеска победы злобного гладиатора" or "Hateful Gladiator's Pendant of Victory", icon = "INV_Jewelry_Necklace_36" }
+Bistooltip_items[42023] = { name = ru and "Подвеска порабощения злобного гладиатора" or "Hateful Gladiator's Pendant of Subjugation", icon = "INV_Jewelry_Necklace_36" }
+Bistooltip_items[42024] = { name = ru and "Подвеска влияния злобного гладиатора" or "Hateful Gladiator's Pendant of Ascendancy", icon = "INV_Jewelry_Necklace_36" }
+Bistooltip_items[42056] = { name = ru and "Плащ порабощения злобного гладиатора" or "Hateful Gladiator's Cloak of Subjugation", icon = "INV_Misc_Cape_19" }
+Bistooltip_items[42057] = { name = ru and "Плащ влияния злобного гладиатора" or "Hateful Gladiator's Cloak of Ascendancy", icon = "INV_Misc_Cape_19" }
+Bistooltip_items[42061] = { name = ru and "Плащ победы злобного гладиатора" or "Hateful Gladiator's Cloak of Victory", icon = "INV_Misc_Cape_19" }
+Bistooltip_items[42102] = { name = ru and "Одеяние из колдовской ткани" or "Spellweave Robe", icon = "INV_Chest_Cloth_41" }
+Bistooltip_items[42113] = { name = ru and "Перчатки из колдовской ткани" or "Spellweave Gloves", icon = "INV_Gauntlets_06" }
+Bistooltip_items[42208] = { name = ru and "Колун смертоносного гладиатора" or "Deadly Gladiator's Cleaver", icon = "INV_Axe_97" }
+Bistooltip_items[42248] = { name = ru and "Нож смертоносного гладиатора" or "Deadly Gladiator's Shiv", icon = "INV_Weapon_Shortblade_90" }
+Bistooltip_items[42285] = { name = ru and "Тесак смертоносного гладиатора" or "Deadly Gladiator's Slicer", icon = "INV_Sword_86" }
+Bistooltip_items[42317] = { name = ru and "Лабрисса смертоносного гладиатора" or "Deadly Gladiator's Decapitator", icon = "INV_Axe_98" }
+Bistooltip_items[42322] = { name = ru and "Костомол смертоносного гладиатора" or "Deadly Gladiator's Bonegrinder", icon = "INV_Hammer_31" }
+Bistooltip_items[42339] = { name = ru and "Ожерелье Кровавого солнца" or "Blood Sun Necklace", icon = "INV_Jewelry_Necklace_15" }
+Bistooltip_items[42341] = { name = ru and "Статуэтка рубинового зайца" or "Figurine - Ruby Hare", icon = "INV_Jewelcrafting_CrimsonHare" }
+Bistooltip_items[42346] = { name = ru and "Чародейский клинок смертоносного гладиатора" or "Deadly Gladiator's Spellblade", icon = "INV_Weapon_Shortblade_91" }
+Bistooltip_items[42395] = { name = ru and "Статуэтка сумеречной змеи" or "Figurine - Twilight Serpent", icon = "INV_Jewelcrafting_PurpleSerpent" }
+Bistooltip_items[42413] = { name = ru and "Статуэтка сапфировой совы" or "Figurine - Sapphire Owl", icon = "INV_Jewelcrafting_AzureOwl" }
+Bistooltip_items[42435] = { name = ru and "Пронзатель из титановой стали" or "Titansteel Shanker", icon = "INV_Weapon_Shortblade_76" }
+Bistooltip_items[42485] = { name = ru and "Винтовка смертоносного гладиатора" or "Deadly Gladiator's Rifle", icon = "INV_Weapon_Rifle_31" }
+Bistooltip_items[42508] = { name = ru and "Осадный щит из титановой стали" or "Titansteel Shield Wall", icon = "INV_Shield_60" }
+Bistooltip_items[42549] = { name = ru and "Бронированные титановые очки" or "Armored Titanium Goggles", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[42550] = { name = ru and "Спектральный выявитель слабости" or "Weakness Spectralizers", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[42551] = { name = ru and "Снегозащитные очки острого зрения" or "Truesight Ice Blinders", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[42552] = { name = ru and "Заряженные титановые очки" or "Charged Titanium Specs", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[42553] = { name = ru and "Затуманивающие взор очки" or "Visage Liquification Goggles", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[42554] = { name = ru and "Очки с зелеными стеклами" or "Greensight Gogs", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[42555] = { name = ru and "Электропотоковое улучшение зрения" or "Electroflux Sight Enhancers", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[42564] = { name = ru and "Барьер смертоносного гладиатора" or "Deadly Gladiator's Barrier", icon = "INV_Shield_61" }
+Bistooltip_items[42607] = { name = ru and "Тотем неукротимости смертоносного гладиатора" or "Deadly Gladiator's Totem of Indomitability", icon = "Spell_Nature_SlowingTotem" }
+Bistooltip_items[42608] = { name = ru and "Тотем неукротимости гневного гладиатора" or "Furious Gladiator's Totem of Indomitability", icon = "Spell_Nature_SlowingTotem" }
+Bistooltip_items[42620] = { name = ru and "Печать раздора смертоносного гладиатора" or "Deadly Gladiator's Sigil of Strife", icon = "INV_Shield_56" }
+Bistooltip_items[42642] = { name = ru and "Титановое кольцо сотрясения" or "Titanium Impact Band", icon = "INV_Jewelry_Ring_55" }
+Bistooltip_items[42643] = { name = ru and "Титановое кольцо стража земли" or "Titanium Earthguard Ring", icon = "INV_Jewelry_Ring_59" }
+Bistooltip_items[42644] = { name = ru and "Титановое кольцо чародейского удара" or "Titanium Spellshock Ring", icon = "INV_Jewelry_Ring_63" }
+Bistooltip_items[42645] = { name = ru and "Титановое колье сотрясения" or "Titanium Impact Choker", icon = "INV_Jewelry_Necklace_14" }
+Bistooltip_items[42646] = { name = ru and "Титановая цепь стража земли" or "Titanium Earthguard Chain", icon = "INV_Jewelry_Necklace_33" }
+Bistooltip_items[42647] = { name = ru and "Титановое ожерелье чародейского удара" or "Titanium Spellshock Necklace", icon = "INV_Jewelry_Necklace_35" }
+Bistooltip_items[42702] = { name = ru and "Зачарованная слеза" or "Enchanted Tear", icon = "INV_Misc_Gem_Pearl_12" }
+Bistooltip_items[42842] = { name = ru and "Отделанные мехом согревающие наплечники" or "Fur-Lined Shoulder Warmers", icon = "INV_Shoulder_06" }
+Bistooltip_items[42852] = { name = ru and "Манускрипт стойкости смертоносного гладиатора" or "Deadly Gladiator's Libram of Fortitude", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[42853] = { name = ru and "Манускрипт стойкости гневного гладиатора" or "Furious Gladiator's Libram of Fortitude", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[42987] = { name = ru and "Карта Новолуния: Величие" or "Darkmoon Card: Greatness", icon = "INV_Inscription_TarotGreatness" }
+Bistooltip_items[42988] = { name = ru and "Карта Новолуния: Иллюзия" or "Darkmoon Card: Illusion", icon = "INV_Inscription_TarotIllusion" }
+Bistooltip_items[42990] = { name = ru and "Карта Новолуния: Смерть" or "Darkmoon Card: Death", icon = "INV_Inscription_TarotDeath" }
+Bistooltip_items[43085] = { name = ru and "Королевский рыцарский щит Лордерона" or "Royal Crest of Lordaeron", icon = "INV_Shield_58" }
+Bistooltip_items[43131] = { name = ru and "Наручи орлиной погибели" or "Eaglebane Bracers", icon = "INV_Bracer_06" }
+Bistooltip_items[43186] = { name = ru and "Касание ледяного вопля" or "Iceshrieker's Touch", icon = "INV_Wand_1H_Stratholme_D_01" }
+Bistooltip_items[43198] = { name = ru and "Оплечье Волхана" or "Mantle of Volkhan", icon = "INV_Shoulder_92" }
+Bistooltip_items[43213] = { name = ru and "Рукавицы бдительности" or "Gauntlets of Vigilance", icon = "INV_Gauntlets_26" }
+Bistooltip_items[43251] = { name = ru and "Кольцо алых теней" or "Ring of Scarlet Shadows", icon = "INV_Jewelry_Ring_AhnQiraj_06" }
+Bistooltip_items[43253] = { name = ru and "Кольцо хладных слез" or "Ring of Northern Tears", icon = "INV_Jewelry_Ring_38" }
+Bistooltip_items[43281] = { name = ru and "Лезвие Забвения" or "Edge of Oblivion", icon = "INV_Axe_83" }
+Bistooltip_items[43282] = { name = ru and "Подвеска Искательницы Теней" or "Shadowseeker's Pendant", icon = "INV_Jewelry_Necklace_AhnQiraj_03" }
+Bistooltip_items[43283] = { name = ru and "Покров Подземного водопада" or "Subterranean Waterfall Shroud", icon = "INV_Misc_Cape_05" }
+Bistooltip_items[43284] = { name = ru and "Аманитарский самострел" or "Amanitar Skullbow", icon = "INV_Weapon_Crossbow_22" }
+Bistooltip_items[43285] = { name = ru and "Амулет мечущего заклятия" or "Amulet of the Spell Flinger", icon = "INV_Jewelry_Necklace_AhnQiraj_01" }
+Bistooltip_items[43286] = { name = ru and "Набедренники обрушивающихся атак" or "Legguards of Swarming Attacks", icon = "INV_Pants_Mail_07" }
+Bistooltip_items[43287] = { name = ru and "Повязки с шелковой отстрочкой" or "Silken Bridge Handwraps", icon = "INV_Gauntlets_16" }
+Bistooltip_items[43309] = { name = ru and "Амулет панического бегства" or "Amulet of the Stampede", icon = "INV_Jewelry_Necklace_24" }
+Bistooltip_items[43310] = { name = ru and "Чеканная бригантина Эка" or "Engraved Chestplate of Eck", icon = "INV_Chest_Plate13" }
+Bistooltip_items[43311] = { name = ru and "Шлем Святилища" or "Helmet of the Shrine", icon = "INV_Helmet_104" }
+Bistooltip_items[43312] = { name = ru and "Грязные обмотки горлоков" or "Gorloc Muddy Footwraps", icon = "INV_Boots_Leather01" }
+Bistooltip_items[43363] = { name = ru and "Накидка визга" or "Screeching Cape", icon = "INV_Misc_Cape_21" }
+Bistooltip_items[43375] = { name = ru and "Брюки араккоа" or "Trousers of the Arakkoa", icon = "INV_Pants_Cloth_11" }
+Bistooltip_items[43387] = { name = ru and "Латные наплечники наблюдателя" or "Shoulderplates of the Beholder", icon = "INV_Shoulder_92" }
+Bistooltip_items[43401] = { name = ru and "Пропитанное водой одеяние" or "Water-Drenched Robe", icon = "INV_Chest_Cloth_41" }
+Bistooltip_items[43402] = { name = ru and "Наголенники Уничтожителя" or "The Obliterator Greaves", icon = "INV_Boots_Plate_05" }
+Bistooltip_items[43403] = { name = ru and "Покров Тьмы" or "Shroud of Darkness", icon = "INV_Helmet_104" }
+Bistooltip_items[43405] = { name = ru and "Башмаки Эрекема" or "Sabatons of Erekem", icon = "INV_Boots_Chain_08" }
+Bistooltip_items[43406] = { name = ru and "Плащ кровоточащей раны" or "Cloak of the Gushing Wound", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[43407] = { name = ru and "Палица Удара бури" or "Stormstrike Mace", icon = "INV_Mace_61" }
+Bistooltip_items[43408] = { name = ru and "Перстень Отражающих лучей" or "Solitaire of Reflecting Beams", icon = "INV_Jewelry_Ring_55" }
+Bistooltip_items[43409] = { name = ru and "Изъеденная слюной пика" or "Saliva Corroded Pike", icon = "INV_Weapon_Halberd_20" }
+Bistooltip_items[43433] = { name = ru and "Наплечные пластины потрошителя" or "Eviscerator's Shoulderpads", icon = "INV_Shoulder_87" }
+Bistooltip_items[43458] = { name = ru and "Набедренники тяжелых увечий" or "Giantmaim Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[43459] = { name = ru and "Наручи тяжелых увечий" or "Giantmaim Bracers", icon = "INV_Bracer_15" }
+Bistooltip_items[43461] = { name = ru and "Кираса загробника" or "Revenant's Breastplate", icon = "INV_Chest_Chain_13" }
+Bistooltip_items[43469] = { name = ru and "Ботфорты загробника" or "Revenant's Treads", icon = "INV_Boots_Chain_06" }
+Bistooltip_items[43481] = { name = ru and "Тролльский тканый наплеч" or "Trollwoven Spaulders", icon = "INV_Shoulder_87" }
+Bistooltip_items[43484] = { name = ru and "Тролльский тканый ремень" or "Trollwoven Girdle", icon = "INV_Belt_23" }
+Bistooltip_items[43495] = { name = ru and "Набедренники земледарения" or "Earthgiving Legguards", icon = "INV_Pants_Leather_04" }
+Bistooltip_items[43500] = { name = ru and "Ножные латы с подкладкой" or "Bolstered Legplates", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[43502] = { name = ru and "Сапоги земледарения" or "Earthgiving Boots", icon = "INV_Boots_Cloth_07" }
+Bistooltip_items[43565] = { name = ru and "Надежная накидка из нерубской шкуры" or "Durable Nerubhide Cape", icon = "INV_Misc_Cape_14" }
+Bistooltip_items[43566] = { name = ru and "Плащ ледяного убийцы" or "Ice Striker's Cloak", icon = "INV_Misc_Cape_13" }
+Bistooltip_items[43573] = { name = ru and "Слезы горькой тоски" or "Tears of Bitter Anguish", icon = "INV_Elemental_Crystal_Water" }
+Bistooltip_items[43582] = { name = ru and "Титановое кольцо ледяного стража" or "Titanium Frostguard Ring", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[43590] = { name = ru and "Снежный жилет" or "Polar Vest", icon = "INV_Chest_Cloth_08" }
+Bistooltip_items[43591] = { name = ru and "Снежный шнурованный ремень" or "Polar Cord", icon = "INV_Belt_22" }
+Bistooltip_items[43592] = { name = ru and "Снежные сапоги" or "Polar Boots", icon = "INV_Boots_Cloth_01" }
+Bistooltip_items[43611] = { name = ru and "Колун Крола" or "Krol Cleaver", icon = "INV_Sword_18" }
+Bistooltip_items[43612] = { name = ru and "Мозгорез" or "Spineslicer", icon = "INV_Weapon_ShortBlade_24" }
+Bistooltip_items[43940] = { name = ru and "Латные поножи нечестивости" or "Plated Legs of the Unholy", icon = "INV_Pants_Plate_20" }
+Bistooltip_items[43944] = { name = ru and "Кольца Нергельда" or "Rings of Nergeld", icon = "INV_Bracer_14" }
+Bistooltip_items[43988] = { name = ru and "Плащ-штормовка" or "Gale-Proof Cloak", icon = "INV_Misc_Cape_20" }
+Bistooltip_items[43990] = { name = ru and "Иссеченный клинками мундир" or "Blade-Scarred Tunic", icon = "INV_CHEST_LEATHER_15" }
+Bistooltip_items[43993] = { name = ru and "Великое кольцо столкновения" or "Greatring of Collision", icon = "INV_Jewelry_Ring_66" }
+Bistooltip_items[43994] = { name = ru and "Обработанные ножные латы" or "Belabored Legplates", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[43995] = { name = ru and "Клобук влюбленности" or "Enamored Cowl", icon = "INV_Helmet_133" }
+Bistooltip_items[43996] = { name = ru and "Башмаки тверди" or "Sabatons of Firmament", icon = "INV_Boots_Chain_12" }
+Bistooltip_items[43998] = { name = ru and "Нагрудный доспех вопиющей доблести" or "Chestguard of Flagrant Prowess", icon = "INV_Chest_Mail_05" }
+Bistooltip_items[44000] = { name = ru and "Кираса драконьей бури" or "Dragonstorm Breastplate", icon = "INV_Chest_Plate20" }
+Bistooltip_items[44002] = { name = ru and "Струящиеся одежды Святилища" or "The Sanctum's Flowing Vestments", icon = "INV_Chest_Cloth_63" }
+Bistooltip_items[44003] = { name = ru and "Наплеч открытости" or "Upstanding Spaulders", icon = "INV_Shoulder_73" }
+Bistooltip_items[44004] = { name = ru and "Рукавицы изобилия" or "Bountiful Gauntlets", icon = "INV_Gauntlets_69" }
+Bistooltip_items[44005] = { name = ru and "Плащ-вымпел" or "Pennant Cloak", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[44006] = { name = ru and "Великий обсидиановый шлем" or "Obsidian Greathelm", icon = "INV_HELMET_95" }
+Bistooltip_items[44007] = { name = ru and "Головной убор Примирения" or "Headpiece of Reconciliation", icon = "INV_Helmet_108" }
+Bistooltip_items[44008] = { name = ru and "Незапятнанные манжеты" or "Unsullied Cuffs", icon = "INV_Bracer_17" }
+Bistooltip_items[44011] = { name = ru and "Поножи достопочтенного" or "Leggings of the Honored", icon = "INV_PANTS_MAIL_25" }
+Bistooltip_items[44017] = { name = ru and "Медальон Эмелин" or "Emeline's Locket", icon = "INV_Jewelry_Necklace_29Naxxramas" }
+Bistooltip_items[44024] = { name = ru and "Ботфорты темного проповедника" or "The Darkspeaker's Treads", icon = "INV_Boots_Cloth_03" }
+Bistooltip_items[44032] = { name = ru and "Оплот искупления" or "Bulwark of Redemption", icon = "INV_Shield_51" }
+Bistooltip_items[44033] = { name = ru and "Тугая удавка Вествинда" or "The Severed Noose of Westwind", icon = "INV_Misc_Noose_01" }
+Bistooltip_items[44052] = { name = ru and "Тотемический жезл очищения" or "Totemic Purification Rod", icon = "INV_Mace_76" }
+Bistooltip_items[44063] = { name = ru and "Статуэтка королевского краба" or "Figurine - Monarch Crab", icon = "INV_Jewelcrafting_GoldenCrab" }
+Bistooltip_items[44117] = { name = ru and "Лазурные простроченные штаны" or "Azure Strappy Pants", icon = "INV_Pants_Leather_21" }
+Bistooltip_items[44118] = { name = ru and "Украденный врайкульский гарпун" or "Stolen Vrykul Harpoon", icon = "INV_Spear_03" }
+Bistooltip_items[44120] = { name = ru and "Огромные рукавицы" or "Giant-Sized Gauntlets", icon = "INV_Gauntlets_53" }
+Bistooltip_items[44133] = { name = ru and "Великое начертание секиры" or "Greater Inscription of the Axe", icon = "INV_Axe_85" }
+Bistooltip_items[44134] = { name = ru and "Великое начертание скалы" or "Greater Inscription of the Crag", icon = "Spell_Arcane_TeleportOrgrimmar" }
+Bistooltip_items[44135] = { name = ru and "Великое начертание бури" or "Greater Inscription of the Storm", icon = "Spell_Nature_LightningOverload" }
+Bistooltip_items[44149] = { name = ru and "Магический знак страданий" or "Arcanum of Torment", icon = "Ability_Warrior_Rampage" }
+Bistooltip_items[44150] = { name = ru and "Магический знак стойкого защитника" or "Arcanum of the Stalwart Protector", icon = "Ability_Warrior_SwordandBoard" }
+Bistooltip_items[44152] = { name = ru and "Магический знак блаженного исцеления" or "Arcanum of Blissful Mending", icon = "Ability_Warrior_ShieldMastery" }
+Bistooltip_items[44159] = { name = ru and "Магический знак пылающих тайн" or "Arcanum of Burning Mysteries", icon = "Spell_Fire_MasterOfElements" }
+Bistooltip_items[44166] = { name = ru and "Светлый расщепитель" or "Lightblade Rivener", icon = "INV_WEAPON_SHORTBLADE_71" }
+Bistooltip_items[44167] = { name = ru and "Накидка усердного исследования" or "Shroud of Dedicated Research", icon = "INV_Misc_Cape_06" }
+Bistooltip_items[44173] = { name = ru and "Скальпель чар пламенного сердца" or "Flameheart Spell Scalpel", icon = "INV_Sword_91" }
+Bistooltip_items[44174] = { name = ru and "Посох Сокрытых тайн" or "Stave of Shrouded Mysteries", icon = "INV_Staff_71" }
+Bistooltip_items[44179] = { name = ru and "Поножи расширения сознания" or "Mind-Expanding Leggings", icon = "INV_PANTS_LEATHER_27" }
+Bistooltip_items[44180] = { name = ru and "Одеяния потрескивающего пламени" or "Robes of Crackling Flame", icon = "INV_Chest_Cloth_24" }
+Bistooltip_items[44181] = { name = ru and "Боевой пояс призрачного мерцания" or "Ghostflicker Waistband", icon = "INV_Belt_39" }
+Bistooltip_items[44183] = { name = ru and "Испытанные огнем рукавицы" or "Fireproven Gauntlets", icon = "INV_Gauntlets_31" }
+Bistooltip_items[44187] = { name = ru and "Клык Истины" or "Fang of Truth", icon = "INV_Sword_99" }
+Bistooltip_items[44188] = { name = ru and "Плащ мирных решений" or "Cloak of Peaceful Resolutions", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[44190] = { name = ru and "Наплеч ледяных ножей" or "Spaulders of Frozen Knives", icon = "INV_Shoulder_101" }
+Bistooltip_items[44193] = { name = ru and "Обломок сталактита" or "Broken Stalactite", icon = "INV_WEAPON_SHORTBLADE_71" }
+Bistooltip_items[44195] = { name = ru and "Наплеч повелителя великанов" or "Spaulders of the Giant Lords", icon = "INV_Shoulder_92" }
+Bistooltip_items[44196] = { name = ru and "Кушак иссохшего змея" or "Sash of the Wizened Wyrm", icon = "INV_Belt_22" }
+Bistooltip_items[44198] = { name = ru and "Кираса священного совета" or "Breastplate of the Solemn Council", icon = "INV_Chest_Plate12" }
+Bistooltip_items[44199] = { name = ru and "Чекан бушующего шторма" or "Gavel of the Brewing Storm", icon = "INV_Mace_60" }
+Bistooltip_items[44200] = { name = ru and "Накулачники древней стати" or "Ancestral Sinew Wristguards", icon = "INV_Bracer_05" }
+Bistooltip_items[44201] = { name = ru and "Башмаки драконьей неутомимости" or "Sabatons of Draconic Vigor", icon = "INV_Boots_Plate_09" }
+Bistooltip_items[44202] = { name = ru and "Сандалии багрового неистовства" or "Sandals of Crimson Fury", icon = "INV_Boots_Cloth_16" }
+Bistooltip_items[44203] = { name = ru and "Наручи друга драконов" or "Dragonfriend Bracers", icon = "INV_Bracer_15" }
+Bistooltip_items[44205] = { name = ru and "Ножные латы кровавых репрессий" or "Legplates of Bloody Reprisal", icon = "INV_Pants_Plate_02" }
+Bistooltip_items[44210] = { name = ru and "Лики Судьбы" or "Faces of Doom", icon = "INV_Misc_Book_09" }
+Bistooltip_items[44240] = { name = ru and "Ножные латы особого выпуска" or "Special Issue Legplates", icon = "INV_Pants_Plate_23" }
+Bistooltip_items[44242] = { name = ru and "Накидка темного воина" or "Dark Soldier Cape", icon = "INV_Misc_Cape_21" }
+Bistooltip_items[44243] = { name = ru and "Травленые ядом башмаки" or "Toxin-Tempered Sabatons", icon = "INV_Boots_Plate_07" }
+Bistooltip_items[44244] = { name = ru and "Серебряный сокрушитель скелетов" or "Argent Skeleton Crusher", icon = "INV_Staff_71" }
+Bistooltip_items[44245] = { name = ru and "Дробовик крушителя зомби" or "Zombie Sweeper Shotgun", icon = "INV_Weapon_Rifle_01" }
+Bistooltip_items[44249] = { name = ru and "Рунический клинок демонстрации силы" or "Runeblade of Demonstrable Power", icon = "INV_Sword_95" }
+Bistooltip_items[44250] = { name = ru and "Жнец темных душ" or "Reaper of Dark Souls", icon = "INV_Sword_97" }
+Bistooltip_items[44257] = { name = ru and "Наплеч черной стрелы" or "Spaulders of the Black Arrow", icon = "INV_Shoulder_102" }
+Bistooltip_items[44283] = { name = ru and "Перстень света надежды" or "Signet of Hopeful Light", icon = "INV_Jewelry_Ring_70" }
+Bistooltip_items[44295] = { name = ru and "Полированный полковой хауберк" or "Polished Regimental Hauberk", icon = "INV_Chest_Chain_16" }
+Bistooltip_items[44296] = { name = ru and "Шлем чистых помыслов" or "Helm of Purified Thoughts", icon = "INV_Helmet_20" }
+Bistooltip_items[44297] = { name = ru and "Сапоги бесконечной тропы" or "Boots of the Neverending Path", icon = "INV_Boots_08" }
+Bistooltip_items[44302] = { name = ru and "Пояс исцеления тьмой" or "Belt of Dark Mending", icon = "INV_Belt_13" }
+Bistooltip_items[44303] = { name = ru and "Нагрудный доспех Черносердого" or "Darkheart Chestguard", icon = "INV_CHEST_LEATHER_16" }
+Bistooltip_items[44305] = { name = ru and "Килт темного милосердия" or "Kilt of Dark Mercy", icon = "INV_Pants_Mail_11" }
+Bistooltip_items[44306] = { name = ru and "Смертоносные башмаки" or "Death-Inured Sabatons", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[44308] = { name = ru and "Перстень Эдварда Странного" or "Signet of Edward the Odd", icon = "INV_JEWELRY_RING_76" }
+Bistooltip_items[44309] = { name = ru and "Кушак Джордана" or "Sash of Jordan", icon = "INV_Belt_40" }
+Bistooltip_items[44310] = { name = ru and "Лишний шип Намлака" or "Namlak's Supernumerary Sticker", icon = "INV_Weapon_Shortblade_63" }
+Bistooltip_items[44311] = { name = ru and "Авулов меч Цинь" or "Avool's Sword of Jin", icon = "INV_Sword_109" }
+Bistooltip_items[44312] = { name = ru and "Вапачев наплеч единства" or "Wapach's Spaulders of Solidarity", icon = "INV_Shoulder_98" }
+Bistooltip_items[44322] = { name = ru and "Переменчивый алхимический камень" or "Mercurial Alchemist Stone", icon = "Spell_Holy_Aspiration" }
+Bistooltip_items[44323] = { name = ru and "Несокрушимый алхимический камень" or "Indestructible Alchemist's Stone", icon = "Spell_Holy_Aspiration" }
+Bistooltip_items[44341] = { name = ru and "Наручи Почтения" or "Bracers of Reverence", icon = "INV_Bracer_14" }
+Bistooltip_items[44370] = { name = ru and "Оплечье отважного исследователя" or "Mantle of the Intrepid Explorer", icon = "INV_Shoulder_72" }
+Bistooltip_items[44372] = { name = ru and "Наплеч утраченных тайн" or "Spaulders of Lost Secrets", icon = "INV_Shoulder_77" }
+Bistooltip_items[44373] = { name = ru and "Наплечье Разведки" or "Pauldrons of Reconnaissance", icon = "INV_Shoulder_92" }
+Bistooltip_items[44397] = { name = ru and "Повязки остановившейся истории" or "Handwraps of Preserved History", icon = "INV_Gauntlets_05" }
+Bistooltip_items[44399] = { name = ru and "Рукавицы очищения" or "Gauntlets of The Culling", icon = "INV_Gauntlets_28" }
+Bistooltip_items[44405] = { name = ru and "Экзотитеский кожаный мундир" or "Exotic Leather Tunic", icon = "INV_Chest_Leather_05" }
+Bistooltip_items[44407] = { name = ru and "Посеребренный боевой нагрудник" or "Silver-Plated Battlechest", icon = "INV_Chest_Plate05" }
+Bistooltip_items[44504] = { name = ru and "Эрнестуэй 4000" or "Nesingwary 4000", icon = "INV_Weapon_Rifle_06" }
+Bistooltip_items[44657] = { name = ru and "Ожерелье красных драконов" or "Torque of the Red Dragonflight", icon = "INV_Jewelry_Necklace_17" }
+Bistooltip_items[44658] = { name = ru and "Цепь древнего змея" or "Chain of the Ancient Wyrm", icon = "INV_Jewelry_Necklace_32" }
+Bistooltip_items[44659] = { name = ru and "Подвеска драконьего обета" or "Pendant of the Dragonsworn", icon = "INV_Jewelry_Necklace_15" }
+Bistooltip_items[44660] = { name = ru and "Ошейник Драконьей чешуи" or "Drakescale Collar", icon = "INV_Jewelry_Necklace_05" }
+Bistooltip_items[44661] = { name = ru and "Ожерелье могущества Драконьего Покоя" or "Wyrmrest Necklace of Power", icon = "INV_Jewelry_Amulet_05" }
+Bistooltip_items[44662] = { name = ru and "Медальон Хранительницы Жизни" or "Life-Binder's Locket", icon = "INV_Jewelry_Talisman_09" }
+Bistooltip_items[44664] = { name = ru and "Милость королевы драконов" or "Favor of the Dragon Queen", icon = "INV_Jewelry_Necklace_34" }
+Bistooltip_items[44665] = { name = ru and "Бусы героя войны Нексуса" or "Nexus War Champion Beads", icon = "INV_Jewelry_Necklace_02" }
+Bistooltip_items[44735] = { name = ru and "Секира нависшей угрозы" or "Crescent of Brooding Fury", icon = "INV_Axe_79" }
+Bistooltip_items[44892] = { name = ru and "Сапоги спасения из кузни титанов" or "Titan-Forged Boots of Salvation", icon = "INV_Boots_Cloth_05" }
+Bistooltip_items[44893] = { name = ru and "Сапоги триумфа из кузни титанов" or "Titan-Forged Boots of Triumph", icon = "INV_Boots_Cloth_05" }
+Bistooltip_items[44895] = { name = ru and "Наголенники триумфа из кузни титанов" or "Titan-Forged Greaves of Triumph", icon = "INV_Boots_Plate_01" }
+Bistooltip_items[44896] = { name = ru and "Башмаки господства из кузни титанов" or "Titan-Forged Sabatons of Dominance", icon = "INV_Boots_Plate_09" }
+Bistooltip_items[44898] = { name = ru and "Башмаки триумфа из кузни титанов" or "Titan-Forged Sabatons of Triumph", icon = "INV_Boots_Plate_09" }
+Bistooltip_items[44899] = { name = ru and "Туфли господства из кузни титанов" or "Titan-Forged Slippers of Dominance", icon = "INV_Boots_Cloth_12" }
+Bistooltip_items[44900] = { name = ru and "Туфли спасения из кузни титанов" or "Titan-Forged Slippers of Salvation", icon = "INV_Boots_Cloth_12" }
+Bistooltip_items[44902] = { name = ru and "Латный шлем триумфа из кузни титанов" or "Titan-Forged Plate Helm of Triumph", icon = "INV_Helmet_134" }
+Bistooltip_items[44903] = { name = ru and "Плетеный шлем триумфа из кузни титанов" or "Titan-Forged Chain Helm of Triumph", icon = "INV_Helmet_138" }
+Bistooltip_items[44904] = { name = ru and "Кольчужный шлем господства из кузни титанов" or "Titan-Forged Mail Helm of Dominance", icon = "INV_Helmet_138" }
+Bistooltip_items[44905] = { name = ru and "Кольчатый шлем спасения из кузни титанов" or "Titan-Forged Ringmail Helm of Salvation", icon = "INV_Helmet_138" }
+Bistooltip_items[44906] = { name = ru and "Кожаный шлем спасения из кузни титанов" or "Titan-Forged Leather Helm of Salvation", icon = "INV_Helmet_141" }
+Bistooltip_items[44907] = { name = ru and "Титанический кожаный шлем господства" or "Titan-Forged Leather Helm of Dominance", icon = "INV_Helmet_141" }
+Bistooltip_items[44908] = { name = ru and "Кожаный шлем триумфа из кузни титанов" or "Titan-Forged Leather Helm of Triumph", icon = "INV_Helmet_141" }
+Bistooltip_items[44909] = { name = ru and "Капюшон спасения из кузни титанов" or "Titan-Forged Hood of Salvation", icon = "INV_Helmet_136" }
+Bistooltip_items[44910] = { name = ru and "Капюшон господства из кузни титанов" or "Titan-Forged Hood of Dominance", icon = "INV_Helmet_136" }
+Bistooltip_items[44914] = { name = ru and "Наковальня Титанов" or "Anvil of Titans", icon = "Trade_BlackSmithing" }
+Bistooltip_items[44930] = { name = ru and "Сапоги ветроруба" or "Windripper Boots", icon = "INV_Boots_Cloth_05" }
+Bistooltip_items[44931] = { name = ru and "Поножи ветроруба" or "Windripper Leggings", icon = "INV_Pants_Leather_03" }
+Bistooltip_items[44934] = { name = ru and "Петля Кирин-Тора" or "Loop of the Kirin Tor", icon = "INV_JEWELRY_RING_73" }
+Bistooltip_items[44935] = { name = ru and "Кольцо Кирин-Тора" or "Ring of the Kirin Tor", icon = "INV_JEWELRY_RING_74" }
+Bistooltip_items[44936] = { name = ru and "Титановая обшивка" or "Titanium Plating", icon = "INV_Shield_19" }
+Bistooltip_items[44949] = { name = ru and "Нерушимые усилители исцеления" or "Unbreakable Healing Amplifiers", icon = "INV_Gizmo_NewGoggles" }
+Bistooltip_items[44957] = { name = ru and "Великое начертание гладиатора" or "Greater Inscription of the Gladiator", icon = "INV_SHOULDER_61" }
+Bistooltip_items[45085] = { name = ru and "Чародейский клинок из титановой стали" or "Titansteel Spellblade", icon = "INV_Sword_73" }
+Bistooltip_items[45086] = { name = ru and "Восходящее солнце" or "Rising Sun", icon = "INV_ThrowingKnife_08" }
+Bistooltip_items[45106] = { name = ru and "Мощь автоматизации" or "Strength of the Automaton", icon = "INV_Jewelry_Ring_58" }
+Bistooltip_items[45107] = { name = ru and "Боевой шлем в железных заклепках" or "Iron Riveted War Helm", icon = "INV_HELMET_98" }
+Bistooltip_items[45108] = { name = ru and "Наручники механика" or "Mechanist's Bindings", icon = "INV_Bracer_23B" }
+Bistooltip_items[45110] = { name = ru and "Титановый страж" or "Titanguard", icon = "INV_Sword_132" }
+Bistooltip_items[45111] = { name = ru and "Раскаленные стяжки Мимирона" or "Mimiron's Inferno Couplings", icon = "INV_Bracer_28" }
+Bistooltip_items[45112] = { name = ru and "Катушка Левиафана" or "The Leviathan's Coil", icon = "INV_Jewelry_Ring_71" }
+Bistooltip_items[45114] = { name = ru and "Тотем призывателя пара" or "Steamcaller's Totem", icon = "Spell_Nature_SlowingTotem" }
+Bistooltip_items[45115] = { name = ru and "Руководство по заправке огненного левиафана" or "Leviathan Fueling Manual", icon = "inv_offhand_ulduarraid_d_02" }
+Bistooltip_items[45116] = { name = ru and "Колье-оберег Фрейи" or "Freya's Choker of Warding", icon = "INV_Jewelry_Necklace_29Naxxramas" }
+Bistooltip_items[45118] = { name = ru and "Очки парообразования" or "Steamworker's Goggles", icon = "inv_helmet_47" }
+Bistooltip_items[45119] = { name = ru and "Облачение Левиафана" or "Embrace of the Leviathan", icon = "inv_belt_49" }
+Bistooltip_items[45132] = { name = ru and "Золотистый саронитовый коготь" or "Golden Saronite Dragon", icon = "inv_weapon_hand_23" }
+Bistooltip_items[45133] = { name = ru and "Подвеска опустошительного пожара" or "Pendant of Fiery Havoc", icon = "INV_Jewelry_Necklace_31" }
+Bistooltip_items[45134] = { name = ru and "Пластинчатые поножи опустошения" or "Plated Leggings of Ruination", icon = "INV_Pants_Plate_25" }
+Bistooltip_items[45135] = { name = ru and "Сапоги жаркой развязки" or "Boots of Fiery Resolution", icon = "INV_Boots_Cloth_19" }
+Bistooltip_items[45136] = { name = ru and "Наплечные пластины дремлющей энергии" or "Shoulderpads of Dormant Energies", icon = "INV_Shoulder_84" }
+Bistooltip_items[45137] = { name = ru and "Погибель Веранус" or "Veranus' Bane", icon = "inv_weapon_rifle_31" }
+Bistooltip_items[45138] = { name = ru and "Пелерина всадника на драконе" or "Drape of the Drakerider", icon = "INV_Misc_Cape_12" }
+Bistooltip_items[45139] = { name = ru and "Пояс драконоборца" or "Dragonslayer's Brace", icon = "INV_Belt_34" }
+Bistooltip_items[45140] = { name = ru and "Наплечные щитки Острокрылой" or "Razorscale Shoulderguards", icon = "inv_shoulder_92" }
+Bistooltip_items[45141] = { name = ru and "Поножи из шкуры прото-дракона" or "Proto-hide Leggings", icon = "INV_PANTS_MAIL_25" }
+Bistooltip_items[45142] = { name = ru and "Раскаяние" or "Remorse", icon = "INV_Sword_135" }
+Bistooltip_items[45143] = { name = ru and "Саронитовые сетчатые набедренники" or "Saronite Mesh Legguards", icon = "INV_Pants_Plate_25" }
+Bistooltip_items[45144] = { name = ru and "Печать отражения" or "Sigil of Deflection", icon = "INV_Shield_56" }
+Bistooltip_items[45145] = { name = ru and "Манускрипт священного щита" or "Libram of the Sacred Shield", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[45146] = { name = ru and "Оковы одалиски" or "Shackles of the Odalisque", icon = "INV_Bracer_27" }
+Bistooltip_items[45147] = { name = ru and "Путеводная звезда" or "Guiding Star", icon = "INV_Mace_89" }
+Bistooltip_items[45148] = { name = ru and "Живой жар" or "Living Flame", icon = "Spell_Fire_Burnout" }
+Bistooltip_items[45149] = { name = ru and "Наручи праматери" or "Bracers of the Broodmother", icon = "INV_Bracer_30B" }
+Bistooltip_items[45150] = { name = ru and "Ошейник охотника на драконов" or "Collar of the Wyrmhunter", icon = "INV_Helmet_133" }
+Bistooltip_items[45151] = { name = ru and "Пояс павшего змея" or "Belt of the Fallen Wyrm", icon = "INV_Belt_47A" }
+Bistooltip_items[45157] = { name = ru and "Тлеющее кольцо" or "Cindershard Ring", icon = "INV_jewelry_ring_AhnQiraj_01" }
+Bistooltip_items[45158] = { name = ru and "Железное сердце" or "Heart of Iron", icon = "inv_spiritshard_01" }
+Bistooltip_items[45161] = { name = ru and "Угольный латный ремень" or "Girdle of Embers", icon = "INV_Belt_48C" }
+Bistooltip_items[45162] = { name = ru and "Сапоги крадущегося пламени" or "Flamestalker Boots", icon = "INV_Boots_Leather_02" }
+Bistooltip_items[45164] = { name = ru and "Шлем хранителя горнов" or "Helm of the Furnace Master", icon = "INV_HELMET_95" }
+Bistooltip_items[45165] = { name = ru and "Резец мироздателя" or "Worldcarver", icon = "INV_Axe_102" }
+Bistooltip_items[45166] = { name = ru and "Обугленные саронитовые наголенники" or "Charred Saronite Greaves", icon = "INV_Boots_Plate_11" }
+Bistooltip_items[45168] = { name = ru and "Огненный Круг" or "Pyrelight Circle", icon = "INV_Jewelry_Ring_71" }
+Bistooltip_items[45169] = { name = ru and "Тотем плящущего пламени" or "Totem of the Dancing Flame", icon = "inv_misc_herb_flamecap" }
+Bistooltip_items[45170] = { name = ru and "Скипетр творения" or "Scepter of Creation", icon = "INV_Wand_29" }
+Bistooltip_items[45171] = { name = ru and "Напряженность" or "Intensity", icon = "INV_Staff_95" }
+Bistooltip_items[45186] = { name = ru and "Покрытое сажей оплечье" or "Soot-Covered Mantle", icon = "INV_Shoulder_97" }
+Bistooltip_items[45187] = { name = ru and "Накулачники хранителя очага" or "Wristguards of the Firetender", icon = "INV_Bracer_24" }
+Bistooltip_items[45193] = { name = ru and "Безудержное Рвение" or "Insurmountable Fervor", icon = "INV_Jewelry_Necklace_33" }
+Bistooltip_items[45224] = { name = ru and "Пелерина Лита" or "Drape of the Lithe", icon = "INV_Misc_Cape_02" }
+Bistooltip_items[45225] = { name = ru and "Облачение Сталелома" or "Steelbreaker's Embrace", icon = "inv_chest_plate20" }
+Bistooltip_items[45226] = { name = ru and "Древний железный топхельм" or "Ancient Iron Heaume", icon = "INV_Helmet_91" }
+Bistooltip_items[45227] = { name = ru and "Украшенное железом оплечье" or "Iron-studded Mantle", icon = "INV_SHOULDER_67" }
+Bistooltip_items[45228] = { name = ru and "Боевые рукавицы анклава" or "Handguards of the Enclave", icon = "inv_gauntlets_67" }
+Bistooltip_items[45232] = { name = ru and "Рунические сапоги Железной Шкуры" or "Runed Ironhide Boots", icon = "INV_Boots_Cloth_19" }
+Bistooltip_items[45233] = { name = ru and "Лезвие грозовых рун" or "Stormrune Edge", icon = "inv_sword_136" }
+Bistooltip_items[45235] = { name = ru and "Сияющая печатка" or "Radiant Seal", icon = "INV_Jewelry_Ring_64" }
+Bistooltip_items[45238] = { name = ru and "Бриджи перенапряжения" or "Overload Legwraps", icon = "INV_Pants_Cloth_28" }
+Bistooltip_items[45239] = { name = ru and "Перчатки рунодела" or "Runeshaper's Gloves", icon = "INV_Gauntlets_50" }
+Bistooltip_items[45240] = { name = ru and "Облачения Железного Собрания" or "Raiments of the Iron Council", icon = "INV_Chest_Cloth_65" }
+Bistooltip_items[45241] = { name = ru and "Пояс чудовищной ярости" or "Belt of Colossal Rage", icon = "INV_Belt_49C" }
+Bistooltip_items[45242] = { name = ru and "Пелерина смертельного исхода" or "Drape of Mortal Downfall", icon = "INV_Misc_Cape_13" }
+Bistooltip_items[45243] = { name = ru and "Сапфировый амулет обновления" or "Sapphire Amulet of Renewal", icon = "INV_Jewelry_Necklace_30Naxxramas" }
+Bistooltip_items[45244] = { name = ru and "Наголенники молниеносной расправы" or "Greaves of Swift Vengeance", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[45245] = { name = ru and "Наплечные пластины незваного гостя" or "Shoulderpads of the Intruder", icon = "INV_Shoulder_51" }
+Bistooltip_items[45246] = { name = ru and "Обломок голема" or "Golem-Shard Sticker", icon = "INV_Weapon_Shortblade_78" }
+Bistooltip_items[45247] = { name = ru and "Печатка землекрушителя" or "Signet of the Earthshaker", icon = "INV_JEWELRY_RING_74" }
+Bistooltip_items[45248] = { name = ru and "Механизированные ножные латы" or "Clockwork Legplates", icon = "INV_Pants_Plate_24" }
+Bistooltip_items[45249] = { name = ru and "Сапоги с бронзовым шитьем" or "Brass-lined Boots", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[45250] = { name = ru and "Кольцо спятившего конструктора" or "Crazed Construct Ring", icon = "INV_Jewelry_Ring_66" }
+Bistooltip_items[45251] = { name = ru and "Латные наплечники разрушителя" or "Shoulderplates of the Deconstructor", icon = "INV_Shoulder_96" }
+Bistooltip_items[45253] = { name = ru and "Оплечье нарушенного покоя" or "Mantle of Wavering Calm", icon = "INV_Shoulder_94" }
+Bistooltip_items[45254] = { name = ru and "Печать мстительного сердца" or "Sigil of the Vengeful Heart", icon = "INV_Shield_56" }
+Bistooltip_items[45255] = { name = ru and "Тотем Громовержья" or "Thunderfall Totem", icon = "Spell_Nature_DiseaseCleansingTotem" }
+Bistooltip_items[45256] = { name = ru and "Искаженный облик" or "Twisted Visage", icon = "INV_Staff_95" }
+Bistooltip_items[45257] = { name = ru and "Жезл из кристалла кварца" or "Quartz Crystal Wand", icon = "INV_Wand_28" }
+Bistooltip_items[45258] = { name = ru and "Сандалии неукротимого нрава" or "Sandals of Rash Temperament", icon = "INV_Boots_Cloth_16" }
+Bistooltip_items[45259] = { name = ru and "Портупея в кварцевых блестках" or "Quartz-studded Harness", icon = "INV_Chest_Plate19" }
+Bistooltip_items[45261] = { name = ru and "Враг великанов" or "Giant's Bane", icon = "INV_Weapon_Rifle_33" }
+Bistooltip_items[45262] = { name = ru and "Ожерелье боевого ража" or "Necklace of Unerring Mettle", icon = "INV_Jewelry_Necklace_41" }
+Bistooltip_items[45263] = { name = ru and "Колдовской камень" or "Wrathstone", icon = "inv_pet_scorchedstone" }
+Bistooltip_items[45264] = { name = ru and "Боевые наручи массового поражения" or "Decimator's Armguards", icon = "INV_Bracer_26B" }
+Bistooltip_items[45265] = { name = ru and "Наплечные пластины из монолита" or "Shoulderpads of the Monolith", icon = "INV_Shoulder_51" }
+Bistooltip_items[45266] = { name = ru and "Злоба" or "Malice", icon = "INV_Sword_133" }
+Bistooltip_items[45269] = { name = ru and "Безотказные боевые наручи" or "Unfaltering Armguards", icon = "INV_Bracer_31A" }
+Bistooltip_items[45270] = { name = ru and "Идол воющего ветра" or "Idol of the Crying Wind", icon = "INV_Relics_IdolofRejuvenation" }
+Bistooltip_items[45271] = { name = ru and "Железный штопальщик" or "Ironmender", icon = "inv_offhand_ulduarraid_d_02" }
+Bistooltip_items[45272] = { name = ru and "Одеяния громилы из тени" or "Robes of the Umbral Brute", icon = "INV_Chest_Cloth_64" }
+Bistooltip_items[45273] = { name = ru and "Повязки стократного воздаяния" or "Handwraps of Plentiful Recovery", icon = "INV_Gauntlets_57" }
+Bistooltip_items[45274] = { name = ru and "Поножи сплетающего камни" or "Leggings of the Stoneweaver", icon = "INV_Pants_Mail_21" }
+Bistooltip_items[45275] = { name = ru and "Наручи высвободившейся магии" or "Bracers of Unleashed Magic", icon = "INV_Bracer_32A" }
+Bistooltip_items[45283] = { name = ru and "Боевые наручи Огненного Дозора" or "Flamewatch Armguards", icon = "INV_Bracer_31A" }
+Bistooltip_items[45285] = { name = ru and "Мощь Левиафана" or "Might of the Leviathan", icon = "INV_Jewelry_Necklace_09" }
+Bistooltip_items[45286] = { name = ru and "Колчедановый нагнетатель" or "Pyrite Infuser", icon = "spell_frost_fireresistancetotem" }
+Bistooltip_items[45288] = { name = ru and "Нагрудный доспех пылающего странника" or "Firestrider Chestguard", icon = "INV_Chest_Mail_06" }
+Bistooltip_items[45289] = { name = ru and "Искрящийся Взор" or "Lifespark Visage", icon = "INV_Helmet_87" }
+Bistooltip_items[45291] = { name = ru and "Наручи возгорания" or "Combustion Bracers", icon = "INV_Bracer_25A" }
+Bistooltip_items[45294] = { name = ru and "Окаменевшая веточка плюща" or "Petrified Ivy Sprig", icon = "INV_Wand_29" }
+Bistooltip_items[45295] = { name = ru and "Позолоченные стальные ножные латы" or "Gilded Steel Legplates", icon = "INV_Pants_Plate_15" }
+Bistooltip_items[45296] = { name = ru and "Верткие Клинки" or "Twirling Blades", icon = "INV_ThrowingKnife_08" }
+Bistooltip_items[45297] = { name = ru and "Мерцающая печать" or "Shimmering Seal", icon = "INV_Jewelry_Ring_63" }
+Bistooltip_items[45298] = { name = ru and "Коготь Острокрылой" or "Razorscale Talon", icon = "INV_Sword_133" }
+Bistooltip_items[45299] = { name = ru and "Личина из драконьей стали" or "Dragonsteel Faceplate", icon = "INV_Helmet_130" }
+Bistooltip_items[45300] = { name = ru and "Оплечье огненной мести" or "Mantle of Fiery Vengeance", icon = "INV_Shoulder_73" }
+Bistooltip_items[45301] = { name = ru and "Наручи инфернала-душителя" or "Bracers of the Smothering Inferno", icon = "INV_Bracer_27B" }
+Bistooltip_items[45302] = { name = ru and "Сапоги захватчика" or "Treads of the Invader", icon = "INV_Boots_Mail_01" }
+Bistooltip_items[45304] = { name = ru and "Ветротканый ремень" or "Stormtempered Girdle", icon = "INV_Belt_49B" }
+Bistooltip_items[45308] = { name = ru and "Глаз Праматери" or "Eye of the Broodmother", icon = "inv_misc_eye_02" }
+Bistooltip_items[45309] = { name = ru and "Винтовка платинового стража" or "Rifle of the Platinum Guard", icon = "INV_Weapon_Rifle_33" }
+Bistooltip_items[45310] = { name = ru and "Рукавицы железного горнила" or "Gauntlets of the Iron Furnace", icon = "inv_gauntlets_54" }
+Bistooltip_items[45312] = { name = ru and "Перчатки тлеющего прикосновения" or "Gloves of Smoldering Touch", icon = "INV_Gauntlets_47" }
+Bistooltip_items[45314] = { name = ru and "Брусок Поджигателя" or "Igniter Rod", icon = "INV_Offhand_UlduarRaid_D_03" }
+Bistooltip_items[45315] = { name = ru and "Зубило" or "Stonerender", icon = "INV_Mace_90" }
+Bistooltip_items[45316] = { name = ru and "Наручи светлого пламени" or "Armbraces of the Vibrant Flame", icon = "INV_Bracer_32A" }
+Bistooltip_items[45317] = { name = ru and "Шаль опекуна" or "Shawl of the Caretaker", icon = "INV_Misc_Cape_09" }
+Bistooltip_items[45318] = { name = ru and "Пелерина искрящего гнева" or "Drape of Fuming Anger", icon = "INV_Misc_Cape_22" }
+Bistooltip_items[45319] = { name = ru and "Плащ Творцов" or "Cloak of the Makers", icon = "INV_Misc_Cape_Naxxramas_01" }
+Bistooltip_items[45320] = { name = ru and "Латные наплечники Вечного" or "Shoulderplates of the Eternal", icon = "INV_Shoulder_88" }
+Bistooltip_items[45322] = { name = ru and "Плащ Железного Собрания" or "Cloak of the Iron Council", icon = "INV_Misc_Cape_21" }
+Bistooltip_items[45324] = { name = ru and "Поножи быстрой реакции" or "Leggings of Swift Reflexes", icon = "INV_PANTS_LEATHER_27" }
+Bistooltip_items[45325] = { name = ru and "Перчатки каменотеса" or "Gloves of the Stonereaper", icon = "INV_Gauntlets_22" }
+Bistooltip_items[45326] = { name = ru and "Платиновое кольцо Эзира" or "Platinum Band of the Aesir", icon = "INV_Jewelry_Ring_50Naxxramas" }
+Bistooltip_items[45327] = { name = ru and "Плач сирены" or "Siren's Cry", icon = "INV_Weapon_Bow_51" }
+Bistooltip_items[45329] = { name = ru and "Венец истинного зрения" or "Circlet of True Sight", icon = "inv_jewelry_ring_73" }
+Bistooltip_items[45330] = { name = ru and "Наголенники железной силы" or "Greaves of Iron Intensity", icon = "INV_Boots_Plate_09" }
+Bistooltip_items[45331] = { name = ru and "Рунический ночной клинок" or "Rune-Etched Nightblade", icon = "INV_Sword_135" }
+Bistooltip_items[45333] = { name = ru and "Пояс железного прислужника" or "Belt of the Iron Servant", icon = "INV_Belt_46A" }
+Bistooltip_items[45334] = { name = ru and "Нерушимый нагрудный доспех" or "Unbreakable Chestguard", icon = "INV_Chest_Plate20" }
+Bistooltip_items[45335] = { name = ru and "Доблестный темнорунический нагрудный доспех" or "Valorous Darkruned Chestguard", icon = "INV_Chest_Plate02" }
+Bistooltip_items[45336] = { name = ru and "Доблестный темнорунический большой шлем" or "Valorous Darkruned Faceguard", icon = "INV_Helmet_58" }
+Bistooltip_items[45337] = { name = ru and "Доблестные темнорунические боевые рукавицы" or "Valorous Darkruned Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[45338] = { name = ru and "Доблестные темнорунические набедренники" or "Valorous Darkruned Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[45339] = { name = ru and "Доблестное темноруническое наплечье" or "Valorous Darkruned Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[45340] = { name = ru and "Доблестный темнорунический боевой доспех" or "Valorous Darkruned Battleplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[45341] = { name = ru and "Доблестные темнорунические рукавицы" or "Valorous Darkruned Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[45343] = { name = ru and "Доблестные темнорунические ножные латы" or "Valorous Darkruned Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[45344] = { name = ru and "Доблестные темнорунические латные наплечники" or "Valorous Darkruned Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[45346] = { name = ru and "Доблестный головной убор ночной песни" or "Valorous Nightsong Headpiece", icon = "inv_jewelry_necklace_11" }
+Bistooltip_items[45350] = { name = ru and "Шлем ночной песни" or "Valorous Nightsong Cover", icon = "INV_Helmet_15" }
+Bistooltip_items[45351] = { name = ru and "Доблестные перчатки ночной песни" or "Valorous Nightsong Gloves", icon = "INV_Gauntlets_25" }
+Bistooltip_items[45353] = { name = ru and "Доблестные брюки ночной песни" or "Valorous Nightsong Trousers", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[45354] = { name = ru and "Доблестные одежды ночной песни" or "Valorous Nightsong Vestments", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[45355] = { name = ru and "Доблестные боевые перчатки ночной песни" or "Valorous Nightsong Handgrips", icon = "INV_Gauntlets_25" }
+Bistooltip_items[45356] = { name = ru and "Доблестный наголовник ночной песни" or "Valorous Nightsong Headguard", icon = "inv_jewelry_necklace_11" }
+Bistooltip_items[45357] = { name = ru and "Доблестные набедренники ночной песни" or "Valorous Nightsong Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[45358] = { name = ru and "Доблестное облачение ночной песни" or "Valorous Nightsong Raiments", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[45359] = { name = ru and "Доблестные наплечные пластины ночной песни" or "Valorous Nightsong Shoulderpads", icon = "INV_Shoulder_14" }
+Bistooltip_items[45360] = { name = ru and "Доблестные боевые рукавицы преследующего Плеть" or "Valorous Scourgestalker Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[45361] = { name = ru and "Доблестный головной убор преследующего Плеть" or "Valorous Scourgestalker Headpiece", icon = "INV_Helmet_92" }
+Bistooltip_items[45363] = { name = ru and "Доблестный наплеч преследующего Плеть" or "Valorous Scourgestalker Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[45364] = { name = ru and "Доблестная кираса преследующего Плеть" or "Valorous Scourgestalker Tunic", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[45365] = { name = ru and "Доблестный кирин-торский капюшон" or "Valorous Kirin Tor Hood", icon = "INV_Helmet_133" }
+Bistooltip_items[45367] = { name = ru and "Доблестные кирин-торские поножи" or "Valorous Kirin Tor Leggings", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[45368] = { name = ru and "Доблестная кирин-торская кираса" or "Valorous Kirin Tor Tunic", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[45369] = { name = ru and "Доблестные кирин-торские наплечные пластины" or "Valorous Kirin Tor Shoulderpads", icon = "INV_Shoulder_25" }
+Bistooltip_items[45371] = { name = ru and "Доблестные наголенники покровительства" or "Valorous Aegis Greaves", icon = "INV_Pants_Plate_29" }
+Bistooltip_items[45372] = { name = ru and "Доблестный головной убор покровительства" or "Valorous Aegis Headpiece", icon = "INV_HELMET_97" }
+Bistooltip_items[45373] = { name = ru and "Доблестный наплеч покровительства" or "Valorous Aegis Spaulders", icon = "INV_Shoulder_22" }
+Bistooltip_items[45375] = { name = ru and "Доблестный боевой доспех покровительства" or "Valorous Aegis Battleplate", icon = "INV_Chest_Plate21" }
+Bistooltip_items[45378] = { name = ru and "Сапоги окаменевшего леса" or "Boots of the Petrified Forest", icon = "INV_Boots_Leather_02" }
+Bistooltip_items[45381] = { name = ru and "Доблестная кираса покровительства" or "Valorous Aegis Breastplate", icon = "INV_Chest_Plate21" }
+Bistooltip_items[45382] = { name = ru and "Доблестный большой шлем покровительства" or "Valorous Aegis Faceguard", icon = "INV_HELMET_97" }
+Bistooltip_items[45383] = { name = ru and "Доблестные боевые рукавицы покровительства" or "Valorous Aegis Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[45384] = { name = ru and "Доблестные набедренники покровительства" or "Valorous Aegis Legguards", icon = "INV_Pants_Plate_29" }
+Bistooltip_items[45385] = { name = ru and "Доблестные наплечные щитки покровительства" or "Valorous Aegis Shoulderguards", icon = "INV_Shoulder_22" }
+Bistooltip_items[45386] = { name = ru and "Доблестный клобук посвящения" or "Valorous Cowl of Sanctification", icon = "INV_Crown_01" }
+Bistooltip_items[45387] = { name = ru and "Доблестные перчатки посвящения" or "Valorous Gloves of Sanctification", icon = "INV_Gauntlets_17" }
+Bistooltip_items[45388] = { name = ru and "Доблестные поножи посвящения" or "Valorous Leggings of Sanctification", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[45389] = { name = ru and "Доблестное одеяние посвящения" or "Valorous Robe of Sanctification", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[45390] = { name = ru and "Доблестные наплечные пластины посвящения" or "Valorous Shoulderpads of Sanctification", icon = "INV_Shoulder_25" }
+Bistooltip_items[45391] = { name = ru and "Доблестный венец посвящения" or "Valorous Circlet of Sanctification", icon = "INV_Crown_01" }
+Bistooltip_items[45395] = { name = ru and "Доблестные одеяния посвящения" or "Valorous Raiments of Sanctification", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[45396] = { name = ru and "Доблестная клинковая кираса" or "Valorous Terrorblade Breastplate", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[45397] = { name = ru and "Доблестные клинковые рукавицы" or "Valorous Terrorblade Gauntlets", icon = "INV_Gauntlets_25" }
+Bistooltip_items[45398] = { name = ru and "Доблестный клинковый шлем" or "Valorous Terrorblade Helmet", icon = "INV_Helmet_100" }
+Bistooltip_items[45399] = { name = ru and "Доблестные клинковые ножные латы" or "Valorous Terrorblade Legplates", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[45400] = { name = ru and "Доблестное клинковое наплечье" or "Valorous Terrorblade Pauldrons", icon = "INV_Shoulder_14" }
+Bistooltip_items[45402] = { name = ru and "Доблестный головной убор раскалывающего мир" or "Valorous Worldbreaker Headpiece", icon = "inv_helmet_69" }
+Bistooltip_items[45408] = { name = ru and "Доблестный шлем раскалывающего мир" or "Valorous Worldbreaker Helm", icon = "inv_helmet_69" }
+Bistooltip_items[45409] = { name = ru and "Доблестный килт раскалывающего мир" or "Valorous Worldbreaker Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[45411] = { name = ru and "Доблестный хауберк раскалывающего мир" or "Valorous Worldbreaker Hauberk", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[45412] = { name = ru and "Доблестный большой шлем раскалывающего мир" or "Valorous Worldbreaker Faceguard", icon = "inv_helmet_69" }
+Bistooltip_items[45413] = { name = ru and "Доблестный нагрудный доспех раскалывающего мир" or "Valorous Worldbreaker Chestguard", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[45416] = { name = ru and "Доблестный боевой килт раскалывающего мир" or "Valorous Worldbreaker War-Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[45418] = { name = ru and "Сапфировое кольцо леди Мэй" or "Lady Maye's Sapphire Ring", icon = "INV_Jewelry_Ring_63" }
+Bistooltip_items[45419] = { name = ru and "Доблестные перчатки несущего смерть" or "Valorous Deathbringer Gloves", icon = "INV_Gauntlets_17" }
+Bistooltip_items[45420] = { name = ru and "Доблестные поножи несущего смерть" or "Valorous Deathbringer Leggings", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[45421] = { name = ru and "Доблестное одеяние несущего смерть" or "Valorous Deathbringer Robe", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[45423] = { name = ru and "Напульсники руннического касания" or "Runetouch Wristwraps", icon = "INV_Bracer_24B" }
+Bistooltip_items[45424] = { name = ru and "Доблестная осадная кираса" or "Valorous Siegebreaker Breastplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[45425] = { name = ru and "Доблестный осадный великий шлем" or "Valorous Siegebreaker Greathelm", icon = "INV_Helmet_58" }
+Bistooltip_items[45426] = { name = ru and "Доблестные осадные боевые рукавицы" or "Valorous Siegebreaker Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[45427] = { name = ru and "Доблестные осадные набедренники" or "Valorous Siegebreaker Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[45428] = { name = ru and "Доблестное осадное наплечье" or "Valorous Siegebreaker Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[45430] = { name = ru and "Доблестные осадные рукавицы" or "Valorous Siegebreaker Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[45432] = { name = ru and "Доблестные осадные ножные латы" or "Valorous Siegebreaker Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[45436] = { name = ru and "Манускрипт непоколебимости" or "Libram of the Resolute", icon = "INV_Relics_LibramofTruth" }
+Bistooltip_items[45437] = { name = ru and "Украшенный рунами клинок" or "Runescribed Blade", icon = "inv_sword_134" }
+Bistooltip_items[45439] = { name = ru and "Неотрывный Взгляд" or "Unwavering Stare", icon = "inv_jewelry_necklace_11" }
+Bistooltip_items[45440] = { name = ru and "Амикт мужественного часового" or "Amice of the Stoic Watch", icon = "INV_SHOULDER_59" }
+Bistooltip_items[45441] = { name = ru and "Сандалии древнего хранителя" or "Sandals of the Ancient Keeper", icon = "INV_Boots_Cloth_21" }
+Bistooltip_items[45442] = { name = ru and "Сорталис, молот хранителей" or "Sorthalis, Hammer of the Watchers", icon = "INV_Mace_91" }
+Bistooltip_items[45443] = { name = ru and "Оберег обстоятельного расчета" or "Charm of Meticulous Timing", icon = "INV_Jewelry_Amulet_02" }
+Bistooltip_items[45444] = { name = ru and "Перчатки верной руки" or "Gloves of the Steady Hand", icon = "INV_Gauntlets_48" }
+Bistooltip_items[45445] = { name = ru and "Кираса искреннего" or "Breastplate of the Devoted", icon = "INV_Chest_Plate18" }
+Bistooltip_items[45446] = { name = ru and "Перчатки рассудочности" or "Grasps of Reason", icon = "INV_Bracer_24B" }
+Bistooltip_items[45447] = { name = ru and "Бдительное Око судьбы" or "Watchful Eye of Fate", icon = "INV_Jewelry_Ring_45" }
+Bistooltip_items[45448] = { name = ru and "Укус Погибели" or "Perilous Bite", icon = "INV_Weapon_Shortblade_77" }
+Bistooltip_items[45449] = { name = ru and "Меситель" or "The Masticator", icon = "INV_Weapon_Hand_22" }
+Bistooltip_items[45450] = { name = ru and "Северная преграда" or "Northern Barrier", icon = "inv_shield_66" }
+Bistooltip_items[45451] = { name = ru and "Замороженная петля" or "Frozen Loop", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[45453] = { name = ru and "Ледяное зимнее облачение" or "Winter's Icy Embrace", icon = "INV_Chest_Leather_13" }
+Bistooltip_items[45454] = { name = ru and "Скованые льдом наручи" or "Frost-bound Chain Bracers", icon = "INV_Bracer_25" }
+Bistooltip_items[45455] = { name = ru and "Пояс хрустального дерева" or "Belt of the Crystal Tree", icon = "INV_Belt_37A" }
+Bistooltip_items[45456] = { name = ru and "Петля подвижного" or "Loop of the Agile", icon = "INV_Jewelry_Ring_71" }
+Bistooltip_items[45457] = { name = ru and "Посох нескончаемой зимы" or "Staff of Endless Winter", icon = "INV_Staff_94" }
+Bistooltip_items[45458] = { name = ru and "Лезвие шторма" or "Stormedge", icon = "INV_Axe_102" }
+Bistooltip_items[45459] = { name = ru and "Застывшая сила Ходира" or "Frigid Strength of Hodir", icon = "INV_Jewelry_Necklace_04" }
+Bistooltip_items[45460] = { name = ru and "Наручники зимней вьюги" or "Bindings of Winter Gale", icon = "INV_Bracer_29" }
+Bistooltip_items[45461] = { name = ru and "Пелерина холодного расчета" or "Drape of Icy Intent", icon = "INV_Misc_Cape_05" }
+Bistooltip_items[45462] = { name = ru and "Перчатки застывшей поляны" or "Gloves of the Frozen Glade", icon = "INV_Gauntlets_74" }
+Bistooltip_items[45463] = { name = ru and "Валмир, северная буря" or "Vulmir, the Northern Tempest", icon = "INV_Mace_91" }
+Bistooltip_items[45464] = { name = ru and "Клобук ледяного дуновения" or "Cowl of Icy Breaths", icon = "INV_Helmet_136" }
+Bistooltip_items[45466] = { name = ru and "Чешуйка судеб" or "Scale of Fates", icon = "INV_SpiritShard_02" }
+Bistooltip_items[45467] = { name = ru and "Пояс обманутого" or "Belt of the Betrayed", icon = "INV_Belt_45A" }
+Bistooltip_items[45468] = { name = ru and "Поножи потерянной любви" or "Leggings of Lost Love", icon = "INV_Pants_Cloth_27" }
+Bistooltip_items[45469] = { name = ru and "Напутствие Сиф" or "Sif's Promise", icon = "INV_Jewelry_Ring_54" }
+Bistooltip_items[45470] = { name = ru and "Оплот мудрости" or "Wisdom's Hold", icon = "inv_shield_65" }
+Bistooltip_items[45471] = { name = ru and "Роковые тиски" or "Fate's Clutch", icon = "INV_Jewelry_Ring_69" }
+Bistooltip_items[45472] = { name = ru and "Военный шлем защитника" or "Warhelm of the Champion", icon = "INV_Helmet_134" }
+Bistooltip_items[45473] = { name = ru and "Облачение гладиатора" or "Embrace of the Gladiator", icon = "INV_CHEST_LEATHER_16" }
+Bistooltip_items[45474] = { name = ru and "Наплечье бойца" or "Pauldrons of the Combatant", icon = "INV_Shoulder_01" }
+Bistooltip_items[45479] = { name = ru and "Хранительница жизни" or "The Lifebinder", icon = "INV_Staff_93" }
+Bistooltip_items[45480] = { name = ru and "Оберег из сердца нимфы" or "Nymph Heart Charm", icon = "INV_Jewelry_Necklace_10" }
+Bistooltip_items[45481] = { name = ru and "Рукавицы безжалостного воздаяния" or "Gauntlets of Ruthless Reprisal", icon = "INV_Gauntlets_29" }
+Bistooltip_items[45482] = { name = ru and "Поножи берегини" or "Leggings of the Lifetender", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[45483] = { name = ru and "Сапоги служителя" or "Boots of the Servant", icon = "INV_Boots_Cloth_03" }
+Bistooltip_items[45484] = { name = ru and "Изогнутый клинок" or "Bladetwister", icon = "INV_Weapon_Shortblade_93" }
+Bistooltip_items[45485] = { name = ru and "Бронзовая подвеска Эзира" or "Bronze Pendant of the Vanir", icon = "INV_Jewelry_Necklace_47" }
+Bistooltip_items[45486] = { name = ru and "Пелерина угрюмой богини" or "Drape of the Sullen Goddess", icon = "INV_Misc_Cape_Naxxramas_02" }
+Bistooltip_items[45487] = { name = ru and "Боевые рукавицы возрождения" or "Handguards of Revitalization", icon = "INV_Gauntlets_62" }
+Bistooltip_items[45488] = { name = ru and "Поножи порабощенного идола" or "Leggings of the Enslaved Idol", icon = "INV_Pants_Cloth_27" }
+Bistooltip_items[45489] = { name = ru and "Хватка безумия" or "Insanity's Grip", icon = "INV_Weapon_Hand_23" }
+Bistooltip_items[45490] = { name = ru and "Мольба Пандоры" or "Pandora's Plea", icon = "achievement_dungeon_ulduar77_25man" }
+Bistooltip_items[45491] = { name = ru and "Воинский пояс творца" or "Waistguard of the Creator", icon = "INV_Belt_15" }
+Bistooltip_items[45492] = { name = ru and "Гибкое сталетканое оплечье" or "Malleable Steelweave Mantle", icon = "INV_Shoulder_18" }
+Bistooltip_items[45493] = { name = ru and "Плащ Азимова" or "Asimov's Drape", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[45494] = { name = ru and "Горячечное касание" or "Delirium's Touch", icon = "INV_Weapon_Hand_23" }
+Bistooltip_items[45495] = { name = ru and "Токопроводящая печать" or "Conductive Seal", icon = "INV_Jewelry_Ring_66" }
+Bistooltip_items[45496] = { name = ru and "Плащ из кожи титана" or "Titanskin Cloak", icon = "INV_Misc_Cape_19" }
+Bistooltip_items[45497] = { name = ru and "Корона холодного света" or "Crown of Luminescence", icon = "INV_Helmet_99" }
+Bistooltip_items[45498] = { name = ru and "Лотрафен, копье проклятого" or "Lotrafen, Spear of the Damned", icon = "INV_Weapon_Halberd_30" }
+Bistooltip_items[45501] = { name = ru and "Сапоги затаившегося" or "Boots of the Underdweller", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[45502] = { name = ru and "Шлем безликого" or "Helm of the Faceless", icon = "INV_Helmet_138" }
+Bistooltip_items[45504] = { name = ru and "Поножи темной сути" or "Darkcore Leggings", icon = "INV_Pants_Mail_09" }
+Bistooltip_items[45505] = { name = ru and "Пояс неумирающей надежды" or "Belt of Clinging Hope", icon = "INV_Belt_44B" }
+Bistooltip_items[45508] = { name = ru and "Пояс темного толкователя" or "Belt of the Darkspeaker", icon = "INV_Belt_10" }
+Bistooltip_items[45509] = { name = ru and "Идол растлителя" or "Idol of the Corruptor", icon = "INV_QirajIdol_Strife" }
+Bistooltip_items[45510] = { name = ru and "Манускрипт раздора" or "Libram of Discord", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[45511] = { name = ru and "Скипетр потерянных душ" or "Scepter of Lost Souls", icon = "INV_Wand_28" }
+Bistooltip_items[45512] = { name = ru and "Захваты несломленных" or "Grips of the Unbroken", icon = "INV_Gauntlets_53" }
+Bistooltip_items[45513] = { name = ru and "Сапоги забытых глубин" or "Boots of the Forgotten Depths", icon = "INV_Boots_Chain_06" }
+Bistooltip_items[45514] = { name = ru and "Оплечье неведающих" or "Mantle of the Unknowing", icon = "INV_Shoulder_94" }
+Bistooltip_items[45515] = { name = ru and "Кольцо блуждающего взгляда" or "Ring of the Vacant Eye", icon = "INV_Jewelry_Ring_AhnQiraj_02" }
+Bistooltip_items[45516] = { name = ru and "Волдретар, темный клинок забвения" or "Voldrethar, Dark Blade of Oblivion", icon = "INV_Sword_136" }
+Bistooltip_items[45517] = { name = ru and "Маятник вечности" or "Pendulum of Infinity", icon = "INV_Jewelry_Necklace_45" }
+Bistooltip_items[45518] = { name = ru and "Небесная вспышка" or "Flare of the Heavens", icon = "Spell_Holy_SummonLightwell" }
+Bistooltip_items[45519] = { name = ru and "Одежды незрячего" or "Vestments of the Blind Denizen", icon = "INV_Chest_Leather_12" }
+Bistooltip_items[45520] = { name = ru and "Повязки бдительности" or "Handwraps of the Vigilant", icon = "INV_Gauntlets_71" }
+Bistooltip_items[45521] = { name = ru and "Демиург" or "Earthshaper", icon = "INV_Mace_93" }
+Bistooltip_items[45522] = { name = ru and "Кровь Древнего Бога" or "Blood of the Old God", icon = "inv_misc_gem_bloodstone_03" }
+Bistooltip_items[45523] = { name = ru and "Маска Гароны" or "Garona's Guise", icon = "INV_Helmet_100" }
+Bistooltip_items[45524] = { name = ru and "Нагрудный доспех вероломных замыслов" or "Chestguard of Insidious Intent", icon = "inv_chest_mail_03" }
+Bistooltip_items[45525] = { name = ru and "Печатка гибели богов" or "Godbane Signet", icon = "INV_Jewelry_Ring_54" }
+Bistooltip_items[45527] = { name = ru and "Бесплотный резчик" or "Soulscribe", icon = "INV_Weapon_Shortblade_80" }
+Bistooltip_items[45529] = { name = ru and "Шаль мучительных воспоминаний" or "Shawl of Haunted Memories", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[45531] = { name = ru and "Нагрудный доспех падшего бога" or "Chestguard of the Fallen God", icon = "inv_chest_leather_13" }
+Bistooltip_items[45532] = { name = ru and "Маска зловещего шепота" or "Cowl of Dark Whispers", icon = "INV_Helmet_136" }
+Bistooltip_items[45533] = { name = ru and "Темная грань порочности" or "Dark Edge of Depravity", icon = "INV_Weapon_Halberd_30" }
+Bistooltip_items[45534] = { name = ru and "Печать преданного короля" or "Seal of the Betrayed King", icon = "INV_JEWELRY_RING_76" }
+Bistooltip_items[45535] = { name = ru and "Доказательство веры" or "Show of Faith", icon = "spell_holy_improvedresistanceauras" }
+Bistooltip_items[45536] = { name = ru and "Набедренники хитроумного обмана" or "Legguards of Cunning Deception", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[45537] = { name = ru and "Ботфорты лже-оракула" or "Treads of the False Oracle", icon = "INV_Boots_Cloth_17" }
+Bistooltip_items[45538] = { name = ru and "Подвеска из камня титанов" or "Titanstone Pendant", icon = "INV_Jewelry_Necklace_15" }
+Bistooltip_items[45539] = { name = ru and "Подвеска сфокусированной энергии" or "Pendant of Focused Energies", icon = "INV_Jewelry_Necklace_40" }
+Bistooltip_items[45540] = { name = ru and "Печатка воина клинка" or "Bladebearer's Signet", icon = "INV_Jewelry_Ring_72" }
+Bistooltip_items[45541] = { name = ru and "Накидка изменения" or "Shroud of Alteration", icon = "INV_Misc_Cape_05" }
+Bistooltip_items[45542] = { name = ru and "Наголенники хранителя камня" or "Greaves of the Stonewarder", icon = "INV_Boots_Plate_08" }
+Bistooltip_items[45543] = { name = ru and "Наплечники невзгод" or "Shoulders of Misfortune", icon = "INV_Shoulder_101" }
+Bistooltip_items[45544] = { name = ru and "Поножи истерзанной земли" or "Leggings of the Tortured Earth", icon = "INV_PANTS_MAIL_25" }
+Bistooltip_items[45547] = { name = ru and "Ремень охотника за сокровищами" or "Relic Hunter's Cord", icon = "INV_Belt_46B" }
+Bistooltip_items[45549] = { name = ru and "Захваты Хаоса" or "Grips of Chaos", icon = "INV_Bracer_31B" }
+Bistooltip_items[45550] = { name = ru and "Пояс титанов" or "Belt of the Titans", icon = "INV_Belt_34" }
+Bistooltip_items[45551] = { name = ru and "Несокрушимый латный ремень" or "Indestructible Plate Girdle", icon = "INV_Belt_45A" }
+Bistooltip_items[45552] = { name = ru and "Латный ремень правоты" or "Plate Girdle of Righteousness", icon = "INV_Belt_28" }
+Bistooltip_items[45553] = { name = ru and "Пояс драконов" or "Belt of Dragons", icon = "INV_Belt_13" }
+Bistooltip_items[45554] = { name = ru and "Синий пояс Хаоса" or "Blue Belt of Chaos", icon = "INV_Belt_45B" }
+Bistooltip_items[45555] = { name = ru and "Опаленный смертью пояс" or "Death-warmed Belt", icon = "INV_Belt_37B" }
+Bistooltip_items[45556] = { name = ru and "Пояс полярной жизни" or "Belt of Arctic Life", icon = "INV_Belt_37C" }
+Bistooltip_items[45557] = { name = ru and "Кушак древней силы" or "Sash of Ancient Power", icon = "INV_Belt_10" }
+Bistooltip_items[45558] = { name = ru and "Шнурованный ремень светлого утра" or "Cord of the White Dawn", icon = "INV_Belt_40B" }
+Bistooltip_items[45559] = { name = ru and "Латные сапоги военачальника" or "Battlelord's Plate Boots", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[45560] = { name = ru and "Зубчатые смертеносы" or "Spiked Deathdealers", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[45561] = { name = ru and "Нити судьбы" or "Treads of Destiny", icon = "INV_Boots_Plate_01" }
+Bistooltip_items[45562] = { name = ru and "Сапоги из живой чешуи" or "Boots of Living Scale", icon = "INV_Boots_Chain_13" }
+Bistooltip_items[45563] = { name = ru and "Сапоги ударившей молнии" or "Lightning Grounded Boots", icon = "INV_Boots_Chain_12" }
+Bistooltip_items[45564] = { name = ru and "Сапоги тишины" or "Footpads of Silence", icon = "INV_Boots_Leather01" }
+Bistooltip_items[45566] = { name = ru and "Туфли тонких чар" or "Spellslinger's Slippers", icon = "INV_Boots_Cloth_03" }
+Bistooltip_items[45567] = { name = ru and "Туфли спасителя" or "Savior's Slippers", icon = "INV_Boots_Cloth_21" }
+Bistooltip_items[45570] = { name = ru and "Арбалет небесной кузни" or "Skyforge Crossbow", icon = "INV_Weapon_Crossbow_33" }
+Bistooltip_items[45587] = { name = ru and "Бастион Алганона" or "Bulwark of Algalon", icon = "INV_Shield_67" }
+Bistooltip_items[45588] = { name = ru and "Пелерина рожденного в облаках" or "Drape of the Skyborn", icon = "INV_Misc_Cape_21" }
+Bistooltip_items[45594] = { name = ru and "Ножные латы бездонной пропасти" or "Legplates of the Endless Void", icon = "INV_Pants_Plate_20" }
+Bistooltip_items[45599] = { name = ru and "Башмаки непроглядной ночи" or "Sabatons of Lifeless Night", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[45605] = { name = ru and "Укус Даскала" or "Daschal's Bite", icon = "INV_Weapon_Shortblade_74" }
+Bistooltip_items[45607] = { name = ru and "Клык забвения" or "Fang of Oblivion", icon = "INV_Weapon_Shortblade_84" }
+Bistooltip_items[45608] = { name = ru and "Печатка Бранна" or "Brann's Signet Ring", icon = "INV_Jewelry_Ring_67" }
+Bistooltip_items[45609] = { name = ru and "Хвост кометы" or "Comet's Trail", icon = "Spell_Arcane_StarFire" }
+Bistooltip_items[45610] = { name = ru and "Прожигающий Взор" or "Boundless Gaze", icon = "INV_Helmet_92" }
+Bistooltip_items[45611] = { name = ru and "Солярные наручники" or "Solar Bindings", icon = "INV_Bracer_26" }
+Bistooltip_items[45612] = { name = ru and "Звездное плетение" or "Constellus", icon = "INV_Mace_92" }
+Bistooltip_items[45613] = { name = ru and "Сонное веретено" or "Dreambinder", icon = "INV_Staff_93" }
+Bistooltip_items[45614] = { name = ru and "Отблеск звезд" or "Starshine Circle", icon = "INV_Jewelry_Ring_31" }
+Bistooltip_items[45615] = { name = ru and "Полевые ботфорты" or "Planewalker Treads", icon = "INV_Boots_Chain_08" }
+Bistooltip_items[45616] = { name = ru and "Звездный охват" or "Star-beaded Clutch", icon = "INV_Belt_40B" }
+Bistooltip_items[45617] = { name = ru and "Космос" or "Cosmos", icon = "INV_Offhand_UlduarRaid_D_03" }
+Bistooltip_items[45618] = { name = ru and "Плащ тусклого солнца" or "Sunglimmer Cloak", icon = "INV_Misc_Cape_06" }
+Bistooltip_items[45619] = { name = ru and "Ремень звездочета" or "Starwatcher's Binding", icon = "INV_Belt_46" }
+Bistooltip_items[45620] = { name = ru and "Осколок звезды" or "Starshard Edge", icon = "inv_weapon_shortblade_92" }
+Bistooltip_items[45663] = { name = ru and "Поручи бедлама" or "Armbands of Bedlam", icon = "INV_Bracer_23A" }
+Bistooltip_items[45665] = { name = ru and "Перчатки Фароса" or "Pharos Gloves", icon = "INV_GAUNTLETS_61" }
+Bistooltip_items[45675] = { name = ru and "Петля увеличения мощи" or "Power Enhancing Loop", icon = "INV_JEWELRY_RING_78" }
+Bistooltip_items[45676] = { name = ru and "Бригантина неудержимого могущества" or "Chestplate of Vicious Potency", icon = "INV_Chest_Plate13" }
+Bistooltip_items[45677] = { name = ru and "Коварные наплечные пластины" or "Treacherous Shoulderpads", icon = "INV_Shoulder_73" }
+Bistooltip_items[45682] = { name = ru and "Пульсирующий магический щит" or "Pulsing Spellshield", icon = "INV_Shield_64" }
+Bistooltip_items[45687] = { name = ru and "Шлем скрытой энергии" or "Helm of Veiled Energies", icon = "INV_HELMET_97" }
+Bistooltip_items[45694] = { name = ru and "Провод" or "Conductive Cord", icon = "INV_Belt_44" }
+Bistooltip_items[45696] = { name = ru and "Знак непреклонности" or "Mark of the Unyielding", icon = "INV_Jewelry_Necklace_18" }
+Bistooltip_items[45697] = { name = ru and "Наплечные щитки сумрачной стражи" or "Shoulderguards of the Solemn Watch", icon = "INV_Shoulder_104" }
+Bistooltip_items[45699] = { name = ru and "Подвеска пронзающего взора" or "Pendant of the Piercing Glare", icon = "INV_Jewelry_Necklace_44" }
+Bistooltip_items[45702] = { name = ru and "Изумрудный перстень-печатка" or "Emerald Signet Ring", icon = "INV_JEWELRY_RING_74" }
+Bistooltip_items[45703] = { name = ru and "Искра надежды" or "Spark of Hope", icon = "Spell_Nature_InvisibilityTotem" }
+Bistooltip_items[45704] = { name = ru and "Шаль поверженного великана" or "Shawl of the Shattered Giant", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[45707] = { name = ru and "Защитная стена разрушителя" or "Shieldwall of the Breaker", icon = "INV_Shield_67" }
+Bistooltip_items[45708] = { name = ru and "Потерянные ножные латы Аркедаса" or "Archaedas' Lost Legplates", icon = "INV_Pants_Plate_20" }
+Bistooltip_items[45709] = { name = ru and "Пояс гибкого верхолаза" or "Nimble Climber's Belt", icon = "INV_Belt_40A" }
+Bistooltip_items[45712] = { name = ru and "Бригантина титанической ярости" or "Chestplate of Titanic Fury", icon = "INV_Chest_Plate20" }
+Bistooltip_items[45713] = { name = ru and "Заботливое Касание" or "Nurturing Touch", icon = "INV_Wand_28" }
+Bistooltip_items[45810] = { name = ru and "Плащ багрового снега" or "Cloak of Crimson Snow", icon = "INV_Misc_Cape_19" }
+Bistooltip_items[45813] = { name = ru and "Амулет из небесного сапфира" or "Sky Sapphire Amulet", icon = "INV_Jewelry_Necklace_16" }
+Bistooltip_items[45819] = { name = ru and "Шипастое колье боевого стража" or "Spiked Battleguard Choker", icon = "INV_Jewelry_Necklace_42" }
+Bistooltip_items[45820] = { name = ru and "Брошь ночных вздохов" or "Broach of the Wailing Night", icon = "INV_Jewelry_Necklace_40" }
+Bistooltip_items[45821] = { name = ru and "Отзвук Хрустальной Песни" or "Shard of the Crystal Forest", icon = "INV_Jewelry_Necklace_47" }
+Bistooltip_items[45822] = { name = ru and "Оберег пробудителя" or "Evoker's Charm", icon = "INV_Jewelry_Necklace_41" }
+Bistooltip_items[45824] = { name = ru and "Пояс поющего клинка" or "Belt of the Singing Blade", icon = "INV_Belt_34" }
+Bistooltip_items[45825] = { name = ru and "Ремень хранителя щита" or "Shieldwarder Girdle", icon = "INV_Belt_48A" }
+Bistooltip_items[45827] = { name = ru and "Пояс усердного стрелка" or "Belt of the Ardent Marksman", icon = "INV_Belt_18" }
+Bistooltip_items[45828] = { name = ru and "Плетение леденящего ветра" or "Windchill Binding", icon = "INV_Belt_28" }
+Bistooltip_items[45829] = { name = ru and "Пояс сумеречного убийцы" or "Belt of the Twilight Assassin", icon = "INV_Belt_15" }
+Bistooltip_items[45830] = { name = ru and "Пояс густой чащи" or "Belt of the Living Thicket", icon = "INV_Belt_25" }
+Bistooltip_items[45831] = { name = ru and "Кушак могущественных заклинаний" or "Sash of Potent Incantations", icon = "INV_Belt_10" }
+Bistooltip_items[45833] = { name = ru and "Мнущие сталь рукавицы" or "Bladebreaker Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[45834] = { name = ru and "Рукавицы августейшего внимания" or "Gauntlets of the Royal Watch", icon = "INV_Gauntlets_62" }
+Bistooltip_items[45838] = { name = ru and "Перчатки слепого следопыта" or "Gloves of the Blind Stalker", icon = "INV_Gauntlets_22" }
+Bistooltip_items[45840] = { name = ru and "Прикосновение неизведанного" or "Touch of the Occult", icon = "INV_Gauntlets_17" }
+Bistooltip_items[45841] = { name = ru and "Ножные латы аметистового защитника" or "Legplates of the Violet Champion", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[45842] = { name = ru and "Ножные латы змея-стража" or "Wyrmguard Legplates", icon = "INV_Pants_Plate_07" }
+Bistooltip_items[45843] = { name = ru and "Набедренники мирного соглашения" or "Legguards of the Peaceful Covenant", icon = "INV_Pants_Plate_20" }
+Bistooltip_items[45844] = { name = ru and "Поножи неутомимого часового" or "Leggings of the Tireless Sentry", icon = "INV_Pants_Mail_06" }
+Bistooltip_items[45845] = { name = ru and "Поножи нетерпеливого мистика" or "Leggings of the Weary Mystic", icon = "INV_Pants_Mail_10" }
+Bistooltip_items[45846] = { name = ru and "Поножи дрожащей тени" or "Leggings of Wavering Shadow", icon = "INV_PANTS_MAIL_25" }
+Bistooltip_items[45848] = { name = ru and "Бриджи прирожденного созидателя" or "Legwraps of the Master Conjurer", icon = "INV_Pants_Cloth_24" }
+Bistooltip_items[45859] = { name = ru and "Пятое кольцо" or "The 5 Ring", icon = "INV_Jewelry_Ring_35" }
+Bistooltip_items[45864] = { name = ru and "Убор хранителей" or "Cover of the Keepers", icon = "inv_jewelry_necklace_11" }
+Bistooltip_items[45865] = { name = ru and "Облачение прельщенного" or "Raiments of the Corrupted", icon = "INV_Chest_Cloth_66" }
+Bistooltip_items[45866] = { name = ru and "Камень средоточия стихий" or "Elemental Focus Stone", icon = "INV_Misc_Rune_10" }
+Bistooltip_items[45867] = { name = ru and "Кираса гранильщика" or "Breastplate of the Stoneshaper", icon = "INV_CHEST_MAIL_04" }
+Bistooltip_items[45868] = { name = ru and "Острие Эзира" or "Aesir's Edge", icon = "INV_Sword_136" }
+Bistooltip_items[45869] = { name = ru and "Текучие витки энергии" or "Fluxing Energy Coils", icon = "INV_Bracer_15" }
+Bistooltip_items[45870] = { name = ru and "Излучатель магнитных зарядов" or "Magnetized Projectile Emitter", icon = "INV_Weapon_Rifle_33" }
+Bistooltip_items[45871] = { name = ru and "Печать Ульдуара" or "Seal of Ulduar", icon = "Achievement_Dungeon_UlduarRaid_Misc_02" }
+Bistooltip_items[45873] = { name = ru and "Прохладное объятие зимы" or "Winter's Frigid Embrace", icon = "inv_misc_cape_13" }
+Bistooltip_items[45874] = { name = ru and "Перстень зимы" or "Signet of Winter", icon = "INV_Jewelry_Ring_35" }
+Bistooltip_items[45876] = { name = ru and "Трепет" or "Shiver", icon = "INV_Mace_90" }
+Bistooltip_items[45877] = { name = ru and "Борейский стражник" or "The Boreal Guard", icon = "INV_Shield_66" }
+Bistooltip_items[45886] = { name = ru and "Льдистый посох" or "Icecore Staff", icon = "INV_Staff_94" }
+Bistooltip_items[45887] = { name = ru and "Ледяной барьер" or "Ice Layered Barrier", icon = "inv_shield_65" }
+Bistooltip_items[45888] = { name = ru and "Боевые наручи мертвенного холода" or "Bitter Cold Armguards", icon = "INV_Bracer_32" }
+Bistooltip_items[45892] = { name = ru and "Наследие грома" or "Legacy of Thunder", icon = "INV_Mace_89" }
+Bistooltip_items[45893] = { name = ru and "Обличие мидгардского змея" or "Guise of the Midgard Serpent", icon = "INV_Helmet_100" }
+Bistooltip_items[45928] = { name = ru and "Рукавицы бога грома" or "Gauntlets of the Thunder God", icon = "INV_GAUNTLETS_62" }
+Bistooltip_items[45929] = { name = ru and "Воспоминание Сиф" or "Sif's Remembrance", icon = "spell_ice_rune" }
+Bistooltip_items[45930] = { name = ru and "Засапожный клинок бойца" or "Combatant's Bootblade", icon = "INV_Weapon_Shortblade_79" }
+Bistooltip_items[45931] = { name = ru and "Рунический камень Мьольнира" or "Mjolnir Runestone", icon = "INV_Misc_Rune_11" }
+Bistooltip_items[45933] = { name = ru and "Подвеска неглубокой могилы" or "Pendant of the Shallow Grave", icon = "INV_Jewelry_Necklace_46" }
+Bistooltip_items[45935] = { name = ru and "Большой шлем Железной Коры" or "Ironbark Faceguard", icon = "INV_HELMET_95" }
+Bistooltip_items[45940] = { name = ru and "Туника ловкого следопыта" or "Tunic of the Limber Stalker", icon = "INV_CHEST_LEATHER_15" }
+Bistooltip_items[45941] = { name = ru and "Нагрудный доспех хлестуна" or "Chestguard of the Lasher", icon = "INV_CHEST_LEATHER_15" }
+Bistooltip_items[45943] = { name = ru and "Перчатки шепота ветра" or "Gloves of Whispering Winds", icon = "inv_gauntlets_61" }
+Bistooltip_items[45945] = { name = ru and "Семя грядущей сечи" or "Seed of Budding Carnage", icon = "spell_nature_wispsplodegreen" }
+Bistooltip_items[45946] = { name = ru and "Перстень огненной орхидеи" or "Fire Orchid Signet", icon = "INV_Jewelry_Ring_65" }
+Bistooltip_items[45947] = { name = ru and "Серилас, кровавый клинок Инвара Однорукого" or "Serilas, Blood Blade of Invar One-Arm", icon = "INV_Sword_133" }
+Bistooltip_items[45973] = { name = ru and "Стильная накидка силы" or "Stylish Power Cape", icon = "INV_Misc_Cape_14" }
+Bistooltip_items[45976] = { name = ru and "Перчатки статического заряда" or "Static Charge Handwraps", icon = "INV_Gauntlets_52" }
+Bistooltip_items[45982] = { name = ru and "Ножные латы из растопленного сплава" or "Fused Alloy Legplates", icon = "INV_Pants_Plate_21" }
+Bistooltip_items[45988] = { name = ru and "Наголенники Железного войска" or "Greaves of the Iron Army", icon = "INV_Boots_Plate_11" }
+Bistooltip_items[45989] = { name = ru and "Закаленные ртутные наголенники" or "Tempered Mercury Greaves", icon = "INV_Boots_Chain_03" }
+Bistooltip_items[45990] = { name = ru and "Клинок энергии" or "Fusion Blade", icon = "INV_Sword_132" }
+Bistooltip_items[45993] = { name = ru and "Летные очки Мимирона" or "Mimiron's Flight Goggles", icon = "inv_gizmo_newgoggles" }
+Bistooltip_items[45997] = { name = ru and "Латные рукавицы презренных" or "Gauntlets of the Wretched", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46008] = { name = ru and "Колье бездны" or "Choker of the Abyss", icon = "INV_Jewelry_Necklace_22" }
+Bistooltip_items[46010] = { name = ru and "Темнокаменное кольцо" or "Darkstone Ring", icon = "INV_Jewelry_Ring_AhnQiraj_02" }
+Bistooltip_items[46012] = { name = ru and "Одежды пронизывающего света" or "Vestments of the Piercing Light", icon = "INV_Chest_Cloth_73" }
+Bistooltip_items[46013] = { name = ru and "Мантия нижнего мира" or "Underworld Mantle", icon = "INV_Shoulder_97" }
+Bistooltip_items[46014] = { name = ru and "Плащ саронитового врага" or "Saronite Animus Cloak", icon = "INV_Misc_Cape_20" }
+Bistooltip_items[46017] = { name = ru and "Вал'анир, молот древних королей" or "Val'anyr, Hammer of Ancient Kings", icon = "INV_Mace_99" }
+Bistooltip_items[46018] = { name = ru and "Избавление" or "Deliverance", icon = "INV_Weapon_Crossbow_33" }
+Bistooltip_items[46019] = { name = ru and "Поножи неутолимости" or "Leggings of the Insatiable", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46021] = { name = ru and "Печать короля Ллейна" or "Royal Seal of King Llane", icon = "inv_crown_13" }
+Bistooltip_items[46022] = { name = ru and "Подвеска тысячи пастей" or "Pendant of a Thousand Maws", icon = "INV_Jewelry_Necklace_AhnQiraj_02" }
+Bistooltip_items[46024] = { name = ru and "Монаршее проклятие" or "Kingsbane", icon = "INV_Weapon_Shortblade_79" }
+Bistooltip_items[46031] = { name = ru and "Касание безумия" or "Touch of Madness", icon = "INV_Axe_101" }
+Bistooltip_items[46032] = { name = ru and "Пелерина безликого генерала" or "Drape of the Faceless General", icon = "INV_Misc_Cape_14" }
+Bistooltip_items[46033] = { name = ru and "Истерзанная земля" or "Tortured Earth", icon = "INV_Staff_94" }
+Bistooltip_items[46034] = { name = ru and "Поножи абсолютной тьмы" or "Leggings of Profound Darkness", icon = "INV_Pants_Cloth_31" }
+Bistooltip_items[46035] = { name = ru and "Аешуга, рука ретивого чемпиона" or "Aesuga, Hand of the Ardent Champion", icon = "INV_Mace_92" }
+Bistooltip_items[46036] = { name = ru and "Сабля бездны" or "Void Sabre", icon = "inv_sword_133" }
+Bistooltip_items[46037] = { name = ru and "Наплечные щитки Обсерватории" or "Shoulderplates of the Celestial Watch", icon = "INV_Shoulder_49" }
+Bistooltip_items[46038] = { name = ru and "Темная сущность" or "Dark Matter", icon = "spell_shadow_seedofdestruction" }
+Bistooltip_items[46039] = { name = ru and "Кираса безвременья" or "Breastplate of the Timeless", icon = "INV_Chest_Plate20" }
+Bistooltip_items[46040] = { name = ru and "Небесные силы" or "Strength of the Heavens", icon = "INV_Jewelry_Necklace_47" }
+Bistooltip_items[46041] = { name = ru and "Ремень звездопада" or "Starfall Girdle", icon = "INV_Belt_48A" }
+Bistooltip_items[46042] = { name = ru and "Пелерина посланника" or "Drape of the Messenger", icon = "INV_Misc_Cape_06" }
+Bistooltip_items[46043] = { name = ru and "Перчатки бесконечной тьмы" or "Gloves of the Endless Dark", icon = "INV_Gauntlets_54" }
+Bistooltip_items[46044] = { name = ru and "Мантия наблюдателя" or "Observer's Mantle", icon = "INV_Shoulder_31" }
+Bistooltip_items[46045] = { name = ru and "Импульсные перчатки" or "Pulsar Gloves", icon = "INV_Gauntlets_70" }
+Bistooltip_items[46046] = { name = ru and "Кольцо туманности" or "Nebula Band", icon = "INV_Jewelry_Ring_70" }
+Bistooltip_items[46047] = { name = ru and "Подвеска мрачного свидетеля" or "Pendant of the Somber Witness", icon = "INV_Jewelry_Necklace_42" }
+Bistooltip_items[46048] = { name = ru and "Кольцо огней" or "Band of Lights", icon = "INV_Jewelry_Ring_68" }
+Bistooltip_items[46049] = { name = ru and "Зодиакальные поножи" or "Zodiac Leggings", icon = "INV_Pants_Leather_22" }
+Bistooltip_items[46050] = { name = ru and "Ботфорты звездного света" or "Starlight Treads", icon = "INV_Boots_Cloth_21" }
+Bistooltip_items[46051] = { name = ru and "Метеоритный кристалл" or "Meteorite Crystal", icon = "Achievement_Dungeon_UlduarRaid_Misc_04" }
+Bistooltip_items[46067] = { name = ru and "Молот сокрушительного шепота" or "Hammer of Crushing Whispers", icon = "INV_Mace_93" }
+Bistooltip_items[46068] = { name = ru and "Амикт неизъяснимого ужаса" or "Amice of Inconceivable Horror", icon = "INV_Shoulder_25" }
+Bistooltip_items[46095] = { name = ru and "Кушак пожирания душ" or "Soul-Devouring Cinch", icon = "INV_Belt_37C" }
+Bistooltip_items[46096] = { name = ru and "Перстень нежной элегии" or "Signet of Soft Lament", icon = "INV_Jewelry_Ring_29" }
+Bistooltip_items[46097] = { name = ru and "Ласка безумия" or "Caress of Insanity", icon = "INV_Mace_91" }
+Bistooltip_items[46111] = { name = ru and "Темнорунический боевой доспех завоевателя" or "Conqueror's Darkruned Battleplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[46113] = { name = ru and "Темнорунические рукавицы завоевателя" or "Conqueror's Darkruned Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46115] = { name = ru and "Темнорунический полный шлем завоевателя" or "Conqueror's Darkruned Helmet", icon = "INV_Helmet_58" }
+Bistooltip_items[46116] = { name = ru and "Темнорунические ножные латы завоевателя" or "Conqueror's Darkruned Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[46117] = { name = ru and "Темнорунические латные наплечники завоевателя" or "Conqueror's Darkruned Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[46118] = { name = ru and "Темнорунический нагрудный доспех завоевателя" or "Conqueror's Darkruned Chestguard", icon = "INV_Chest_Plate02" }
+Bistooltip_items[46119] = { name = ru and "Темнорунические боевые рукавицы завоевателя" or "Conqueror's Darkruned Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46120] = { name = ru and "Темнорунический большой шлем завоевателя" or "Conqueror's Darkruned Faceguard", icon = "INV_Helmet_58" }
+Bistooltip_items[46121] = { name = ru and "Темнорунические набедренники завоевателя" or "Conqueror's Darkruned Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[46122] = { name = ru and "Темноруническое наплечье завоевателя" or "Conqueror's Darkruned Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[46123] = { name = ru and "Клинковая кираса завоевателя" or "Conqueror's Terrorblade Breastplate", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[46124] = { name = ru and "Клинковые рукавицы завоевателя" or "Conqueror's Terrorblade Gauntlets", icon = "INV_Gauntlets_25" }
+Bistooltip_items[46125] = { name = ru and "Клинковый полный шлем завоевателя" or "Conqueror's Terrorblade Helmet", icon = "INV_Helmet_15" }
+Bistooltip_items[46126] = { name = ru and "Клинковые ножные латы завоевателя" or "Conqueror's Terrorblade Legplates", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46127] = { name = ru and "Клинковое наплечье завоевателя" or "Conqueror's Terrorblade Pauldrons", icon = "INV_Shoulder_14" }
+Bistooltip_items[46129] = { name = ru and "Кирин-торский капюшон завоевателя" or "Conqueror's Kirin Tor Hood", icon = "INV_Helmet_133" }
+Bistooltip_items[46130] = { name = ru and "Кирин-торский мундир завоевателя" or "Conqueror's Kirin Tor Tunic", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[46131] = { name = ru and "Доблестные кирин-торские рукавицы" or "Valorous Kirin Tor Gauntlets", icon = "INV_Gauntlets_17" }
+Bistooltip_items[46132] = { name = ru and "Кирин-торские рукавицы завоевателя" or "Conqueror's Kirin Tor Gauntlets", icon = "INV_Gauntlets_17" }
+Bistooltip_items[46133] = { name = ru and "Кирин-торские поножи завоевателя" or "Conqueror's Kirin Tor Leggings", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[46134] = { name = ru and "Кирин-торские наплечные пластины завоевателя" or "Conqueror's Kirin Tor Shoulderpads", icon = "inv_shoulder_97" }
+Bistooltip_items[46135] = { name = ru and "Перчатки несущего смерть завоевателя" or "Conqueror's Deathbringer Gloves", icon = "INV_Gauntlets_17" }
+Bistooltip_items[46136] = { name = ru and "Латные наплечные пластины несущего смерть завоевателя" or "Conqueror's Deathbringer Shoulderpads", icon = "INV_Shoulder_25" }
+Bistooltip_items[46137] = { name = ru and "Одеяние несущего смерть завоевателя" or "Conqueror's Deathbringer Robe", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[46138] = { name = ru and "Идол бурлящей жизни" or "Idol of the Flourishing Life", icon = "INV_Relics_IdolofRejuvenation" }
+Bistooltip_items[46139] = { name = ru and "Поножи несущего смерть завоевателя" or "Conqueror's Deathbringer Leggings", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[46140] = { name = ru and "Капюшон несущего смерть завоевателя" or "Conqueror's Deathbringer Hood", icon = "INV_Helmet_131" }
+Bistooltip_items[46141] = { name = ru and "Кираса преследующего Плеть завоевателя" or "Conqueror's Scourgestalker Tunic", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[46142] = { name = ru and "Боевые рукавицы преследующего Плеть завоевателя" or "Conqueror's Scourgestalker Handguards", icon = "inv_gauntlets_25" }
+Bistooltip_items[46143] = { name = ru and "Головной убор преследующего Плеть завоевателя" or "Conqueror's Scourgestalker Headpiece", icon = "INV_Helmet_92" }
+Bistooltip_items[46145] = { name = ru and "Наплеч преследующего Плеть завоевателя" or "Conqueror's Scourgestalker Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[46146] = { name = ru and "Осадный боевой доспех завоевателя" or "Conqueror's Siegebreaker Battleplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[46148] = { name = ru and "Осадные рукавицы завоевателя" or "Conqueror's Siegebreaker Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46149] = { name = ru and "Осадные наплечные щитки завоевателя" or "Conqueror's Siegebreaker Shoulderplates", icon = "INV_Shoulder_29" }
+Bistooltip_items[46150] = { name = ru and "Осадные ножные латы завоевателя" or "Conqueror's Siegebreaker Legplates", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[46151] = { name = ru and "Осадный полный шлем завоевателя" or "Conqueror's Siegebreaker Helmet", icon = "INV_Helmet_58" }
+Bistooltip_items[46153] = { name = ru and "Ножные латы покровительства завоевателя" or "Conqueror's Aegis Legplates", icon = "INV_Pants_Plate_24" }
+Bistooltip_items[46154] = { name = ru and "Боевой доспех покровительства завоевателя" or "Conqueror's Aegis Battleplate", icon = "INV_Chest_Plate21" }
+Bistooltip_items[46155] = { name = ru and "Рукавицы покровительства завоевателя" or "Conqueror's Aegis Gauntlets", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46157] = { name = ru and "Наплечные пластины завоевателя ночной песни" or "Conqueror's Nightsong Shoulderpads", icon = "INV_Shoulder_14" }
+Bistooltip_items[46158] = { name = ru and "Вачеги завоевателя ночной песни" or "Conqueror's Nightsong Handgrips", icon = "INV_Gauntlets_25" }
+Bistooltip_items[46159] = { name = ru and "Облачение завоевателя ночной песни" or "Conqueror's Nightsong Raiments", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[46160] = { name = ru and "Набедренники завоевателя ночной песни" or "Conqueror's Nightsong Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46161] = { name = ru and "Наголовник завоевателя ночной песни" or "Conqueror's Nightsong Headguard", icon = "inv_jewelry_necklace_11" }
+Bistooltip_items[46162] = { name = ru and "Осадная кираса завоевателя" or "Conqueror's Siegebreaker Breastplate", icon = "INV_Chest_Plate02" }
+Bistooltip_items[46163] = { name = ru and "Повязки посвящения завоевателя" or "Conqueror's Handwraps of Sanctification", icon = "INV_Gauntlets_17" }
+Bistooltip_items[46164] = { name = ru and "Осадные боевые рукавицы завоевателя" or "Conqueror's Siegebreaker Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46165] = { name = ru and "Оплечье посвящения завоевателя" or "Conqueror's Mantle of Sanctification", icon = "INV_Shoulder_25" }
+Bistooltip_items[46166] = { name = ru and "Осадный великий шлем завоевателя" or "Conqueror's Siegebreaker Greathelm", icon = "INV_Helmet_58" }
+Bistooltip_items[46167] = { name = ru and "Осадное наплечье завоевателя" or "Conqueror's Siegebreaker Pauldrons", icon = "INV_Shoulder_29" }
+Bistooltip_items[46168] = { name = ru and "Одеяния посвящения завоевателя" or "Conqueror's Raiments of Sanctification", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[46169] = { name = ru and "Осадные набедренники завоевателя" or "Conqueror's Siegebreaker Legguards", icon = "INV_Pants_Plate_05" }
+Bistooltip_items[46170] = { name = ru and "Штаны посвящения завоевателя" or "Conqueror's Pants of Sanctification", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[46172] = { name = ru and "Венец посвящения завоевателя" or "Conqueror's Circlet of Sanctification", icon = "INV_Crown_01" }
+Bistooltip_items[46173] = { name = ru and "Кираса покровительства завоевателя" or "Conqueror's Aegis Breastplate", icon = "INV_Chest_Plate21" }
+Bistooltip_items[46174] = { name = ru and "Боевые рукавицы покровительства завоевателя" or "Conqueror's Aegis Handguards", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46175] = { name = ru and "Большой шлем покровительства завоевателя" or "Conqueror's Aegis Faceguard", icon = "INV_HELMET_97" }
+Bistooltip_items[46176] = { name = ru and "Набедренники покровительства завоевателя" or "Conqueror's Aegis Legguards", icon = "INV_Pants_Plate_24" }
+Bistooltip_items[46177] = { name = ru and "Наплечные щитки покровительства завоевателя" or "Conqueror's Aegis Shoulderguards", icon = "INV_Shoulder_22" }
+Bistooltip_items[46179] = { name = ru and "Перчатки покровительства завоевателя" or "Conqueror's Aegis Gloves", icon = "INV_Gauntlets_28" }
+Bistooltip_items[46180] = { name = ru and "Головной убор покровительства завоевателя" or "Conqueror's Aegis Headpiece", icon = "INV_HELMET_97" }
+Bistooltip_items[46181] = { name = ru and "Наголенники покровительства завоевателя" or "Conqueror's Aegis Greaves", icon = "INV_Pants_Plate_24" }
+Bistooltip_items[46182] = { name = ru and "Наплеч покровительства завоевателя" or "Conqueror's Aegis Spaulders", icon = "INV_Shoulder_22" }
+Bistooltip_items[46183] = { name = ru and "Боевые рукавицы завоевателя ночной песни" or "Conqueror's Nightsong Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[46184] = { name = ru and "Головной убор завоевателя ночной песни" or "Conqueror's Nightsong Headpiece", icon = "inv_jewelry_necklace_11" }
+Bistooltip_items[46185] = { name = ru and "Поножи завоевателя ночной песни" or "Conqueror's Nightsong Leggings", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46187] = { name = ru and "Наплеч завоевателя ночной песни" or "Conqueror's Nightsong Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[46188] = { name = ru and "Перчатки посвящения завоевателя" or "Conqueror's Gloves of Sanctification", icon = "INV_Gauntlets_17" }
+Bistooltip_items[46189] = { name = ru and "Перчатки завоевателя ночной песни" or "Conqueror's Nightsong Gloves", icon = "INV_Gauntlets_25" }
+Bistooltip_items[46190] = { name = ru and "Наплечные пластины посвящения завоевателя" or "Conqueror's Shoulderpads of Sanctification", icon = "INV_Shoulder_25" }
+Bistooltip_items[46191] = { name = ru and "Шлем завоевателя ночной песни" or "Conqueror's Nightsong Cover", icon = "inv_jewelry_necklace_11" }
+Bistooltip_items[46192] = { name = ru and "Брюки завоевателя ночной песни" or "Conqueror's Nightsong Trousers", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46193] = { name = ru and "Одеяние посвящения завоевателя" or "Conqueror's Robe of Sanctification", icon = "INV_Chest_Cloth_43" }
+Bistooltip_items[46194] = { name = ru and "Одежды завоевателя ночной песни" or "Conqueror's Nightsong Vestments", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[46195] = { name = ru and "Поножи посвящения завоевателя" or "Conqueror's Leggings of Sanctification", icon = "INV_Pants_Cloth_05" }
+Bistooltip_items[46196] = { name = ru and "Оплечье завоевателя ночной песни" or "Conqueror's Nightsong Mantle", icon = "INV_Shoulder_14" }
+Bistooltip_items[46197] = { name = ru and "Клобук посвящения завоевателя" or "Conqueror's Cowl of Sanctification", icon = "INV_Crown_01" }
+Bistooltip_items[46198] = { name = ru and "Мундир раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Tunic", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[46199] = { name = ru and "Боевые рукавицы раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Handguards", icon = "INV_Gauntlets_25" }
+Bistooltip_items[46200] = { name = ru and "Захваты раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Grips", icon = "INV_Gauntlets_25" }
+Bistooltip_items[46201] = { name = ru and "Головной убор раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Headpiece", icon = "inv_helmet_69" }
+Bistooltip_items[46202] = { name = ru and "Набедренники раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Legguards", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46203] = { name = ru and "Наплечные щитки раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Shoulderguards", icon = "INV_Shoulder_14" }
+Bistooltip_items[46204] = { name = ru and "Наплеч раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Spaulders", icon = "INV_Shoulder_14" }
+Bistooltip_items[46205] = { name = ru and "Нагрудный доспех раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Chestguard", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[46206] = { name = ru and "Хауберк раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Hauberk", icon = "INV_Chest_Chain_15" }
+Bistooltip_items[46207] = { name = ru and "Перчатки раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Gloves", icon = "INV_Gauntlets_25" }
+Bistooltip_items[46208] = { name = ru and "Боевой килт раскалывающего мир завоевателя" or "Conqueror's Worldbreaker War-Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46209] = { name = ru and "Шлем раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Helm", icon = "inv_helmet_69" }
+Bistooltip_items[46210] = { name = ru and "Килт раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Kilt", icon = "INV_Pants_Mail_15" }
+Bistooltip_items[46211] = { name = ru and "Наплечные пластины раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Shoulderpads", icon = "INV_Shoulder_14" }
+Bistooltip_items[46212] = { name = ru and "Большой шлем раскалывающего мир завоевателя" or "Conqueror's Worldbreaker Faceguard", icon = "INV_Helmet_69" }
+Bistooltip_items[46320] = { name = ru and "Пелерина небесного герольда" or "Drape of the Skyherald", icon = "INV_Misc_Cape_21" }
+Bistooltip_items[46321] = { name = ru and "Пелерина тусклого солнца" or "Sunglimmer Drape", icon = "INV_Misc_Cape_06" }
+Bistooltip_items[46322] = { name = ru and "Перстень-печатка Бранна" or "Brann's Sealing Ring", icon = "INV_Jewelry_Ring_67" }
+Bistooltip_items[46323] = { name = ru and "Перстень звездного света" or "Starshine Signet", icon = "INV_Jewelry_Ring_31" }
+Bistooltip_items[46340] = { name = ru and "Адамантиновые боевые рукавицы" or "Adamant Handguards", icon = "inv_gauntlets_54" }
+Bistooltip_items[46343] = { name = ru and "Пыл Протектората" or "Fervor of the Protectorate", icon = "INV_Jewelry_Necklace_18" }
+Bistooltip_items[46345] = { name = ru and "Наручи осознанных изменений" or "Bracers of Righteous Reformation", icon = "INV_Bracer_29" }
+Bistooltip_items[46958] = { name = ru and "Стальной крушитель клинков" or "Steel Bladebreaker", icon = "inv_weapon_shortblade_95" }
+Bistooltip_items[46959] = { name = ru and "Кольцо жестокого характера" or "Band of the Violent Temperment", icon = "INV_JEWELRY_RING_76" }
+Bistooltip_items[46961] = { name = ru and "Наручи-костеломы" or "Boneshatter Armplates", icon = "inv_bracer_27b" }
+Bistooltip_items[46962] = { name = ru and "Бригантина непомерного уродства" or "Chestplate of the Towering Monstrosity", icon = "INV_Chest_Plate20" }
+Bistooltip_items[46963] = { name = ru and "Авангард из хрустальных пластин" or "Crystal Plated Vanguard", icon = "inv_shield_68" }
+Bistooltip_items[46964] = { name = ru and "Авангард из хрустальных пластин" or "Crystal Plated Vanguard", icon = "inv_shield_68" }
+Bistooltip_items[46965] = { name = ru and "Кираса жестокого намерения" or "Breastplate of Cruel Intent", icon = "inv_chest_mail_07" }
+Bistooltip_items[46966] = { name = ru and "Кольцо жестокого характера" or "Band of the Violent Temperment", icon = "INV_JEWELRY_RING_76" }
+Bistooltip_items[46967] = { name = ru and "Наручи-костеломы" or "Boneshatter Armplates", icon = "inv_bracer_27b" }
+Bistooltip_items[46968] = { name = ru and "Бригантина непомерного уродства" or "Chestplate of the Towering Monstrosity", icon = "INV_Chest_Plate20" }
+Bistooltip_items[46969] = { name = ru and "Стальной крушитель клинков" or "Steel Bladebreaker", icon = "inv_weapon_shortblade_95" }
+Bistooltip_items[46971] = { name = ru and "Пелерина дикого хищника" or "Drape of the Untamed Predator", icon = "inv_misc_cape_16" }
+Bistooltip_items[46972] = { name = ru and "Шнурованный ремень мрачного тумана" or "Cord of the Tenebrous Mist", icon = "inv_belt_52" }
+Bistooltip_items[46973] = { name = ru and "Шнурованный ремень мрачного тумана" or "Cord of the Tenebrous Mist", icon = "inv_belt_52" }
+Bistooltip_items[46974] = { name = ru and "Поножи прирученного зверя" or "Leggings of the Broken Beast", icon = "inv_pants_leather_28" }
+Bistooltip_items[46975] = { name = ru and "Поножи прирученного зверя" or "Leggings of the Broken Beast", icon = "inv_pants_leather_28" }
+Bistooltip_items[46976] = { name = ru and "Шаль освежающих ветров" or "Shawl of the Refreshing Winds", icon = "inv_misc_cape_16" }
+Bistooltip_items[46977] = { name = ru and "Шаль освежающих ветров" or "Shawl of the Refreshing Winds", icon = "inv_misc_cape_16" }
+Bistooltip_items[46979] = { name = ru and "Клинок Тараска" or "Blade of Tarasque", icon = "inv_weapon_shortblade_99" }
+Bistooltip_items[46980] = { name = ru and "Клинок Тараска" or "Blade of Tarasque", icon = "inv_weapon_shortblade_99" }
+Bistooltip_items[46985] = { name = ru and "Сапоги храбрых" or "Boots of the Courageous", icon = "INV_Boots_Plate_11" }
+Bistooltip_items[46986] = { name = ru and "Сапоги храбрых" or "Boots of the Courageous", icon = "INV_Boots_Plate_11" }
+Bistooltip_items[46990] = { name = ru and "Пояс ледокопа" or "Belt of the Ice Burrower", icon = "INV_Belt_47A" }
+Bistooltip_items[46991] = { name = ru and "Пояс ледокопа" or "Belt of the Ice Burrower", icon = "INV_Belt_47A" }
+Bistooltip_items[46992] = { name = ru and "Развевающиеся одежды восхождения" or "Flowing Vestments of Ascent", icon = "inv_chest_cloth_75" }
+Bistooltip_items[46993] = { name = ru and "Развевающиеся одежды восхождения" or "Flowing Vestments of Ascent", icon = "inv_chest_cloth_75" }
+Bistooltip_items[46995] = { name = ru and "Удар когтя" or "Talonstrike", icon = "INV_Weapon_Crossbow_34" }
+Bistooltip_items[46996] = { name = ru and "Резак львиной головы" or "Lionhead Slasher", icon = "inv_axe_105" }
+Bistooltip_items[46997] = { name = ru and "Наголенники занимающейся зари" or "Dawnbreaker Greaves", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[46999] = { name = ru and "Пояс кровавой бани" or "Bloodbath Belt", icon = "INV_Belt_49C" }
+Bistooltip_items[47001] = { name = ru and "Резак львиной головы" or "Lionhead Slasher", icon = "INV_Axe_105" }
+Bistooltip_items[47002] = { name = ru and "Пояс кровавой бани" or "Bloodbath Belt", icon = "INV_Belt_49C" }
+Bistooltip_items[47003] = { name = ru and "Наголенники занимающейся зари" or "Dawnbreaker Greaves", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[47004] = { name = ru and "Панцирь злосчастной судьбы" or "Cuirass of Calamitous Fate", icon = "inv_chest_leather_14" }
+Bistooltip_items[47041] = { name = ru and "Утешение поверженных" or "Solace of the Defeated", icon = "achievement_dungeon_ulduar77_25man" }
+Bistooltip_items[47042] = { name = ru and "Гордость эредаров" or "Pride of the Eredar", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47051] = { name = ru and "Поножи успокаивающего прикосновения" or "Leggings of the Soothing Touch", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47052] = { name = ru and "Набедренники лихорадочной преданности" or "Legguards of Feverish Dedication", icon = "inv_pants_plate_20" }
+Bistooltip_items[47053] = { name = ru and "Символ прегрешения" or "Symbol of Transgression", icon = "inv_offhand_pvealliance_d_01" }
+Bistooltip_items[47054] = { name = ru and "Кольцо удручающего насилия" or "Band of Deplorable Violence", icon = "INV_Jewelry_Ring_55" }
+Bistooltip_items[47055] = { name = ru and "Наручи осенней ивы" or "Bracers of the Autumn Willow", icon = "INV_Bracer_30B" }
+Bistooltip_items[47057] = { name = ru and "Ножные латы угасающего света" or "Legplates of Failing Light", icon = "inv_pants_plate_15" }
+Bistooltip_items[47059] = { name = ru and "Утешение побежденных" or "Solace of the Defeated", icon = "achievement_dungeon_ulduar77_25man" }
+Bistooltip_items[47060] = { name = ru and "Рывок повелителя демонов" or "Charge of the Demon Lord", icon = "INV_Jewelry_Necklace_34" }
+Bistooltip_items[47061] = { name = ru and "Набедренники лихорадочной преданности" or "Legguards of Feverish Dedication", icon = "inv_pants_plate_20" }
+Bistooltip_items[47062] = { name = ru and "Поножи успокаивающего прикосновения" or "Leggings of the Soothing Touch", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47063] = { name = ru and "Гордость эредаров" or "Pride of the Eredar", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47064] = { name = ru and "Символ прегрешения" or "Symbol of Transgression", icon = "inv_offhand_pvealliance_d_01" }
+Bistooltip_items[47066] = { name = ru and "Наручи осенней ивы" or "Bracers of the Autumn Willow", icon = "INV_Bracer_30B" }
+Bistooltip_items[47067] = { name = ru and "Ножные латы угасающего света" or "Legplates of Failing Light", icon = "inv_pants_plate_15" }
+Bistooltip_items[47068] = { name = ru and "Наручи туманного предзнаменования" or "Bracers of Cloudy Omen", icon = "inv_bracer_32a" }
+Bistooltip_items[47071] = { name = ru and "Ботфорты ледопроходца" or "Treads of the Icewalker", icon = "INV_Boots_Leather_02" }
+Bistooltip_items[47072] = { name = ru and "Ремень окровавленных шрамов" or "Girdle of Bloodied Scars", icon = "inv_belt_48c" }
+Bistooltip_items[47074] = { name = ru and "Наручи неописуемого побоища" or "Bracers of the Untold Massacre", icon = "inv_bracer_32a" }
+Bistooltip_items[47075] = { name = ru and "Перстень бездушной агрессии" or "Ring of Callous Aggression", icon = "INV_Jewelry_Ring_65" }
+Bistooltip_items[47076] = { name = ru and "Ремень окровавленных шрамов" or "Girdle of Bloodied Scars", icon = "inv_belt_48c" }
+Bistooltip_items[47077] = { name = ru and "Ботфорты ледопроходца" or "Treads of the Icewalker", icon = "INV_Boots_Leather_02" }
+Bistooltip_items[47078] = { name = ru and "Творец справедливости" or "Justicebringer", icon = "INV_Axe_103" }
+Bistooltip_items[47079] = { name = ru and "Бастион чистоты" or "Bastion of Purity", icon = "inv_shield_69" }
+Bistooltip_items[47080] = { name = ru and "Упрямый скарабей Сатрины" or "Satrina's Impeding Scarab", icon = "inv_scarab_crystal" }
+Bistooltip_items[47081] = { name = ru and "Шнурованный ремень пронизывающего холода" or "Cord of Biting Cold", icon = "inv_belt_52" }
+Bistooltip_items[47082] = { name = ru and "Бригантина закаленного бурей героя" or "Chestplate of the Frostborn Hero", icon = "inv_chest_plate_24" }
+Bistooltip_items[47083] = { name = ru and "Набедренники скрытой ненависти" or "Legguards of Concealed Hatred", icon = "inv_pants_mail_25" }
+Bistooltip_items[47084] = { name = ru and "Шнурованный ремень лютого холода" or "Cord of Biting Cold", icon = "inv_belt_52" }
+Bistooltip_items[47085] = { name = ru and "Бастион чистоты" or "Bastion of Purity", icon = "inv_shield_69" }
+Bistooltip_items[47086] = { name = ru and "Бригантина закаленного бурей героя" or "Chestplate of the Frostborn Hero", icon = "inv_chest_plate_24" }
+Bistooltip_items[47087] = { name = ru and "Набедренники скрытой ненависти" or "Legguards of Concealed Hatred", icon = "inv_pants_mail_25" }
+Bistooltip_items[47088] = { name = ru and "Упрямый скарабей Сатрины" or "Satrina's Impeding Scarab", icon = "inv_scarab_crystal" }
+Bistooltip_items[47089] = { name = ru and "Плащ перемещения" or "Cloak of Displacement", icon = "inv_misc_cape_16" }
+Bistooltip_items[47090] = { name = ru and "Сапоги содрогающейся земли" or "Boots of Tremoring Earth", icon = "INV_Boots_Chain_06" }
+Bistooltip_items[47092] = { name = ru and "Сапоги скорбящей вдовы" or "Boots of the Mourning Widow", icon = "inv_boots_cloth_23" }
+Bistooltip_items[47094] = { name = ru and "Одежды пошатнувшейся дружбы" or "Vestments of the Shattered Fellowship", icon = "INV_Chest_Leather_12" }
+Bistooltip_items[47095] = { name = ru and "Плащ перемещения" or "Cloak of Displacement", icon = "inv_misc_cape_16" }
+Bistooltip_items[47096] = { name = ru and "Одежды пошатнувшейся дружбы" or "Vestments of the Shattered Fellowship", icon = "INV_Chest_Leather_12" }
+Bistooltip_items[47097] = { name = ru and "Сапоги скорбящей вдовы" or "Boots of the Mourning Widow", icon = "inv_boots_cloth_23" }
+Bistooltip_items[47098] = { name = ru and "Тяжелые наручи разорванных уз" or "Vambraces of the Broken Bond", icon = "inv_bracer_28b" }
+Bistooltip_items[47099] = { name = ru and "Сапоги содрогающейся земли" or "Boots of Tremoring Earth", icon = "INV_Boots_Chain_06" }
+Bistooltip_items[47105] = { name = ru and "Злоба палача" or "The Executioner's Malice", icon = "INV_Jewelry_Necklace_33" }
+Bistooltip_items[47106] = { name = ru and "Башмаки безжалостного правосудия" or "Sabatons of Ruthless Judgment", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[47107] = { name = ru and "Пояс безжалостного убийцы" or "Belt of the Merciless Killer", icon = "INV_Belt_37C" }
+Bistooltip_items[47108] = { name = ru and "Наручи амазонки" or "Bracers of the Shieldmaiden", icon = "inv_bracer_31" }
+Bistooltip_items[47109] = { name = ru and "Башмаки безжалостного правосудия" or "Sabatons of Ruthless Judgment", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[47110] = { name = ru and "Злоба палача" or "The Executioner's Malice", icon = "INV_Jewelry_Necklace_33" }
+Bistooltip_items[47111] = { name = ru and "Наручи амазонки" or "Bracers of the Shieldmaiden", icon = "inv_bracer_31" }
+Bistooltip_items[47112] = { name = ru and "Пояс безжалостного убийцы" or "Belt of the Merciless Killer", icon = "INV_Belt_37C" }
+Bistooltip_items[47113] = { name = ru and "Шип близнецов" or "Twin Spike", icon = "inv_weapon_shortblade_95" }
+Bistooltip_items[47115] = { name = ru and "Приговор смерти" or "Death's Verdict", icon = "inv_misc_bone_skull_02" }
+Bistooltip_items[47116] = { name = ru and "Муза вершителя судеб" or "The Arbiter's Muse", icon = "INV_Jewelry_Necklace_44" }
+Bistooltip_items[47121] = { name = ru and "Набедренники вознесения" or "Legguards of Ascension", icon = "inv_pants_plate_28" }
+Bistooltip_items[47126] = { name = ru and "Одеяния небесного ткача" or "Skyweaver Robes", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47129] = { name = ru and "Одеяния небесного ткача" or "Skyweaver Robes", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47130] = { name = ru and "Длинный посох волка" or "Lupine Longstaff", icon = "INV_Staff_100" }
+Bistooltip_items[47131] = { name = ru and "Приговор смерти" or "Death's Verdict", icon = "inv_misc_bone_skull_02" }
+Bistooltip_items[47132] = { name = ru and "Набедренники вознесения" or "Legguards of Ascension", icon = "inv_pants_plate_28" }
+Bistooltip_items[47133] = { name = ru and "Муза вершителя судеб" or "The Arbiter's Muse", icon = "INV_Jewelry_Necklace_44" }
+Bistooltip_items[47138] = { name = ru and "Чаша опаляющего света" or "Chalice of Searing Light", icon = "inv_offhand_pvealliance_d_01" }
+Bistooltip_items[47139] = { name = ru and "Стенания валькирии" or "Wail of the Val'kyr", icon = "INV_Jewelry_Necklace_36" }
+Bistooltip_items[47140] = { name = ru and "Шнурованный ремень бледных шипов" or "Cord of Pale Thorns", icon = "INV_Belt_38A" }
+Bistooltip_items[47141] = { name = ru and "Наручники темной сущности" or "Bindings of Dark Essence", icon = "inv_bracer_37" }
+Bistooltip_items[47142] = { name = ru and "Кираса замерзшего озера" or "Breastplate of the Frozen Lake", icon = "inv_chest_plate_22" }
+Bistooltip_items[47143] = { name = ru and "Наручники темной сущности" or "Bindings of Dark Essence", icon = "inv_bracer_37" }
+Bistooltip_items[47144] = { name = ru and "Стенания валькирии" or "Wail of the Val'kyr", icon = "INV_Jewelry_Necklace_36" }
+Bistooltip_items[47145] = { name = ru and "Шнурованный ремень бледных шипов" or "Cord of Pale Thorns", icon = "INV_Belt_38A" }
+Bistooltip_items[47146] = { name = ru and "Чаша опаляющего света" or "Chalice of Searing Light", icon = "inv_offhand_pvealliance_d_01" }
+Bistooltip_items[47147] = { name = ru and "Кираса замерзшего озера" or "Breastplate of the Frozen Lake", icon = "inv_chest_plate_22" }
+Bistooltip_items[47148] = { name = ru and "Колун Грозовой Вершины" or "Stormpike Cleaver", icon = "inv_axe_105" }
+Bistooltip_items[47149] = { name = ru and "Перстень короля-предателя" or "Signet of the Traitor King", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47150] = { name = ru and "Наголенники 7-го легиона" or "Greaves of the 7th Legion", icon = "inv_boots_plate_01" }
+Bistooltip_items[47151] = { name = ru and "Наручи мрачной решимости" or "Bracers of Dark Determination", icon = "INV_Bracer_23B" }
+Bistooltip_items[47152] = { name = ru and "Пояс смертельной власти" or "Belt of Deathly Dominion", icon = "INV_Belt_45A" }
+Bistooltip_items[47153] = { name = ru and "Пояс смертельной власти" or "Belt of Deathly Dominion", icon = "INV_Belt_45A" }
+Bistooltip_items[47154] = { name = ru and "Наголенники 7-го легиона" or "Greaves of the 7th Legion", icon = "inv_boots_plate_01" }
+Bistooltip_items[47155] = { name = ru and "Наручи мрачной решимости" or "Bracers of Dark Determination", icon = "INV_Bracer_23B" }
+Bistooltip_items[47156] = { name = ru and "Колун Грозовой Вершины" or "Stormpike Cleaver", icon = "inv_axe_105" }
+Bistooltip_items[47157] = { name = ru and "Перстень короля-предателя" or "Signet of the Traitor King", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47182] = { name = ru and "Власть неживых" or "Reign of the Unliving", icon = "inv_crown_13" }
+Bistooltip_items[47183] = { name = ru and "Сила Неруба" or "Strength of the Nerub", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47184] = { name = ru and "Набедренники скрытой угрозы" or "Legguards of the Lurking Threat", icon = "inv_pants_mail_25" }
+Bistooltip_items[47186] = { name = ru and "Бриджи пробуждения" or "Legwraps of the Awakening", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[47187] = { name = ru and "Поножи разрастающейся бездны" or "Leggings of the Deepening Void", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47188] = { name = ru and "Власть неживых" or "Reign of the Unliving", icon = "inv_crown_13" }
+Bistooltip_items[47189] = { name = ru and "Поножи разрастающейся бездны" or "Leggings of the Deepening Void", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47190] = { name = ru and "Бриджи пробуждения" or "Legwraps of the Awakening", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[47191] = { name = ru and "Набедренники скрытой угрозы" or "Legguards of the Lurking Threat", icon = "inv_pants_mail_25" }
+Bistooltip_items[47192] = { name = ru and "Сила Неруба" or "Strength of the Nerub", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47193] = { name = ru and "Конец невзгод" or "Misery's End", icon = "inv_mace_107" }
+Bistooltip_items[47194] = { name = ru and "Сапоги плавучей льдины" or "Footpads of the Icy Floe", icon = "inv_boots_cloth_23" }
+Bistooltip_items[47203] = { name = ru and "Поручи пепельного святого" or "Armbands of the Ashen Saint", icon = "inv_bracer_37" }
+Bistooltip_items[47205] = { name = ru and "Сапоги плавучей льдины" or "Footpads of the Icy Floe", icon = "inv_boots_cloth_23" }
+Bistooltip_items[47206] = { name = ru and "Конец невзгод" or "Misery's End", icon = "INV_Mace_107" }
+Bistooltip_items[47207] = { name = ru and "Пояс забытого мученика" or "Belt of the Forgotten Martyr", icon = "inv_belt_49c" }
+Bistooltip_items[47208] = { name = ru and "Поручи пепельного святого" or "Armbands of the Ashen Saint", icon = "inv_bracer_37" }
+Bistooltip_items[47209] = { name = ru and "Нагрудный доспех струящихся элементов" or "Chestguard of Flowing Elements", icon = "inv_chest_mail_07" }
+Bistooltip_items[47213] = { name = ru and "Руна Бездны" or "Abyssal Rune", icon = "INV_Misc_Rune_09" }
+Bistooltip_items[47216] = { name = ru and "Черное сердце" or "The Black Heart", icon = "inv_misc_gem_bloodstone_02" }
+Bistooltip_items[47223] = { name = ru and "Перстень Темной Целительницы" or "Ring of the Darkmender", icon = "INV_JEWELRY_RING_80" }
+Bistooltip_items[47224] = { name = ru and "Перстень Темной Целительницы" or "Ring of the Darkmender", icon = "INV_JEWELRY_RING_80" }
+Bistooltip_items[47234] = { name = ru and "Перчатки мучительного возмездия" or "Gloves of Bitter Reprisal", icon = "inv_gauntlets_75" }
+Bistooltip_items[47235] = { name = ru and "Перчатки безжизненного прикосновения" or "Gloves of the Lifeless Touch", icon = "inv_gauntlets_79" }
+Bistooltip_items[47236] = { name = ru and "Перчатки безжизненного прикосновения" or "Gloves of the Lifeless Touch", icon = "inv_gauntlets_79" }
+Bistooltip_items[47237] = { name = ru and "Кольцо удручающего насилия" or "Band of Deplorable Violence", icon = "INV_Jewelry_Ring_55" }
+Bistooltip_items[47238] = { name = ru and "Девичья благосклонность" or "Maiden's Favor", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47239] = { name = ru and "Глефа архонта" or "Archon Glaive", icon = "INV_Staff_101" }
+Bistooltip_items[47240] = { name = ru and "Перчатки мучительного возмездия" or "Gloves of Bitter Reprisal", icon = "inv_gauntlets_75" }
+Bistooltip_items[47250] = { name = ru and "Наплечье оглушающего шторма" or "Pauldrons of the Deafening Gale", icon = "INV_Shoulder_102" }
+Bistooltip_items[47252] = { name = ru and "Перстень жестокого характера" or "Ring of the Violent Temperament", icon = "INV_JEWELRY_RING_76" }
+Bistooltip_items[47253] = { name = ru and "Тяжелые наручи-костеломы" or "Boneshatter Vambraces", icon = "inv_bracer_30b" }
+Bistooltip_items[47254] = { name = ru and "Хауберк непомерного уродства" or "Hauberk of the Towering Monstrosity", icon = "inv_chest_plate_23" }
+Bistooltip_items[47255] = { name = ru and "Крушитель клинков" or "Stygian Bladebreaker", icon = "inv_weapon_shortblade_94" }
+Bistooltip_items[47256] = { name = ru and "Пелерина освежающих ветров" or "Drape of the Refreshing Winds", icon = "inv_misc_cape_18" }
+Bistooltip_items[47258] = { name = ru and "Пояс мрачного тумана" or "Belt of the Tenebrous Mist", icon = "inv_belt_52" }
+Bistooltip_items[47259] = { name = ru and "Бриджи прирученного зверя" or "Legwraps of the Broken Beast", icon = "inv_pants_leather_30a" }
+Bistooltip_items[47260] = { name = ru and "Забытая преграда" or "Forlorn Barrier", icon = "inv_shield_71" }
+Bistooltip_items[47261] = { name = ru and "Жало Тараска" or "Barb of Tarasque", icon = "inv_weapon_shortblade_93" }
+Bistooltip_items[47263] = { name = ru and "Башмаки храбрых" or "Sabatons of the Courageous", icon = "inv_boots_plate_09" }
+Bistooltip_items[47264] = { name = ru and "Развевающиеся одеяния восхождения" or "Flowing Robes of Ascent", icon = "inv_chest_cloth_73" }
+Bistooltip_items[47265] = { name = ru and "Пояс ледокопа" or "Binding of the Ice Burrower", icon = "INV_Belt_47A" }
+Bistooltip_items[47266] = { name = ru and "Кровавое неистовство" or "Blood Fury", icon = "INV_Axe_104" }
+Bistooltip_items[47268] = { name = ru and "Ремень кровавой бани" or "Bloodbath Girdle", icon = "inv_belt_50" }
+Bistooltip_items[47269] = { name = ru and "Башмаки занимающейся зари" or "Dawnbreaker Sabatons", icon = "inv_boots_plate_09" }
+Bistooltip_items[47271] = { name = ru and "Утешение павших" or "Solace of the Fallen", icon = "achievement_dungeon_ulduar77_25man" }
+Bistooltip_items[47273] = { name = ru and "Ножные латы лихорадочной преданности" or "Legplates of Feverish Dedication", icon = "inv_pants_plate_30" }
+Bistooltip_items[47274] = { name = ru and "Штаны успокаивающего прикосновения" or "Pants of the Soothing Touch", icon = "inv_pants_cloth_06" }
+Bistooltip_items[47275] = { name = ru and "Гордость повелителя демонов" or "Pride of the Demon Lord", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[47276] = { name = ru and "Талисман безрассудных грехов" or "Talisman of Heedless Sins", icon = "inv_offhand_stratholme_a_02" }
+Bistooltip_items[47277] = { name = ru and "Наручники осенней ивы" or "Bindings of the Autumn Willow", icon = "inv_bracer_36b" }
+Bistooltip_items[47278] = { name = ru and "Обруч Темной Целительницы" or "Circle of the Darkmender", icon = "INV_JEWELRY_RING_80" }
+Bistooltip_items[47279] = { name = ru and "Поножи угасающего света" or "Leggings of Failing Light", icon = "inv_pants_plate_30" }
+Bistooltip_items[47283] = { name = ru and "Пояс окровавленных шрамов" or "Belt of Bloodied Scars", icon = "inv_belt_46b" }
+Bistooltip_items[47284] = { name = ru and "Ботфорты-ледоступы" or "Icewalker Treads", icon = "inv_boots_leather_04a" }
+Bistooltip_items[47286] = { name = ru and "Пояс лютого холода" or "Belt of Biting Cold", icon = "inv_belt_52" }
+Bistooltip_items[47287] = { name = ru and "Бастион решимости" or "Bastion of Resolve", icon = "inv_shield_70" }
+Bistooltip_items[47288] = { name = ru and "Бригантина героя Северного Волка" or "Chestplate of the Frostwolf Hero", icon = "inv_chest_plate_24" }
+Bistooltip_items[47289] = { name = ru and "Поножи скрытой ненависти" or "Leggings of Concealed Hatred", icon = "inv_pants_mail_28" }
+Bistooltip_items[47290] = { name = ru and "Жизненная сила владыки мира" or "Juggernaut's Vitality", icon = "inv_scarab_crystal" }
+Bistooltip_items[47291] = { name = ru and "Накидка перемещения" or "Shroud of Displacement", icon = "inv_misc_cape_18" }
+Bistooltip_items[47292] = { name = ru and "Одеяния пошатнувшейся дружбы" or "Robes of the Shattered Fellowship", icon = "inv_chest_leather_18b" }
+Bistooltip_items[47293] = { name = ru and "Сандалии скорбящей вдовы" or "Sandals of the Mourning Widow", icon = "inv_boots_cloth_23" }
+Bistooltip_items[47295] = { name = ru and "Башмаки содрогающейся земли" or "Sabatons of Tremoring Earth", icon = "INV_Boots_Chain_06" }
+Bistooltip_items[47296] = { name = ru and "Наголенники безжалостного правосудия" or "Greaves of Ruthless Judgment", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[47297] = { name = ru and "Порок палача" or "The Executioner's Vice", icon = "INV_Jewelry_Necklace_33" }
+Bistooltip_items[47298] = { name = ru and "Боевые наручи амазонки" or "Armguards of the Shieldmaiden", icon = "inv_bracer_32" }
+Bistooltip_items[47299] = { name = ru and "Пояс беспощадного убийцы" or "Belt of the Pitiless Killer", icon = "inv_belt_38b" }
+Bistooltip_items[47301] = { name = ru and "Одежды небесного ткача" or "Skyweaver Vestments", icon = "INV_Chest_Cloth_64" }
+Bistooltip_items[47303] = { name = ru and "Выбор смерти" or "Death's Choice", icon = "inv_misc_bone_skull_02" }
+Bistooltip_items[47304] = { name = ru and "Ножные латы вознесения" or "Legplates of Ascension", icon = "inv_pants_plate_25" }
+Bistooltip_items[47305] = { name = ru and "Латный воротник легионера" or "Legionnaire's Gorget", icon = "INV_Jewelry_Necklace_44" }
+Bistooltip_items[47306] = { name = ru and "Наручники темной сущности" or "Dark Essence Bindings", icon = "INV_Bracer_32A" }
+Bistooltip_items[47307] = { name = ru and "Плач валь'кир" or "Cry of the Val'kyr", icon = "INV_Jewelry_Necklace_36" }
+Bistooltip_items[47308] = { name = ru and "Пояс бледных шипов" or "Belt of Pale Thorns", icon = "inv_belt_46c" }
+Bistooltip_items[47309] = { name = ru and "Таинственное очарование" or "Mystifying Charm", icon = "inv_offhand_stratholme_a_02" }
+Bistooltip_items[47310] = { name = ru and "Бригантина замерзшего озера" or "Chestplate of the Frozen Lake", icon = "inv_chest_plate_23" }
+Bistooltip_items[47311] = { name = ru and "Воинский пояс смертельной власти" or "Waistguard of Deathly Dominion", icon = "INV_Belt_45A" }
+Bistooltip_items[47312] = { name = ru and "Наголенники саронитовой цитадели" or "Greaves of the Saronite Citadel", icon = "inv_boots_plate_08" }
+Bistooltip_items[47313] = { name = ru and "Поручи мрачной решимости" or "Armbands of Dark Determination", icon = "inv_bracer_36a" }
+Bistooltip_items[47314] = { name = ru and "Тесак Адского Крика" or "Hellscream Slicer", icon = "inv_axe_104" }
+Bistooltip_items[47315] = { name = ru and "Кольцо короля-предателя" or "Band of the Traitor King", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47316] = { name = ru and "Власть мертвых" or "Reign of the Dead", icon = "inv_crown_13" }
+Bistooltip_items[47317] = { name = ru and "Брюки разрастающейся бездны" or "Breeches of the Deepening Void", icon = "inv_pants_cloth_02" }
+Bistooltip_items[47318] = { name = ru and "Поножи пробуждения" or "Leggings of the Awakening", icon = "inv_pants_leather_30a" }
+Bistooltip_items[47319] = { name = ru and "Поножи скрытой угрозы" or "Leggings of the Lurking Threat", icon = "inv_pants_mail_24" }
+Bistooltip_items[47320] = { name = ru and "Мощь Неруба" or "Might of the Nerub", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[47321] = { name = ru and "Сапоги плавучей льдины" or "Boots of the Icy Floe", icon = "inv_boots_cloth_17" }
+Bistooltip_items[47322] = { name = ru and "Конец страданий" or "Suffering's End", icon = "INV_Mace_103" }
+Bistooltip_items[47324] = { name = ru and "Наручники пепельного святого" or "Bindings of the Ashen Saint", icon = "INV_Bracer_24B" }
+Bistooltip_items[47326] = { name = ru and "Повязки безжизненного прикосновения" or "Handwraps of the Lifeless Touch", icon = "inv_gauntlets_56" }
+Bistooltip_items[47327] = { name = ru and "Проявление Лурида" or "Lurid Manifestation", icon = "INV_Jewelry_Ring_55" }
+Bistooltip_items[47330] = { name = ru and "Рукавицы мучительного возмездия" or "Gauntlets of Bitter Reprisal", icon = "inv_gauntlets_53" }
+Bistooltip_items[47412] = { name = ru and "Панцирь жестокого намерения" or "Cuirass of Cruel Intent", icon = "INV_CHEST_MAIL_03" }
+Bistooltip_items[47413] = { name = ru and "Перстень жестокого характера" or "Ring of the Violent Temperament", icon = "INV_JEWELRY_RING_76" }
+Bistooltip_items[47414] = { name = ru and "Тяжелые наручи-костеломы" or "Boneshatter Vambraces", icon = "inv_bracer_30b" }
+Bistooltip_items[47415] = { name = ru and "Хауберк непомерного уродства" or "Hauberk of the Towering Monstrosity", icon = "inv_chest_plate_23" }
+Bistooltip_items[47416] = { name = ru and "Стигийский крушитель клинков" or "Stygian Bladebreaker", icon = "inv_weapon_shortblade_94" }
+Bistooltip_items[47417] = { name = ru and "Пелерина освежающих ветров" or "Drape of the Refreshing Winds", icon = "inv_misc_cape_18" }
+Bistooltip_items[47418] = { name = ru and "Плащ дикого хищника" or "Cloak of the Untamed Predator", icon = "inv_misc_cape_18" }
+Bistooltip_items[47419] = { name = ru and "Пояс мрачного тумана" or "Belt of the Tenebrous Mist", icon = "inv_belt_52" }
+Bistooltip_items[47420] = { name = ru and "Бриджи прирученного зверя" or "Legwraps of the Broken Beast", icon = "inv_pants_leather_30a" }
+Bistooltip_items[47421] = { name = ru and "Забытая преграда" or "Forlorn Barrier", icon = "inv_shield_71" }
+Bistooltip_items[47422] = { name = ru and "Жало Тараска" or "Barb of Tarasque", icon = "inv_weapon_shortblade_93" }
+Bistooltip_items[47424] = { name = ru and "Башмаки храбрых" or "Sabatons of the Courageous", icon = "inv_boots_plate_09" }
+Bistooltip_items[47425] = { name = ru and "Развевающиеся одеяния восхождения" or "Flowing Robes of Ascent", icon = "inv_chest_cloth_73" }
+Bistooltip_items[47426] = { name = ru and "Пояс ледокопа" or "Binding of the Ice Burrower", icon = "INV_Belt_47A" }
+Bistooltip_items[47427] = { name = ru and "Кровавое неистовство" or "Blood Fury", icon = "INV_Axe_104" }
+Bistooltip_items[47428] = { name = ru and "Арбалет лобового штурма смерти" or "Death's Head Crossbow", icon = "inv_weapon_crossbow_35" }
+Bistooltip_items[47429] = { name = ru and "Ремень кровавой бани" or "Bloodbath Girdle", icon = "inv_belt_50" }
+Bistooltip_items[47430] = { name = ru and "Башмаки занимающейся зари" or "Dawnbreaker Sabatons", icon = "inv_boots_plate_09" }
+Bistooltip_items[47431] = { name = ru and "Жилет злосчастной судьбы" or "Vest of Calamitous Fate", icon = "inv_chest_leather_18a" }
+Bistooltip_items[47432] = { name = ru and "Утешение павших" or "Solace of the Fallen", icon = "achievement_dungeon_ulduar77_25man" }
+Bistooltip_items[47433] = { name = ru and "Рывок эредаров" or "Charge of the Eredar", icon = "INV_Jewelry_Necklace_34" }
+Bistooltip_items[47434] = { name = ru and "Ножные латы лихорадочной преданности" or "Legplates of Feverish Dedication", icon = "inv_pants_plate_30" }
+Bistooltip_items[47435] = { name = ru and "Штаны успокаивающего прикосновения" or "Pants of the Soothing Touch", icon = "inv_pants_cloth_06" }
+Bistooltip_items[47436] = { name = ru and "Гордость повелителя демонов" or "Pride of the Demon Lord", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[47437] = { name = ru and "Талисман безрассудных грехов" or "Talisman of Heedless Sins", icon = "inv_offhand_stratholme_a_02" }
+Bistooltip_items[47438] = { name = ru and "Наручники осенней ивы" or "Bindings of the Autumn Willow", icon = "inv_bracer_36b" }
+Bistooltip_items[47439] = { name = ru and "Обруч Темной Целительницы" or "Circle of the Darkmender", icon = "INV_JEWELRY_RING_80" }
+Bistooltip_items[47440] = { name = ru and "Поножи угасающего света" or "Leggings of Failing Light", icon = "inv_pants_plate_30" }
+Bistooltip_items[47441] = { name = ru and "Напульсники облачного Омена" or "Wristwraps of Cloudy Omen", icon = "INV_Bracer_29" }
+Bistooltip_items[47442] = { name = ru and "Наручи бесшумной расправы" or "Bracers of the Silent Massacre", icon = "inv_bracer_38" }
+Bistooltip_items[47443] = { name = ru and "Кольцо бездушной агрессии" or "Band of Callous Aggression", icon = "INV_Jewelry_Ring_65" }
+Bistooltip_items[47444] = { name = ru and "Пояс окровавленных шрамов" or "Belt of Bloodied Scars", icon = "inv_belt_46b" }
+Bistooltip_items[47445] = { name = ru and "Ботфорты-ледоступы" or "Icewalker Treads", icon = "inv_boots_leather_04a" }
+Bistooltip_items[47446] = { name = ru and "Двусторонний топор мясника" or "Dual-blade Butcher", icon = "inv_axe_106" }
+Bistooltip_items[47447] = { name = ru and "Пояс лютого холода" or "Belt of Biting Cold", icon = "inv_belt_52" }
+Bistooltip_items[47448] = { name = ru and "Бастион решимости" or "Bastion of Resolve", icon = "inv_shield_70" }
+Bistooltip_items[47449] = { name = ru and "Бригантина героя Северного Волка" or "Chestplate of the Frostwolf Hero", icon = "inv_chest_plate_24" }
+Bistooltip_items[47450] = { name = ru and "Поножи скрытой ненависти" or "Leggings of Concealed Hatred", icon = "inv_pants_mail_28" }
+Bistooltip_items[47451] = { name = ru and "Жизненная сила владыки мира" or "Juggernaut's Vitality", icon = "inv_scarab_crystal" }
+Bistooltip_items[47452] = { name = ru and "Накидка перемещения" or "Shroud of Displacement", icon = "inv_misc_cape_18" }
+Bistooltip_items[47453] = { name = ru and "Одеяния пошатнувшейся дружбы" or "Robes of the Shattered Fellowship", icon = "inv_chest_leather_18b" }
+Bistooltip_items[47454] = { name = ru and "Сандалии скорбящей вдовы" or "Sandals of the Mourning Widow", icon = "inv_boots_cloth_23" }
+Bistooltip_items[47455] = { name = ru and "Наручи разорванных уз" or "Bracers of the Broken Bond", icon = "inv_bracer_32" }
+Bistooltip_items[47456] = { name = ru and "Башмаки содрогающейся земли" or "Sabatons of Tremoring Earth", icon = "INV_Boots_Chain_06" }
+Bistooltip_items[47457] = { name = ru and "Наголенники безжалостного правосудия" or "Greaves of Ruthless Judgment", icon = "INV_Boots_Chain_07" }
+Bistooltip_items[47458] = { name = ru and "Порок палача" or "The Executioner's Vice", icon = "INV_Jewelry_Necklace_33" }
+Bistooltip_items[47459] = { name = ru and "Боевые наручи амазонки" or "Armguards of the Shieldmaiden", icon = "inv_bracer_32" }
+Bistooltip_items[47460] = { name = ru and "Пояс беспощадного убийцы" or "Belt of the Pitiless Killer", icon = "inv_belt_38b" }
+Bistooltip_items[47461] = { name = ru and "Парализующий удар холодного сердца" or "Gouge of the Frigid Heart", icon = "INV_Weapon_Shortblade_94" }
+Bistooltip_items[47462] = { name = ru and "Одежды небесного ткача" or "Skyweaver Vestments", icon = "INV_Chest_Cloth_64" }
+Bistooltip_items[47463] = { name = ru and "Договор близнецов" or "Twin's Pact", icon = "inv_staff_97" }
+Bistooltip_items[47464] = { name = ru and "Выбор смерти" or "Death's Choice", icon = "inv_misc_bone_skull_02" }
+Bistooltip_items[47465] = { name = ru and "Ножные латы вознесения" or "Legplates of Ascension", icon = "inv_pants_plate_25" }
+Bistooltip_items[47466] = { name = ru and "Латный воротник легионера" or "Legionnaire's Gorget", icon = "INV_Jewelry_Necklace_44" }
+Bistooltip_items[47467] = { name = ru and "Наручники темной сущности" or "Dark Essence Bindings", icon = "INV_Bracer_32A" }
+Bistooltip_items[47468] = { name = ru and "Плач валь'кир" or "Cry of the Val'kyr", icon = "INV_Jewelry_Necklace_36" }
+Bistooltip_items[47469] = { name = ru and "Пояс бледных шипов" or "Belt of Pale Thorns", icon = "inv_belt_46c" }
+Bistooltip_items[47470] = { name = ru and "Таинственное очарование" or "Mystifying Charm", icon = "inv_offhand_stratholme_a_02" }
+Bistooltip_items[47471] = { name = ru and "Бригантина замерзшего озера" or "Chestplate of the Frozen Lake", icon = "inv_chest_plate_23" }
+Bistooltip_items[47472] = { name = ru and "Воинский пояс смертельной власти" or "Waistguard of Deathly Dominion", icon = "INV_Belt_45A" }
+Bistooltip_items[47473] = { name = ru and "Наголенники саронитовой цитадели" or "Greaves of the Saronite Citadel", icon = "inv_boots_plate_08" }
+Bistooltip_items[47474] = { name = ru and "Поручи мрачной решимости" or "Armbands of Dark Determination", icon = "inv_bracer_36a" }
+Bistooltip_items[47475] = { name = ru and "Тесак Адского Крика" or "Hellscream Slicer", icon = "inv_axe_104" }
+Bistooltip_items[47476] = { name = ru and "Кольцо короля-предателя" or "Band of the Traitor King", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47477] = { name = ru and "Власть мертвых" or "Reign of the Dead", icon = "inv_crown_13" }
+Bistooltip_items[47478] = { name = ru and "Брюки разрастающейся бездны" or "Breeches of the Deepening Void", icon = "inv_pants_cloth_02" }
+Bistooltip_items[47479] = { name = ru and "Поножи пробуждения" or "Leggings of the Awakening", icon = "inv_pants_leather_30b" }
+Bistooltip_items[47480] = { name = ru and "Поножи скрытой угрозы" or "Leggings of the Lurking Threat", icon = "inv_pants_mail_24" }
+Bistooltip_items[47481] = { name = ru and "Мощь Неруба" or "Might of the Nerub", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[47482] = { name = ru and "Сапоги плавучей льдины" or "Boots of the Icy Floe", icon = "inv_boots_cloth_17" }
+Bistooltip_items[47483] = { name = ru and "Конец страданий" or "Suffering's End", icon = "INV_Mace_103" }
+Bistooltip_items[47484] = { name = ru and "Ремень забытого мученика" or "Girdle of the Forgotten Martyr", icon = "inv_belt_51" }
+Bistooltip_items[47485] = { name = ru and "Наручники пепельного святого" or "Bindings of the Ashen Saint", icon = "INV_Bracer_24B" }
+Bistooltip_items[47486] = { name = ru and "Панцирь струящихся элементов" or "Cuirass of Flowing Elements", icon = "inv_chest_mail_07" }
+Bistooltip_items[47487] = { name = ru and "Повязки безжизненного прикосновения" or "Handwraps of the Lifeless Touch", icon = "inv_gauntlets_56" }
+Bistooltip_items[47489] = { name = ru and "Проявление Лурида" or "Lurid Manifestation", icon = "INV_Jewelry_Ring_55" }
+Bistooltip_items[47490] = { name = ru and "Девичья любовь" or "Maiden's Adoration", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[47491] = { name = ru and "Глефа геллиона" or "Hellion Glaive", icon = "inv_weapon_halberd_31" }
+Bistooltip_items[47492] = { name = ru and "Рукавицы мучительного возмездия" or "Gauntlets of Bitter Reprisal", icon = "inv_gauntlets_53" }
+Bistooltip_items[47506] = { name = ru and "Защитник Среброкрылых" or "Silverwing Defender", icon = "inv_sword_145" }
+Bistooltip_items[47512] = { name = ru and "Исповедь грешника" or "Sinner's Confession", icon = "INV_Jewelry_Ring_44" }
+Bistooltip_items[47513] = { name = ru and "Отражатель Оргрима" or "Orgrim's Deflector", icon = "INV_Sword_138" }
+Bistooltip_items[47515] = { name = ru and "Истребление" or "Decimation", icon = "INV_Sword_141" }
+Bistooltip_items[47516] = { name = ru and "Плотерез" or "Fleshrender", icon = "INV_Sword_140" }
+Bistooltip_items[47517] = { name = ru and "Клинок нерушимой клятвы" or "Blade of the Unbroken Covenant", icon = "inv_sword_144" }
+Bistooltip_items[47518] = { name = ru and "Проклятье Демона" or "Mortalis", icon = "INV_Sword_137" }
+Bistooltip_items[47519] = { name = ru and "Катастрофа" or "Catastrophe", icon = "INV_Mace_106" }
+Bistooltip_items[47520] = { name = ru and "Обида" or "Grievance", icon = "INV_Mace_104" }
+Bistooltip_items[47521] = { name = ru and "БРК-1000" or "BRK-1000", icon = "INV_WEAPON_RIFLE_35" }
+Bistooltip_items[47523] = { name = ru and "Автоматическая пушка Феззика" or "Fezzik's Autocannon", icon = "inv_weapon_rifle_36" }
+Bistooltip_items[47524] = { name = ru and "Милосердие" or "Clemency", icon = "inv_staff_98" }
+Bistooltip_items[47525] = { name = ru and "Терпимость" or "Sufferance", icon = "INV_Staff_102" }
+Bistooltip_items[47526] = { name = ru and "Беспощадность" or "Remorseless", icon = "INV_Mace_105" }
+Bistooltip_items[47528] = { name = ru and "Деревянная рапира проклятых" or "Cudgel of the Damned", icon = "INV_Mace_101" }
+Bistooltip_items[47529] = { name = ru and "Маска смутных воспоминаний" or "Mask of Distant Memory", icon = "INV_Helmet_141" }
+Bistooltip_items[47545] = { name = ru and "Стремительность Верисы" or "Vereesa's Dexterity", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47546] = { name = ru and "Хитрость Сильваны" or "Sylvanas' Cunning", icon = "inv_misc_cape_18" }
+Bistooltip_items[47547] = { name = ru and "Свирепость Вариана" or "Varian's Furor", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47548] = { name = ru and "Ярость Гарроша" or "Garrosh's Rage", icon = "inv_misc_cape_18" }
+Bistooltip_items[47549] = { name = ru and "Решимость Магни" or "Magni's Resolution", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47550] = { name = ru and "Стойкость Кэрна" or "Cairne's Endurance", icon = "inv_misc_cape_18" }
+Bistooltip_items[47551] = { name = ru and "Сила Этаса" or "Aethas' Intensity", icon = "inv_misc_cape_18" }
+Bistooltip_items[47552] = { name = ru and "Сияние Джайны" or "Jaina's Radiance", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47553] = { name = ru and "Преданность Болвара" or "Bolvar's Devotion", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[47554] = { name = ru and "Приговор леди Лиадрин" or "Lady Liadrin's Conviction", icon = "inv_misc_cape_18" }
+Bistooltip_items[47564] = { name = ru and "Взгляд неизвестных" or "Gaze of the Unknown", icon = "INV_Helmet_133" }
+Bistooltip_items[47570] = { name = ru and "Саронитовые мечеломы" or "Saronite Swordbreakers", icon = "inv_bracer_32a" }
+Bistooltip_items[47571] = { name = ru and "Саронитовые мечеломы" or "Saronite Swordbreakers", icon = "inv_bracer_30b" }
+Bistooltip_items[47572] = { name = ru and "Титановые шипованные наручи" or "Titanium Spikeguards", icon = "inv_bracer_37" }
+Bistooltip_items[47573] = { name = ru and "Титановые шипованные наручи" or "Titanium Spikeguards", icon = "INV_Bracer_26B" }
+Bistooltip_items[47576] = { name = ru and "Наручи рыцаря из чешуи дракона" or "Crusader's Dragonscale Bracers", icon = "inv_bracer_32a" }
+Bistooltip_items[47577] = { name = ru and "Наручи рыцаря из чешуи дракона" or "Crusader's Dragonscale Bracers", icon = "inv_bracer_38" }
+Bistooltip_items[47579] = { name = ru and "Черные хитиновые наручи" or "Black Chitin Bracers", icon = "inv_bracer_32a" }
+Bistooltip_items[47580] = { name = ru and "Черные хитиновые наручи" or "Black Chitin Bracers", icon = "INV_Bracer_29" }
+Bistooltip_items[47581] = { name = ru and "Наручи быстрой смерти" or "Bracers of Swift Death", icon = "INV_Bracer_23B" }
+Bistooltip_items[47582] = { name = ru and "Наручи быстрой смерти" or "Bracers of Swift Death", icon = "inv_bracer_36a" }
+Bistooltip_items[47585] = { name = ru and "Наручи волшебника с самоцветами" or "Bejeweled Wizard's Bracers", icon = "inv_bracer_37" }
+Bistooltip_items[47586] = { name = ru and "Наручи волшебника с самоцветами" or "Bejeweled Wizard's Bracers", icon = "INV_Bracer_32A" }
+Bistooltip_items[47587] = { name = ru and "Королевские наручи из лунного тюля" or "Royal Moonshroud Bracers", icon = "inv_bracer_37" }
+Bistooltip_items[47588] = { name = ru and "Королевские наручи из лунного тюля" or "Royal Moonshroud Bracers", icon = "INV_Bracer_24B" }
+Bistooltip_items[47589] = { name = ru and "Титановые нагрудные пластины" or "Titanium Razorplate", icon = "inv_chest_plate18" }
+Bistooltip_items[47590] = { name = ru and "Титановые нагрудные пластины" or "Titanium Razorplate", icon = "inv_chest_plate_24" }
+Bistooltip_items[47591] = { name = ru and "Кираса Белого Рыцаря" or "Breastplate of the White Knight", icon = "inv_chest_plate_24" }
+Bistooltip_items[47592] = { name = ru and "Кираса Белого Рыцаря" or "Breastplate of the White Knight", icon = "INV_Chest_Plate20" }
+Bistooltip_items[47599] = { name = ru and "Панцирь рыцарского проклятья" or "Knightbane Carapace", icon = "inv_chest_leather_14" }
+Bistooltip_items[47600] = { name = ru and "Панцирь рыцарского проклятья" or "Knightbane Carapace", icon = "inv_chest_leather_18a" }
+Bistooltip_items[47603] = { name = ru and "Одеяние Мерлина" or "Merlin's Robe", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47604] = { name = ru and "Одеяние Мерлина" or "Merlin's Robe", icon = "INV_Chest_Cloth_64" }
+Bistooltip_items[47605] = { name = ru and "Королевское одеяние из лунного тюля" or "Royal Moonshroud Robe", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47606] = { name = ru and "Королевское одеяние из лунного тюля" or "Royal Moonshroud Robe", icon = "inv_chest_cloth_73" }
+Bistooltip_items[47608] = { name = ru and "Сапоги Кислотной Утробы" or "Acidmaw Boots", icon = "INV_Boots_Leather_02" }
+Bistooltip_items[47611] = { name = ru and "Боевые наручи Жуткой Чешуи" or "Dreadscale Armguards", icon = "inv_bracer_32" }
+Bistooltip_items[47612] = { name = ru and "Жезл плененных душ" or "Rod of Imprisoned Souls", icon = "INV_Wand_15" }
+Bistooltip_items[47617] = { name = ru and "Кушак Ледяного Рева" or "Icehowl Cinch", icon = "inv_belt_52" }
+Bistooltip_items[47618] = { name = ru and "Перстень огненной бури" or "Firestorm Ring", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47658] = { name = ru and "Серный поджигатель" or "Brimstone Igniter", icon = "inv_wand_32" }
+Bistooltip_items[47659] = { name = ru and "Багровая звезда" or "Crimson Star", icon = "INV_ThrowingKnife_07" }
+Bistooltip_items[47660] = { name = ru and "Клинки черного креста" or "Blades of the Sable Cross", icon = "INV_ThrowingAxePvP320_07" }
+Bistooltip_items[47661] = { name = ru and "Манускрипт отваги" or "Libram of Valiance", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[47662] = { name = ru and "Манускрипт правдивости" or "Libram of Veracity", icon = "INV_Relics_LibramofTruth" }
+Bistooltip_items[47663] = { name = ru and "Наручники Искры Скверны" or "Felspark Bindings", icon = "inv_bracer_37" }
+Bistooltip_items[47664] = { name = ru and "Манускрипт неповиновения" or "Libram of Defiance", icon = "INV_Relics_LibramofHope" }
+Bistooltip_items[47665] = { name = ru and "Тотем успокаивающих приливов" or "Totem of Calming Tides", icon = "Spell_Nature_SlowingTotem" }
+Bistooltip_items[47666] = { name = ru and "Тотем электризирующего ветра" or "Totem of Electrifying Wind", icon = "Spell_Nature_DiseaseCleansingTotem" }
+Bistooltip_items[47667] = { name = ru and "Тотем колыхающейся земли" or "Totem of Quaking Earth", icon = "spell_nature_earthelemental_totem" }
+Bistooltip_items[47668] = { name = ru and "Идол искажения" or "Idol of Mutilation", icon = "INV_QirajIdol_Strife" }
+Bistooltip_items[47670] = { name = ru and "Идол лунной ярости" or "Idol of Lunar Fury", icon = "INV_Relics_IdolofRejuvenation" }
+Bistooltip_items[47671] = { name = ru and "Идол внезапного роста" or "Idol of Flaring Growth", icon = "INV_Relics_IdolofRejuvenation" }
+Bistooltip_items[47672] = { name = ru and "Печать дерзости" or "Sigil of Insolence", icon = "INV_Shield_56" }
+Bistooltip_items[47673] = { name = ru and "Печать болезнетворности" or "Sigil of Virulence", icon = "INV_Shield_56" }
+Bistooltip_items[47674] = { name = ru and "Шлем оглушительного буйства" or "Helm of Thunderous Rampage", icon = "inv_helmet_23" }
+Bistooltip_items[47675] = { name = ru and "Личина оглушительного буйства" or "Faceplate of Thunderous Rampage", icon = "inv_helmet_130" }
+Bistooltip_items[47677] = { name = ru and "Личина слова чести" or "Faceplate of the Honorbound", icon = "inv_helmet_25" }
+Bistooltip_items[47678] = { name = ru and "Латный шлем слова чести" or "Headplate of the Honorbound", icon = "inv_helmet_98" }
+Bistooltip_items[47679] = { name = ru and "Выносливость инфернала" or "Endurance of the Infernal", icon = "INV_Jewelry_Necklace_41" }
+Bistooltip_items[47686] = { name = ru and "Шлем внутреннего тепла" or "Helm of Inner Warmth", icon = "inv_helmet_95" }
+Bistooltip_items[47687] = { name = ru and "Наголовник внутреннего тепла" or "Headguard of Inner Warmth", icon = "inv_helmet_100" }
+Bistooltip_items[47688] = { name = ru and "Маска смертоносного намерения" or "Mask of Lethal Intent", icon = "inv_helmet_145a" }
+Bistooltip_items[47689] = { name = ru and "Капюшон смертоносного намерения" or "Hood of Lethal Intent", icon = "inv_helmet_139" }
+Bistooltip_items[47690] = { name = ru and "Шлем обильного роста" or "Helm of Abundant Growth", icon = "inv_helmet_139" }
+Bistooltip_items[47691] = { name = ru and "Маска изобилия" or "Mask of Abundant Growth", icon = "inv_helmet_145b" }
+Bistooltip_items[47692] = { name = ru and "Капюшон дымящегося огненного шлейфа" or "Hood of Smoldering Aftermath", icon = "inv_helmet_139" }
+Bistooltip_items[47693] = { name = ru and "Капюшон огненного шлейфа" or "Hood of Fiery Aftermath", icon = "inv_helmet_146" }
+Bistooltip_items[47694] = { name = ru and "Шлем затуманенного взора" or "Helm of Clouded Sight", icon = "inv_helmet_146" }
+Bistooltip_items[47695] = { name = ru and "Капюшон затуманенного взора" or "Hood of Clouded Sight", icon = "inv_helmet_87" }
+Bistooltip_items[47696] = { name = ru and "Латные наплечники трепещущей ярости" or "Shoulderplates of Trembling Rage", icon = "INV_Shoulder_88" }
+Bistooltip_items[47697] = { name = ru and "Наплечье трепещущей ярости" or "Pauldrons of Trembling Rage", icon = "inv_shoulder_20" }
+Bistooltip_items[47698] = { name = ru and "Латные наплечники надежного порядка" or "Shoulderplates of Enduring Order", icon = "inv_shoulder_04" }
+Bistooltip_items[47699] = { name = ru and "Наплечные щитки надежного порядка" or "Shoulderguards of Enduring Order", icon = "inv_shoulder_62" }
+Bistooltip_items[47701] = { name = ru and "Латные наплечники кавалериста" or "Shoulderplates of the Cavalier", icon = "inv_shoulder_62" }
+Bistooltip_items[47702] = { name = ru and "Наплечье кавалериста" or "Pauldrons of the Cavalier", icon = "inv_shoulder_30" }
+Bistooltip_items[47703] = { name = ru and "Перстень ловца граней" or "Planestalker Signet", icon = "INV_Jewelry_Ring_61" }
+Bistooltip_items[47704] = { name = ru and "Эполеты пожирателя" or "Epaulets of the Devourer", icon = "inv_shoulder_107" }
+Bistooltip_items[47705] = { name = ru and "Наплечье пожирателя" or "Pauldrons of the Devourer", icon = "inv_shoulder_100" }
+Bistooltip_items[47708] = { name = ru and "Наплечные пластины закатного ловца" or "Duskstalker Shoulderpads", icon = "inv_shoulder_89" }
+Bistooltip_items[47709] = { name = ru and "Наплечье закатного ловца" or "Duskstalker Pauldrons", icon = "inv_shoulder_109a" }
+Bistooltip_items[47713] = { name = ru and "Мантия гибельного излучения" or "Mantle of Catastrophic Emanation", icon = "inv_shoulder_110" }
+Bistooltip_items[47714] = { name = ru and "Наплечье гибельного излучения" or "Pauldrons of Catastrophic Emanation", icon = "inv_shoulder_35" }
+Bistooltip_items[47715] = { name = ru and "Наплечье почитаемой смертности" or "Pauldrons of Revered Mortality", icon = "inv_shoulder_110" }
+Bistooltip_items[47716] = { name = ru and "Мантия почитаемой смертности" or "Mantle of Revered Mortality", icon = "inv_shoulder_90" }
+Bistooltip_items[47718] = { name = ru and "Шлем серебряного следопыта" or "Helm of the Silver Ranger", icon = "INV_HELMET_95" }
+Bistooltip_items[47719] = { name = ru and "Перчатки серебряного убийцы" or "Gloves of the Silver Assassin", icon = "inv_gauntlets_77a" }
+Bistooltip_items[47720] = { name = ru and "Наплечье серебряного защитника" or "Pauldrons of the Silver Defender", icon = "inv_shoulder_20" }
+Bistooltip_items[47729] = { name = ru and "Кольцо кровопролития" or "Bloodshed Band", icon = "INV_Jewelry_Ring_71" }
+Bistooltip_items[47731] = { name = ru and "Сила укрепления" or "Clutch of Fortification", icon = "INV_Jewelry_Ring_50Naxxramas" }
+Bistooltip_items[47732] = { name = ru and "Кольцо призывателя духов" or "Band of the Invoker", icon = "INV_Jewelry_Ring_54" }
+Bistooltip_items[47733] = { name = ru and "Кольцо целителя сердец" or "Heartmender Circle", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47734] = { name = ru and "Знак превосходства" or "Mark of Supremacy", icon = "inv_misc_gem_bloodstone_03" }
+Bistooltip_items[47735] = { name = ru and "Символ неукротимости" or "Glyph of Indomitability", icon = "inv_spiritshard_01" }
+Bistooltip_items[47738] = { name = ru and "Башмаки затихающей воронки" or "Sabatons of the Lingering Vortex", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[47742] = { name = ru and "Чаша благословенного" or "Chalice of Benedictus", icon = "INV_Offhand_PVEAlliance_D_01" }
+Bistooltip_items[47745] = { name = ru and "Перчатки смутной тени" or "Gloves of Looming Shadow", icon = "inv_gauntlets_79" }
+Bistooltip_items[47747] = { name = ru and "Подвеска Погибели Тьмы" or "Darkbane Pendant", icon = "INV_Jewelry_Necklace_46" }
+Bistooltip_items[47748] = { name = ru and "Капюшон завоеваний Кадгара" or "Khadgar's Hood of Conquest", icon = "inv_helmet_146" }
+Bistooltip_items[47751] = { name = ru and "Наплечные пластины завоеваний Кадгара" or "Khadgar's Shoulderpads of Conquest", icon = "inv_shoulder_110" }
+Bistooltip_items[47754] = { name = ru and "Капюшон триумфа Кадгара" or "Khadgar's Hood of Triumph", icon = "inv_helmet_146" }
+Bistooltip_items[47756] = { name = ru and "Одеяние триумфа Кадгара" or "Khadgar's Robe of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47757] = { name = ru and "Наплечные пластины триумфа Кадгара" or "Khadgar's Shoulderpads of Triumph", icon = "inv_shoulder_110" }
+Bistooltip_items[47758] = { name = ru and "Наплечные пластины триумфа Кадгара" or "Khadgar's Shoulderpads of Triumph", icon = "inv_shoulder_110" }
+Bistooltip_items[47759] = { name = ru and "Одеяние триумфа Кадгара" or "Khadgar's Robe of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47760] = { name = ru and "Поножи триумфа Кадгара" or "Khadgar's Leggings of Triumph", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47761] = { name = ru and "Капюшон триумфа Кадгара" or "Khadgar's Hood of Triumph", icon = "inv_helmet_146" }
+Bistooltip_items[47762] = { name = ru and "Рукавицы триумфа Кадгара" or "Khadgar's Gauntlets of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[47763] = { name = ru and "Рукавицы триумфа Солнечного Скитальца" or "Sunstrider's Gauntlets of Triumph", icon = "inv_gauntlets_56" }
+Bistooltip_items[47764] = { name = ru and "Капюшон триумфа Солнечного Скитальца" or "Sunstrider's Hood of Triumph", icon = "inv_helmet_102" }
+Bistooltip_items[47765] = { name = ru and "Поножи триумфа Солнечного Скитальца" or "Sunstrider's Leggings of Triumph", icon = "inv_pants_cloth_20" }
+Bistooltip_items[47766] = { name = ru and "Одеяние триумфа Солнечного Скитальца" or "Sunstrider's Robe of Triumph", icon = "inv_chest_cloth_68" }
+Bistooltip_items[47767] = { name = ru and "Наплечные пластины триумфа Солнечного Скитальца" or "Sunstrider's Shoulderpads of Triumph", icon = "inv_shoulder_35" }
+Bistooltip_items[47768] = { name = ru and "Наплечные пластины триумфа Солнечного Скитальца" or "Sunstrider's Shoulderpads of Triumph", icon = "inv_shoulder_35" }
+Bistooltip_items[47769] = { name = ru and "Одеяние триумфа Солнечного Скитальца" or "Sunstrider's Robe of Triumph", icon = "inv_chest_cloth_68" }
+Bistooltip_items[47771] = { name = ru and "Капюшон триумфа Солнечного Скитальца" or "Sunstrider's Hood of Triumph", icon = "inv_helmet_102" }
+Bistooltip_items[47774] = { name = ru and "Капюшон завоеваний Солнечного Скитальца" or "Sunstrider's Hood of Conquest", icon = "inv_helmet_102" }
+Bistooltip_items[47777] = { name = ru and "Наплечные пластины завоевания Солнечного Скитальца" or "Sunstrider's Shoulderpads of Conquest", icon = "inv_shoulder_35" }
+Bistooltip_items[47779] = { name = ru and "Одеяние триумфа Кел'Тузада" or "Kel'Thuzad's Robe of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47781] = { name = ru and "Наплечные пластины триумфа Кел'Тузада" or "Kel'Thuzad's Shoulderpads of Triumph", icon = "inv_shoulder_110" }
+Bistooltip_items[47782] = { name = ru and "Перчатки триумфа Кел'Тузада" or "Kel'Thuzad's Gloves of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[47788] = { name = ru and "Перчатки триумфа Кел'Тузада" or "Kel'Thuzad's Gloves of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[47789] = { name = ru and "Капюшон триумфа Кел'Тузада" or "Kel'Thuzad's Hood of Triumph", icon = "inv_helmet_146" }
+Bistooltip_items[47790] = { name = ru and "Поножи триумфа Кел'Тузада" or "Kel'Thuzad's Leggings of Triumph", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47791] = { name = ru and "Одеяние триумфа Кел'Тузада" or "Kel'Thuzad's Robe of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47792] = { name = ru and "Наплечные пластины триумфа Кел'Тузада" or "Kel'Thuzad's Shoulderpads of Triumph", icon = "inv_shoulder_110" }
+Bistooltip_items[47793] = { name = ru and "Наплечные пластины триумфа Гул'дана" or "Gul'dan's Shoulderpads of Triumph", icon = "inv_shoulder_35" }
+Bistooltip_items[47794] = { name = ru and "Одеяние триумфа Гул'дана" or "Gul'dan's Robe of Triumph", icon = "inv_chest_cloth_63" }
+Bistooltip_items[47795] = { name = ru and "Поножи триумфа Гул'дана" or "Gul'dan's Leggings of Triumph", icon = "inv_pants_cloth_02" }
+Bistooltip_items[47796] = { name = ru and "Капюшон триумфа Гул'дана" or "Gul'dan's Hood of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[47797] = { name = ru and "Перчатки триумфа Гул'дана" or "Gul'dan's Gloves of Triumph", icon = "inv_gauntlets_61" }
+Bistooltip_items[47803] = { name = ru and "Перчатки триумфа Гул'дана" or "Gul'dan's Gloves of Triumph", icon = "inv_gauntlets_61" }
+Bistooltip_items[47806] = { name = ru and "Одеяние триумфа Гул'дана" or "Gul'dan's Robe of Triumph", icon = "inv_chest_cloth_63" }
+Bistooltip_items[47807] = { name = ru and "Наплечные пластины триумфа Гул'дана" or "Gul'dan's Shoulderpads of Triumph", icon = "inv_shoulder_35" }
+Bistooltip_items[47813] = { name = ru and "Полный шлем владыки склепа" or "Helmet of the Crypt Lord", icon = "inv_helmet_95" }
+Bistooltip_items[47835] = { name = ru and "Щит королевского стражника" or "Bulwark of the Royal Guard", icon = "inv_shield_68" }
+Bistooltip_items[47837] = { name = ru and "Кушак Неумирающего" or "Cinch of the Undying", icon = "inv_belt_52" }
+Bistooltip_items[47838] = { name = ru and "Одежды Неспящих" or "Vestments of the Sleepless", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47852] = { name = ru and "Наручи Жуткой Чешуи" or "Dreadscale Bracers", icon = "inv_bracer_32b" }
+Bistooltip_items[47853] = { name = ru and "Ботфорты Кислотной Утробы" or "Acidmaw Treads", icon = "inv_boots_leather_03a" }
+Bistooltip_items[47855] = { name = ru and "Пояс Ледяного Рева" or "Icehowl Binding", icon = "inv_belt_52" }
+Bistooltip_items[47856] = { name = ru and "Скипетр плененных душ" or "Scepter of Imprisoned Souls", icon = "inv_wand_31" }
+Bistooltip_items[47861] = { name = ru and "Наручи Искры Скверны" or "Felspark Bracers", icon = "INV_Bracer_32A" }
+Bistooltip_items[47862] = { name = ru and "Кольцо Огненной Бури" or "Firestorm Band", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47868] = { name = ru and "Кольцо ловца граней" or "Planestalker Band", icon = "INV_Jewelry_Ring_61" }
+Bistooltip_items[47872] = { name = ru and "Стойкость инфернала" or "Fortitude of the Infernal", icon = "INV_Jewelry_Necklace_41" }
+Bistooltip_items[47875] = { name = ru and "Шлем следопыта Похитителей Солнца" or "Sunreaver Ranger's Helm", icon = "inv_helmet_100" }
+Bistooltip_items[47877] = { name = ru and "Наплечье защитника Похитителей Солнца" or "Sunreaver Defender's Pauldrons", icon = "inv_shoulder_73" }
+Bistooltip_items[47878] = { name = ru and "Перчатки убийцы Похитителей Солнца" or "Sunreaver Assassin's Gloves", icon = "inv_gauntlets_78a" }
+Bistooltip_items[47885] = { name = ru and "Наголенники замедляющейся воронки" or "Greaves of the Lingering Vortex", icon = "inv_boots_plate_09" }
+Bistooltip_items[47889] = { name = ru and "Напульсники смутной тени" or "Looming Shadow Wraps", icon = "INV_GAUNTLETS_61" }
+Bistooltip_items[47890] = { name = ru and "Амулет Погибели Тьмы" or "Darkbane Amulet", icon = "INV_Jewelry_Necklace_46" }
+Bistooltip_items[47897] = { name = ru and "Шлем владыки склепа" or "Helm of the Crypt Lord", icon = "inv_helmet_100" }
+Bistooltip_items[47906] = { name = ru and "Одеяния Неспящих" or "Robes of the Sleepless", icon = "inv_chest_cloth_68" }
+Bistooltip_items[47909] = { name = ru and "Пояс Вечного" or "Belt of the Eternal", icon = "inv_belt_52" }
+Bistooltip_items[47910] = { name = ru and "Эгида Колизея" or "Aegis of the Coliseum", icon = "inv_shield_71" }
+Bistooltip_items[47913] = { name = ru and "Средоточие Погибели Света" or "Lightbane Focus", icon = "INV_Offhand_Stratholme_A_02" }
+Bistooltip_items[47915] = { name = ru and "Ошейник непрерывных мучений" or "Collar of Ceaseless Torment", icon = "INV_Jewelry_Necklace_AhnQiraj_02" }
+Bistooltip_items[47916] = { name = ru and "Поручи северного преследователя" or "Armbands of the Northern Stalker", icon = "inv_bracer_32a" }
+Bistooltip_items[47917] = { name = ru and "Рукавицы вскипающего гнева" or "Gauntlets of Rising Anger", icon = "inv_gauntlets_53" }
+Bistooltip_items[47918] = { name = ru and "Боевые наручи Жуткой Чешуи" or "Dreadscale Armguards", icon = "inv_bracer_32" }
+Bistooltip_items[47919] = { name = ru and "Сапоги Кислотной Утробы" or "Acidmaw Boots", icon = "INV_Boots_Leather_02" }
+Bistooltip_items[47920] = { name = ru and "Кольцо хищника" or "Carnivorous Band", icon = "INV_Jewelry_Ring_53Naxxramas" }
+Bistooltip_items[47921] = { name = ru and "Кушак Ледяного Рева" or "Icehowl Cinch", icon = "inv_belt_52" }
+Bistooltip_items[47922] = { name = ru and "Жезл плененных душ" or "Rod of Imprisoned Souls", icon = "INV_Wand_15" }
+Bistooltip_items[47923] = { name = ru and "Наплечные щитки ледниковых пустошей" or "Shoulderpads of the Glacial Wilds", icon = "inv_shoulder_89" }
+Bistooltip_items[47924] = { name = ru and "Пояс Студеного предела" or "Belt of the Frozen Reach", icon = "inv_belt_49b" }
+Bistooltip_items[47925] = { name = ru and "Ремень Пронзающего Бивня" or "Girdle of the Impaler", icon = "inv_belt_50" }
+Bistooltip_items[47926] = { name = ru and "Наплечные щитки служителя духов" or "Shoulderguards of the Spirit Walker", icon = "inv_shoulder_107" }
+Bistooltip_items[47927] = { name = ru and "Наручники Искры Скверны" or "Felspark Bindings", icon = "inv_bracer_37" }
+Bistooltip_items[47928] = { name = ru and "Перстень Огненной Бури" or "Firestorm Ring", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[47930] = { name = ru and "Амулет связующих элементов" or "Amulet of Binding Elements", icon = "INV_Jewelry_Necklace_46" }
+Bistooltip_items[47931] = { name = ru and "Поножи демонического посланника" or "Leggings of the Demonic Messenger", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47934] = { name = ru and "Перстень ловца граней" or "Planestalker Signet", icon = "INV_Jewelry_Ring_61" }
+Bistooltip_items[47935] = { name = ru and "Поручи лорда Пустоты" or "Armguards of the Nether Lord", icon = "inv_bracer_29a" }
+Bistooltip_items[47937] = { name = ru and "Ремень воителя Пустоты" or "Girdle of the Nether Champion", icon = "inv_belt_49c" }
+Bistooltip_items[47938] = { name = ru and "Кортик ночного дозорного" or "Dirk of the Night Watch", icon = "inv_weapon_shortblade_95" }
+Bistooltip_items[47939] = { name = ru and "Выносливость инфернала" or "Endurance of the Infernal", icon = "INV_Jewelry_Necklace_41" }
+Bistooltip_items[47940] = { name = ru and "Сандалии серебряного волхва" or "Sandals of the Silver Magus", icon = "inv_boots_cloth_17" }
+Bistooltip_items[47941] = { name = ru and "Клинок серебряного послушника" or "Blade of the Silver Disciple", icon = "INV_Weapon_Shortblade_99" }
+Bistooltip_items[47942] = { name = ru and "Шлем серебряного следопыта" or "Helm of the Silver Ranger", icon = "INV_HELMET_95" }
+Bistooltip_items[47943] = { name = ru and "Личина серебряного чемпиона" or "Faceplate of the Silver Champion", icon = "inv_helmet_25" }
+Bistooltip_items[47944] = { name = ru and "Наплечье серебряного защитника" or "Pauldrons of the Silver Defender", icon = "inv_shoulder_20" }
+Bistooltip_items[47945] = { name = ru and "Перчатки серебряного убийцы" or "Gloves of the Silver Assassin", icon = "inv_gauntlets_77a" }
+Bistooltip_items[47948] = { name = ru and "Зов победителя" or "Victor's Call", icon = "inv_misc_horn_04" }
+Bistooltip_items[47950] = { name = ru and "Дипломат" or "The Diplomat", icon = "INV_WEAPON_RIFLE_35" }
+Bistooltip_items[47952] = { name = ru and "Башмаки затихающей воронки" or "Sabatons of the Lingering Vortex", icon = "INV_Boots_Plate_06" }
+Bistooltip_items[47954] = { name = ru and "Доспехи изменчивых теней" or "Armor of Shifting Shadows", icon = "inv_chest_leather_14" }
+Bistooltip_items[47955] = { name = ru and "Петля валь'кир-близнецов" or "Loop of the Twin Val'kyr", icon = "INV_Jewelry_Ring_59" }
+Bistooltip_items[47956] = { name = ru and "Перчатки смутной тени" or "Gloves of Looming Shadow", icon = "inv_gauntlets_79" }
+Bistooltip_items[47957] = { name = ru and "Подвеска Погибели Тьмы" or "Darkbane Pendant", icon = "INV_Jewelry_Necklace_46" }
+Bistooltip_items[47958] = { name = ru and "Чаша благословенного" or "Chalice of Benedictus", icon = "INV_Offhand_PVEAlliance_D_01" }
+Bistooltip_items[47960] = { name = ru and "Просветление" or "Enlightenment", icon = "inv_staff_98" }
+Bistooltip_items[47962] = { name = ru and "Серебряная решимость" or "Argent Resolve", icon = "inv_mace_107" }
+Bistooltip_items[47963] = { name = ru and "Бдительный страж" or "Vigilant Ward", icon = "inv_shield_69" }
+Bistooltip_items[47964] = { name = ru and "Нагрудный доспех тюремщика" or "Chestguard of the Warden", icon = "inv_chest_plate_23" }
+Bistooltip_items[47965] = { name = ru and "Полный шлем владыки склепа" or "Helmet of the Crypt Lord", icon = "inv_helmet_95" }
+Bistooltip_items[47966] = { name = ru and "Львиная пасть" or "The Lion's Maw", icon = "inv_axe_105" }
+Bistooltip_items[47967] = { name = ru and "Рыцарская слава" or "Crusader's Glory", icon = "inv_sword_145" }
+Bistooltip_items[47969] = { name = ru and "Наплечье вневременного охотника" or "Pauldrons of the Timeless Hunter", icon = "inv_shoulder_107" }
+Bistooltip_items[47970] = { name = ru and "Ножные латы Серебряной длани" or "Legplates of the Silver Hand", icon = "inv_pants_plate_20" }
+Bistooltip_items[47971] = { name = ru and "Сабля Западного Края" or "Westfall Saber", icon = "inv_sword_145" }
+Bistooltip_items[47972] = { name = ru and "Наплеч снежного бандита" or "Spaulders of the Snow Bandit", icon = "inv_shoulder_89" }
+Bistooltip_items[47973] = { name = ru and "Шлифовальщик" or "The Grinder", icon = "INV_Mace_105" }
+Bistooltip_items[47974] = { name = ru and "Одежды Неспящих" or "Vestments of the Sleepless", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47977] = { name = ru and "Кушак Неумирающего" or "Cinch of the Undying", icon = "inv_belt_52" }
+Bistooltip_items[47978] = { name = ru and "Щит королевского стражника" or "Bulwark of the Royal Guard", icon = "inv_shield_68" }
+Bistooltip_items[47979] = { name = ru and "Клинки Фордрагона" or "Fordragon Blades", icon = "inv_staff_101" }
+Bistooltip_items[47980] = { name = ru and "Поножи завоеваний Велена" or "Velen's Leggings of Conquest", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47983] = { name = ru and "Перчатки триумфа Велена" or "Velen's Gloves of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[47984] = { name = ru and "Клобук триумфа Велена" or "Velen's Cowl of Triumph", icon = "inv_helmet_146" }
+Bistooltip_items[47985] = { name = ru and "Поножи триумфа Велена" or "Velen's Leggings of Triumph", icon = "inv_pants_cloth_33" }
+Bistooltip_items[47986] = { name = ru and "Одеяние триумфа Велена" or "Velen's Robe of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[47987] = { name = ru and "Наплечные пластины триумфа Велена" or "Velen's Shoulderpads of Triumph", icon = "inv_shoulder_110" }
+Bistooltip_items[47988] = { name = ru and "Ошейник непрекращающихся мучений" or "Collar of Unending Torment", icon = "INV_Jewelry_Necklace_AhnQiraj_02" }
+Bistooltip_items[47989] = { name = ru and "Наручи северного преследователя" or "Bracers of the Northern Stalker", icon = "inv_bracer_38" }
+Bistooltip_items[47990] = { name = ru and "Рукавицы растущей злости" or "Gauntlets of Mounting Anger", icon = "inv_gauntlets_62" }
+Bistooltip_items[47991] = { name = ru and "Наручи Жуткой Чешуи" or "Dreadscale Bracers", icon = "inv_bracer_32b" }
+Bistooltip_items[47992] = { name = ru and "Ботфорты Кислотной Утробы" or "Acidmaw Treads", icon = "inv_boots_leather_03a" }
+Bistooltip_items[47993] = { name = ru and "Кольцо Гормока" or "Gormok's Band", icon = "INV_Jewelry_Ring_53Naxxramas" }
+Bistooltip_items[47994] = { name = ru and "Пояс Ледяного Рева" or "Icehowl Binding", icon = "inv_belt_52" }
+Bistooltip_items[47995] = { name = ru and "Скипетр плененных душ" or "Scepter of Imprisoned Souls", icon = "inv_wand_31" }
+Bistooltip_items[47996] = { name = ru and "Наплечье ледниковых пустошей" or "Pauldrons of the Glacial Wilds", icon = "inv_shoulder_109b" }
+Bistooltip_items[47997] = { name = ru and "Ремень Студеного предела" or "Girdle of the Frozen Reach", icon = "inv_belt_51" }
+Bistooltip_items[47998] = { name = ru and "Пояс Пронзающего Бивня" or "Belt of the Impaler", icon = "inv_belt_46b" }
+Bistooltip_items[47999] = { name = ru and "Наплечье служителя духов" or "Pauldrons of the Spirit Walker", icon = "INV_SHOULDER_67" }
+Bistooltip_items[48000] = { name = ru and "Наручи Искры Скверны" or "Felspark Bracers", icon = "INV_Bracer_32A" }
+Bistooltip_items[48001] = { name = ru and "Кольцо Огненной Бури" or "Firestorm Band", icon = "INV_Jewelry_Ring_57" }
+Bistooltip_items[48003] = { name = ru and "Подвеска связующих элементов" or "Pendant of Binding Elements", icon = "INV_Jewelry_Necklace_46" }
+Bistooltip_items[48004] = { name = ru and "Бриджи демонического посланника" or "Legwraps of the Demonic Messenger", icon = "inv_pants_cloth_06" }
+Bistooltip_items[48007] = { name = ru and "Кольцо ловца граней" or "Planestalker Band", icon = "INV_Jewelry_Ring_61" }
+Bistooltip_items[48008] = { name = ru and "Наручи лорда Пустоты" or "Armplates of the Nether Lord", icon = "inv_bracer_26" }
+Bistooltip_items[48009] = { name = ru and "Пояс воителя Пустоты" or "Belt of the Nether Champion", icon = "inv_belt_50" }
+Bistooltip_items[48010] = { name = ru and "Оркский смертомеч" or "Orcish Deathblade", icon = "inv_weapon_shortblade_93" }
+Bistooltip_items[48011] = { name = ru and "Стойкость инфернала" or "Fortitude of the Infernal", icon = "INV_Jewelry_Necklace_41" }
+Bistooltip_items[48012] = { name = ru and "Сандалии волхва Похитителей Солнца" or "Sunreaver Magus' Sandals", icon = "inv_boots_cloth_17" }
+Bistooltip_items[48013] = { name = ru and "Клинок посвященного Похитителей Солнца" or "Sunreaver Disciple's Blade", icon = "inv_weapon_shortblade_93" }
+Bistooltip_items[48014] = { name = ru and "Шлем следопыта Похитителей Солнца" or "Sunreaver Ranger's Helm", icon = "inv_helmet_100" }
+Bistooltip_items[48015] = { name = ru and "Личина чемпиона Похитителей Солнца" or "Sunreaver Champion's Faceplate", icon = "inv_helmet_130" }
+Bistooltip_items[48016] = { name = ru and "Наплечье защитника Похитителей Солнца" or "Sunreaver Defender's Pauldrons", icon = "inv_shoulder_73" }
+Bistooltip_items[48017] = { name = ru and "Перчатки убийцы Похитителей Солнца" or "Sunreaver Assassin's Gloves", icon = "inv_gauntlets_78a" }
+Bistooltip_items[48020] = { name = ru and "Отмщение Отрекшихся" or "Vengeance of the Forsaken", icon = "inv_misc_horn_04" }
+Bistooltip_items[48022] = { name = ru and "Широкостволое кремневое ружье" or "Widebarrel Flintlock", icon = "inv_weapon_rifle_36" }
+Bistooltip_items[48024] = { name = ru and "Наголенники замедляющейся воронки" or "Greaves of the Lingering Vortex", icon = "inv_boots_plate_09" }
+Bistooltip_items[48026] = { name = ru and "Жилет изменчивых теней" or "Vest of Shifting Shadows", icon = "inv_chest_leather_18a" }
+Bistooltip_items[48027] = { name = ru and "Кольцо валь'кир-близнецов" or "Band of the Twin Val'kyr", icon = "INV_Jewelry_Ring_59" }
+Bistooltip_items[48028] = { name = ru and "Напульсники смутной тени" or "Looming Shadow Wraps", icon = "INV_GAUNTLETS_61" }
+Bistooltip_items[48029] = { name = ru and "Наплечные пластины триумфа Велена" or "Velen's Shoulderpads of Triumph", icon = "inv_shoulder_110" }
+Bistooltip_items[48030] = { name = ru and "Амулет Погибели Тьмы" or "Darkbane Amulet", icon = "INV_Jewelry_Necklace_46" }
+Bistooltip_items[48031] = { name = ru and "Одеяние триумфа Велена" or "Velen's Robe of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[48032] = { name = ru and "Средоточие Погибели Света" or "Lightbane Focus", icon = "INV_Offhand_Stratholme_A_02" }
+Bistooltip_items[48033] = { name = ru and "Поножи триумфа Велена" or "Velen's Leggings of Triumph", icon = "inv_pants_cloth_33" }
+Bistooltip_items[48035] = { name = ru and "Клобук триумфа Велена" or "Velen's Cowl of Triumph", icon = "inv_helmet_146" }
+Bistooltip_items[48036] = { name = ru and "Свечение" or "Illumination", icon = "inv_staff_102" }
+Bistooltip_items[48037] = { name = ru and "Перчатки триумфа Велена" or "Velen's Gloves of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48039] = { name = ru and "Палица земного вождя" or "Mace of the Earthborn Chieftain", icon = "inv_mace_103" }
+Bistooltip_items[48040] = { name = ru and "Гордость кор'крона" or "Pride of the Kor'kron", icon = "inv_shield_70" }
+Bistooltip_items[48041] = { name = ru and "Бригантина каменной кожи" or "Stoneskin Chestplate", icon = "inv_chest_plate_23" }
+Bistooltip_items[48042] = { name = ru and "Шлем владыки склепа" or "Helm of the Crypt Lord", icon = "inv_helmet_100" }
+Bistooltip_items[48043] = { name = ru and "Секира с ледяным лезвием" or "Frostblade Hatchet", icon = "inv_axe_104" }
+Bistooltip_items[48044] = { name = ru and "Ревностный стражник" or "Ardent Guard", icon = "inv_sword_137" }
+Bistooltip_items[48046] = { name = ru and "Наплечье темного охотника" or "Pauldrons of the Shadow Hunter", icon = "inv_shoulder_100" }
+Bistooltip_items[48047] = { name = ru and "Ножные латы освобожденного Кровавого Рыцаря" or "Legplates of the Redeemed Blood Knight", icon = "inv_pants_plate_30" }
+Bistooltip_items[48048] = { name = ru and "Косторез Отрекшихся" or "Forsaken Bonecarver", icon = "inv_sword_138" }
+Bistooltip_items[48049] = { name = ru and "Наплечные щитки снежного бандита" or "Shoulderpads of the Snow Bandit", icon = "inv_shoulder_109a" }
+Bistooltip_items[48050] = { name = ru and "Чернорогий ослоп" or "Blackhorn Bludgeon", icon = "INV_Mace_101" }
+Bistooltip_items[48051] = { name = ru and "Одеяния Неспящих" or "Robes of the Sleepless", icon = "inv_chest_cloth_68" }
+Bistooltip_items[48054] = { name = ru and "Пояс Вечного" or "Belt of the Eternal", icon = "inv_belt_52" }
+Bistooltip_items[48055] = { name = ru and "Эгида Колизея" or "Aegis of the Coliseum", icon = "inv_shield_71" }
+Bistooltip_items[48056] = { name = ru and "Тоска" or "Anguish", icon = "INV_Weapon_Halberd_31" }
+Bistooltip_items[48057] = { name = ru and "Перчатки триумфа Забры" or "Zabra's Gloves of Triumph", icon = "inv_gauntlets_55" }
+Bistooltip_items[48058] = { name = ru and "Клобук триумфа Забры" or "Zabra's Cowl of Triumph", icon = "inv_helmet_87" }
+Bistooltip_items[48059] = { name = ru and "Поножи триумфа Забры" or "Zabra's Leggings of Triumph", icon = "inv_pants_cloth_06" }
+Bistooltip_items[48060] = { name = ru and "Одеяние триумфа Забры" or "Zabra's Robe of Triumph", icon = "inv_chest_cloth_73" }
+Bistooltip_items[48061] = { name = ru and "Наплечные пластины триумфа Забры" or "Zabra's Shoulderpads of Triumph", icon = "inv_shoulder_90" }
+Bistooltip_items[48062] = { name = ru and "Наплечные пластины триумфа Забры" or "Zabra's Shoulderpads of Triumph", icon = "inv_shoulder_90" }
+Bistooltip_items[48063] = { name = ru and "Одеяние триумфа Забры" or "Zabra's Robe of Triumph", icon = "inv_chest_cloth_73" }
+Bistooltip_items[48064] = { name = ru and "Поножи триумфа Забры" or "Zabra's Leggings of Triumph", icon = "inv_pants_cloth_06" }
+Bistooltip_items[48065] = { name = ru and "Клобук триумфа Забры" or "Zabra's Cowl of Triumph", icon = "inv_helmet_87" }
+Bistooltip_items[48066] = { name = ru and "Перчатки триумфа Забры" or "Zabra's Gloves of Triumph", icon = "inv_gauntlets_55" }
+Bistooltip_items[48069] = { name = ru and "Поножи завоеваний Забры" or "Zabra's Leggings of Conquest", icon = "inv_pants_cloth_06" }
+Bistooltip_items[48073] = { name = ru and "Венец завоеваний Велена" or "Velen's Circlet of Conquest", icon = "inv_helmet_146" }
+Bistooltip_items[48074] = { name = ru and "Штаны завоеваний Велена" or "Velen's Pants of Conquest", icon = "inv_pants_cloth_33" }
+Bistooltip_items[48075] = { name = ru and "Облачение завоеваний Велена" or "Velen's Raiments of Conquest", icon = "inv_chest_cloth_75" }
+Bistooltip_items[48077] = { name = ru and "Повязки триумфа Велена" or "Velen's Handwraps of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48078] = { name = ru and "Венец триумфа Велена" or "Velen's Circlet of Triumph", icon = "inv_helmet_146" }
+Bistooltip_items[48079] = { name = ru and "Штаны триумфа Велена" or "Velen's Pants of Triumph", icon = "inv_pants_cloth_33" }
+Bistooltip_items[48080] = { name = ru and "Облачение триумфа Велена" or "Velen's Raiments of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[48082] = { name = ru and "Мантия триумфа Велена" or "Velen's Mantle of Triumph", icon = "inv_shoulder_110" }
+Bistooltip_items[48083] = { name = ru and "Облачение триумфа Велена" or "Velen's Raiments of Triumph", icon = "inv_chest_cloth_75" }
+Bistooltip_items[48084] = { name = ru and "Штаны триумфа Велена" or "Velen's Pants of Triumph", icon = "inv_pants_cloth_33" }
+Bistooltip_items[48085] = { name = ru and "Венец триумфа Велена" or "Velen's Circlet of Triumph", icon = "inv_helmet_146" }
+Bistooltip_items[48086] = { name = ru and "Повязки триумфа Велена" or "Velen's Handwraps of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48087] = { name = ru and "Повязки триумфа Забры" or "Zabra's Handwraps of Triumph", icon = "inv_gauntlets_55" }
+Bistooltip_items[48088] = { name = ru and "Венец триумфа Забры" or "Zabra's Circlet of Triumph", icon = "inv_helmet_87" }
+Bistooltip_items[48089] = { name = ru and "Штаны триумфа Забры" or "Zabra's Pants of Triumph", icon = "inv_pants_cloth_06" }
+Bistooltip_items[48090] = { name = ru and "Облачение триумфа Забры" or "Zabra's Raiments of Triumph", icon = "inv_chest_cloth_73" }
+Bistooltip_items[48091] = { name = ru and "Мантия триумфа Забры" or "Zabra's Mantle of Triumph", icon = "inv_shoulder_90" }
+Bistooltip_items[48093] = { name = ru and "Облачение триумфа Забры" or "Zabra's Raiments of Triumph", icon = "inv_chest_cloth_73" }
+Bistooltip_items[48094] = { name = ru and "Штаны триумфа Забры" or "Zabra's Pants of Triumph", icon = "inv_pants_cloth_06" }
+Bistooltip_items[48095] = { name = ru and "Венец триумфа Забры" or "Zabra's Circlet of Triumph", icon = "inv_helmet_87" }
+Bistooltip_items[48096] = { name = ru and "Повязки триумфа Забры" or "Zabra's Handwraps of Triumph", icon = "inv_gauntlets_55" }
+Bistooltip_items[48098] = { name = ru and "Венец завоеваний Забры" or "Zabra's Circlet of Conquest", icon = "inv_helmet_87" }
+Bistooltip_items[48099] = { name = ru and "Штаны завоеваний Забры" or "Zabra's Pants of Conquest", icon = "inv_pants_cloth_06" }
+Bistooltip_items[48100] = { name = ru and "Облачение завоеваний Забры" or "Zabra's Raiments of Conquest", icon = "inv_chest_cloth_73" }
+Bistooltip_items[48131] = { name = ru and "Наплеч завоеваний Малфуриона" or "Malfurion's Spaulders of Conquest", icon = "inv_shoulder_89" }
+Bistooltip_items[48135] = { name = ru and "Поножи триумфа Малфуриона" or "Malfurion's Leggings of Triumph", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[48137] = { name = ru and "Наплеч триумфа Малфуриона" or "Malfurion's Spaulders of Triumph", icon = "inv_shoulder_89" }
+Bistooltip_items[48138] = { name = ru and "Наплеч триумфа Малфуриона" or "Malfurion's Spaulders of Triumph", icon = "inv_shoulder_89" }
+Bistooltip_items[48140] = { name = ru and "Поножи триумфа Малфуриона" or "Malfurion's Leggings of Triumph", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[48141] = { name = ru and "Головной убор триумфа Малфуриона" or "Malfurion's Headpiece of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[48142] = { name = ru and "Боевые рукавицы триумфа Малфуриона" or "Malfurion's Handguards of Triumph", icon = "inv_gauntlets_77b" }
+Bistooltip_items[48143] = { name = ru and "Боевые рукавицы триумфа Рунического Тотема" or "Runetotem's Handguards of Triumph", icon = "inv_gauntlets_78b" }
+Bistooltip_items[48144] = { name = ru and "Головной убор триумфа Рунического Тотема" or "Runetotem's Headpiece of Triumph", icon = "inv_helmet_145b" }
+Bistooltip_items[48145] = { name = ru and "Поножи триумфа Рунического Тотема" or "Runetotem's Leggings of Triumph", icon = "inv_pants_leather_30b" }
+Bistooltip_items[48147] = { name = ru and "Наплеч триумфа Рунического Тотема" or "Runetotem's Spaulders of Triumph", icon = "inv_shoulder_109b" }
+Bistooltip_items[48148] = { name = ru and "Наплеч триумфа Рунического Тотема" or "Runetotem's Spaulders of Triumph", icon = "inv_shoulder_109b" }
+Bistooltip_items[48150] = { name = ru and "Поножи триумфа Рунического Тотема" or "Runetotem's Leggings of Triumph", icon = "inv_pants_leather_30b" }
+Bistooltip_items[48157] = { name = ru and "Наплеч завоеваний Рунического Тотема" or "Runetotem's Spaulders of Conquest", icon = "inv_shoulder_109b" }
+Bistooltip_items[48158] = { name = ru and "Убор завоеваний Малфуриона" or "Malfurion's Cover of Conquest", icon = "inv_helmet_139" }
+Bistooltip_items[48164] = { name = ru and "Убор триумфа Малфуриона" or "Malfurion's Cover of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[48165] = { name = ru and "Брюки триумфа Малфуриона" or "Malfurion's Trousers of Triumph", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[48168] = { name = ru and "Мантия триумфа Малфуриона" or "Malfurion's Mantle of Triumph", icon = "inv_shoulder_89" }
+Bistooltip_items[48169] = { name = ru and "Одежды триумфа Малфуриона" or "Malfurion's Vestments of Triumph", icon = "INV_Chest_Leather_12" }
+Bistooltip_items[48170] = { name = ru and "Брюки триумфа Малфуриона" or "Malfurion's Trousers of Triumph", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[48171] = { name = ru and "Убор триумфа Малфуриона" or "Malfurion's Cover of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[48172] = { name = ru and "Перчатки триумфа Малфуриона" or "Malfurion's Gloves of Triumph", icon = "inv_gauntlets_77b" }
+Bistooltip_items[48173] = { name = ru and "Перчатки триумфа Рунического Тотема" or "Runetotem's Gloves of Triumph", icon = "inv_gauntlets_78b" }
+Bistooltip_items[48174] = { name = ru and "Убор триумфа Рунического Тотема" or "Runetotem's Cover of Triumph", icon = "inv_helmet_145b" }
+Bistooltip_items[48175] = { name = ru and "Брюки триумфа Рунического Тотема" or "Runetotem's Trousers of Triumph", icon = "inv_pants_leather_30b" }
+Bistooltip_items[48176] = { name = ru and "Одежды триумфа Рунического Тотема" or "Runetotem's Vestments of Triumph", icon = "inv_chest_leather_18b" }
+Bistooltip_items[48177] = { name = ru and "Мантия триумфа Рунического Тотема" or "Runetotem's Mantle of Triumph", icon = "inv_shoulder_109b" }
+Bistooltip_items[48180] = { name = ru and "Брюки триумфа Рунического Тотема" or "Runetotem's Trousers of Triumph", icon = "inv_pants_leather_30b" }
+Bistooltip_items[48181] = { name = ru and "Убор триумфа Рунического Тотема" or "Runetotem's Cover of Triumph", icon = "inv_helmet_145b" }
+Bistooltip_items[48184] = { name = ru and "Убор завоеваний Рунического Тотема" or "Runetotem's Cover of Conquest", icon = "inv_helmet_145b" }
+Bistooltip_items[48188] = { name = ru and "Наголовник завоеваний Рунического Тотема" or "Runetotem's Headguard of Conquest", icon = "inv_helmet_145b" }
+Bistooltip_items[48191] = { name = ru and "Наплечные пластины завоеваний Рунического Тотема" or "Runetotem's Shoulderpads of Conquest", icon = "inv_shoulder_109b" }
+Bistooltip_items[48193] = { name = ru and "Боевые перчатки триумфа Рунического Тотема" or "Runetotem's Handgrips of Triumph", icon = "inv_gauntlets_78b" }
+Bistooltip_items[48194] = { name = ru and "Наголовник триумфа Рунического Тотема" or "Runetotem's Headguard of Triumph", icon = "inv_helmet_145b" }
+Bistooltip_items[48195] = { name = ru and "Набедренники триумфа Рунического Тотема" or "Runetotem's Legguards of Triumph", icon = "inv_pants_leather_30b" }
+Bistooltip_items[48196] = { name = ru and "Облачение триумфа Рунического Тотема" or "Runetotem's Raiments of Triumph", icon = "inv_chest_leather_18b" }
+Bistooltip_items[48197] = { name = ru and "Наплечные пластины триумфа Рунического Тотема" or "Runetotem's Shoulderpads of Triumph", icon = "inv_shoulder_109b" }
+Bistooltip_items[48198] = { name = ru and "Наплечные пластины триумфа Рунического Тотема" or "Runetotem's Shoulderpads of Triumph", icon = "inv_shoulder_109b" }
+Bistooltip_items[48199] = { name = ru and "Облачение триумфа Рунического Тотема" or "Runetotem's Raiments of Triumph", icon = "inv_chest_leather_18b" }
+Bistooltip_items[48200] = { name = ru and "Набедренники триумфа Рунического Тотема" or "Runetotem's Legguards of Triumph", icon = "inv_pants_leather_30b" }
+Bistooltip_items[48201] = { name = ru and "Наголовник триумфа Рунического Тотема" or "Runetotem's Headguard of Triumph", icon = "inv_helmet_145b" }
+Bistooltip_items[48202] = { name = ru and "Боевые перчатки триумфа Рунического Тотема" or "Runetotem's Handgrips of Triumph", icon = "inv_gauntlets_78b" }
+Bistooltip_items[48203] = { name = ru and "Боевые перчатки триумфа Малфуриона" or "Malfurion's Handgrips of Triumph", icon = "inv_gauntlets_77b" }
+Bistooltip_items[48204] = { name = ru and "Наголовник триумфа Малфуриона" or "Malfurion's Headguard of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[48205] = { name = ru and "Набедренники триумфа Малфуриона" or "Malfurion's Legguards of Triumph", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[48206] = { name = ru and "Облачение триумфа Малфуриона" or "Malfurion's Raiments of Triumph", icon = "INV_Chest_Leather_12" }
+Bistooltip_items[48207] = { name = ru and "Наплечные пластины триумфа Малфуриона" or "Malfurion's Shoulderpads of Triumph", icon = "inv_shoulder_89" }
+Bistooltip_items[48208] = { name = ru and "Наплечные пластины триумфа Малфуриона" or "Malfurion's Shoulderpads of Triumph", icon = "inv_shoulder_89" }
+Bistooltip_items[48209] = { name = ru and "Облачение триумфа Малфуриона" or "Malfurion's Raiments of Triumph", icon = "INV_Chest_Leather_12" }
+Bistooltip_items[48210] = { name = ru and "Набедренники триумфа Малфуриона" or "Malfurion's Legguards of Triumph", icon = "INV_Pants_Leather_28" }
+Bistooltip_items[48211] = { name = ru and "Наголовник триумфа Малфуриона" or "Malfurion's Headguard of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[48212] = { name = ru and "Боевые перчатки триумфа Малфуриона" or "Malfurion's Handgrips of Triumph", icon = "inv_gauntlets_77b" }
+Bistooltip_items[48214] = { name = ru and "Наголовник завоеваний Малфуриона" or "Malfurion's Headguard of Conquest", icon = "inv_helmet_139" }
+Bistooltip_items[48217] = { name = ru and "Наплечные пластины завоеваний Малфуриона" or "Malfurion's Shoulderpads of Conquest", icon = "inv_shoulder_89" }
+Bistooltip_items[48219] = { name = ru and "Кираса завоеваний ван Клифа" or "VanCleef's Breastplate of Conquest", icon = "inv_chest_leather_14" }
+Bistooltip_items[48222] = { name = ru and "Рукавицы завоеваний ван Клифа" or "VanCleef's Gauntlets of Conquest", icon = "inv_gauntlets_77a" }
+Bistooltip_items[48223] = { name = ru and "Кираса триумфа ван Клифа" or "VanCleef's Breastplate of Triumph", icon = "inv_chest_leather_14" }
+Bistooltip_items[48224] = { name = ru and "Рукавицы триумфа ван Клифа" or "VanCleef's Gauntlets of Triumph", icon = "inv_gauntlets_77a" }
+Bistooltip_items[48225] = { name = ru and "Полный шлем триумфа ван Клифа" or "VanCleef's Helmet of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[48226] = { name = ru and "Ножные латы триумфа ван Клифа" or "VanCleef's Legplates of Triumph", icon = "inv_pants_leather_28" }
+Bistooltip_items[48227] = { name = ru and "Наплечье триумфа ван Клифа" or "VanCleef's Pauldrons of Triumph", icon = "inv_shoulder_89" }
+Bistooltip_items[48228] = { name = ru and "Наплечье триумфа ван Клифа" or "VanCleef's Pauldrons of Triumph", icon = "inv_shoulder_89" }
+Bistooltip_items[48229] = { name = ru and "Ножные латы триумфа ван Клифа" or "VanCleef's Legplates of Triumph", icon = "inv_pants_leather_28" }
+Bistooltip_items[48230] = { name = ru and "Полный шлем триумфа ван Клифа" or "VanCleef's Helmet of Triumph", icon = "inv_helmet_139" }
+Bistooltip_items[48231] = { name = ru and "Рукавицы триумфа ван Клифа" or "VanCleef's Gauntlets of Triumph", icon = "inv_gauntlets_77a" }
+Bistooltip_items[48232] = { name = ru and "Кираса триумфа ван Клифа" or "VanCleef's Breastplate of Triumph", icon = "inv_chest_leather_14" }
+Bistooltip_items[48233] = { name = ru and "Кираса триумфа Гароны" or "Garona's Breastplate of Triumph", icon = "inv_chest_leather_18a" }
+Bistooltip_items[48234] = { name = ru and "Рукавицы триумфа Гароны" or "Garona's Gauntlets of Triumph", icon = "inv_gauntlets_78a" }
+Bistooltip_items[48235] = { name = ru and "Полный шлем триумфа Гароны" or "Garona's Helmet of Triumph", icon = "inv_helmet_145a" }
+Bistooltip_items[48236] = { name = ru and "Ножные латы триумфа Гароны" or "Garona's Legplates of Triumph", icon = "inv_pants_leather_30a" }
+Bistooltip_items[48237] = { name = ru and "Наплечье триумфа Гароны" or "Garona's Pauldrons of Triumph", icon = "inv_shoulder_109a" }
+Bistooltip_items[48238] = { name = ru and "Наплечье триумфа Гароны" or "Garona's Pauldrons of Triumph", icon = "inv_shoulder_109a" }
+Bistooltip_items[48239] = { name = ru and "Ножные латы триумфа Гароны" or "Garona's Legplates of Triumph", icon = "inv_pants_leather_30a" }
+Bistooltip_items[48240] = { name = ru and "Полный шлем триумфа Гароны" or "Garona's Helmet of Triumph", icon = "inv_helmet_145a" }
+Bistooltip_items[48241] = { name = ru and "Рукавицы триумфа Гароны" or "Garona's Gauntlets of Triumph", icon = "inv_gauntlets_78a" }
+Bistooltip_items[48242] = { name = ru and "Кираса триумфа Гароны" or "Garona's Breastplate of Triumph", icon = "inv_chest_leather_18a" }
+Bistooltip_items[48243] = { name = ru and "Кираса завоеваний Гароны" or "Garona's Breastplate of Conquest", icon = "inv_chest_leather_18a" }
+Bistooltip_items[48244] = { name = ru and "Рукавицы завоеваний Гароны" or "Garona's Gauntlets of Conquest", icon = "inv_gauntlets_78a" }
+Bistooltip_items[48251] = { name = ru and "Мундир завоеваний Ветрокрылых" or "Windrunner's Tunic of Conquest", icon = "inv_chest_mail_07" }
+Bistooltip_items[48253] = { name = ru and "Наплеч завоеваний Ветрокрылых" or "Windrunner's Spaulders of Conquest", icon = "inv_shoulder_107" }
+Bistooltip_items[48255] = { name = ru and "Мундир триумфа Ветрокрылых" or "Windrunner's Tunic of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48256] = { name = ru and "Боевые рукавицы триумфа Ветрокрылых" or "Windrunner's Handguards of Triumph", icon = "inv_gauntlets_56" }
+Bistooltip_items[48257] = { name = ru and "Головной убор триумфа Ветрокрылых" or "Windrunner's Headpiece of Triumph", icon = "INV_HELMET_95" }
+Bistooltip_items[48258] = { name = ru and "Набедренники триумфа Ветрокрылых" or "Windrunner's Legguards of Triumph", icon = "inv_pants_mail_25" }
+Bistooltip_items[48259] = { name = ru and "Наплеч триумфа Ветрокрылых" or "Windrunner's Spaulders of Triumph", icon = "inv_shoulder_107" }
+Bistooltip_items[48260] = { name = ru and "Наплеч триумфа Ветрокрылых" or "Windrunner's Spaulders of Triumph", icon = "inv_shoulder_107" }
+Bistooltip_items[48261] = { name = ru and "Набедренники триумфа Ветрокрылых" or "Windrunner's Legguards of Triumph", icon = "inv_pants_mail_25" }
+Bistooltip_items[48262] = { name = ru and "Головной убор триумфа Ветрокрылых" or "Windrunner's Headpiece of Triumph", icon = "INV_HELMET_95" }
+Bistooltip_items[48263] = { name = ru and "Боевые рукавицы триумфа Ветрокрылых" or "Windrunner's Handguards of Triumph", icon = "inv_gauntlets_56" }
+Bistooltip_items[48264] = { name = ru and "Мундир триумфа Ветрокрылых" or "Windrunner's Tunic of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48265] = { name = ru and "Мундир триумфа Ветрокрылых" or "Windrunner's Tunic of Triumph", icon = "INV_CHEST_MAIL_03" }
+Bistooltip_items[48266] = { name = ru and "Боевые рукавицы триумфа Ветрокрылых" or "Windrunner's Handguards of Triumph", icon = "inv_gauntlets_80" }
+Bistooltip_items[48267] = { name = ru and "Головной убор триумфа Ветрокрылых" or "Windrunner's Headpiece of Triumph", icon = "inv_helmet_100" }
+Bistooltip_items[48268] = { name = ru and "Набедренники триумфа Ветрокрылых" or "Windrunner's Legguards of Triumph", icon = "inv_pants_mail_24" }
+Bistooltip_items[48269] = { name = ru and "Наплеч триумфа Ветрокрылых" or "Windrunner's Spaulders of Triumph", icon = "inv_shoulder_100" }
+Bistooltip_items[48270] = { name = ru and "Наплеч триумфа Ветрокрылых" or "Windrunner's Spaulders of Triumph", icon = "inv_shoulder_100" }
+Bistooltip_items[48271] = { name = ru and "Набедренники триумфа Ветрокрылых" or "Windrunner's Legguards of Triumph", icon = "inv_pants_mail_24" }
+Bistooltip_items[48272] = { name = ru and "Головной убор триумфа Ветрокрылых" or "Windrunner's Headpiece of Triumph", icon = "inv_helmet_100" }
+Bistooltip_items[48273] = { name = ru and "Боевые рукавицы триумфа Ветрокрылых" or "Windrunner's Handguards of Triumph", icon = "inv_gauntlets_80" }
+Bistooltip_items[48274] = { name = ru and "Мундир триумфа Ветрокрылых" or "Windrunner's Tunic of Triumph", icon = "INV_CHEST_MAIL_03" }
+Bistooltip_items[48275] = { name = ru and "Мундир завоеваний Ветрокрылых" or "Windrunner's Tunic of Conquest", icon = "INV_CHEST_MAIL_03" }
+Bistooltip_items[48279] = { name = ru and "Наплеч завоеваний Ветрокрылых" or "Windrunner's Spaulders of Conquest", icon = "inv_shoulder_100" }
+Bistooltip_items[48285] = { name = ru and "Мундир триумфа Нобундо" or "Nobundo's Tunic of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48287] = { name = ru and "Головной убор триумфа Нобундо" or "Nobundo's Headpiece of Triumph", icon = "inv_helmet_95" }
+Bistooltip_items[48290] = { name = ru and "Наплеч триумфа Нобундо" or "Nobundo's Spaulders of Triumph", icon = "inv_shoulder_107" }
+Bistooltip_items[48291] = { name = ru and "Набедренники триумфа Нобундо" or "Nobundo's Legguards of Triumph", icon = "inv_pants_mail_25" }
+Bistooltip_items[48292] = { name = ru and "Головной убор триумфа Нобундо" or "Nobundo's Headpiece of Triumph", icon = "inv_helmet_95" }
+Bistooltip_items[48293] = { name = ru and "Боевые рукавицы триумфа Нобундо" or "Nobundo's Handguards of Triumph", icon = "inv_gauntlets_73" }
+Bistooltip_items[48294] = { name = ru and "Мундир триумфа Нобундо" or "Nobundo's Tunic of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48300] = { name = ru and "Мундир триумфа Тралла" or "Thrall's Tunic of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48302] = { name = ru and "Головной убор триумфа Тралла" or "Thrall's Headpiece of Triumph", icon = "inv_helmet_100" }
+Bistooltip_items[48305] = { name = ru and "Мундир триумфа Тралла" or "Thrall's Tunic of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48306] = { name = ru and "Боевые рукавицы триумфа Тралла" or "Thrall's Handguards of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48307] = { name = ru and "Головной убор триумфа Тралла" or "Thrall's Headpiece of Triumph", icon = "inv_helmet_100" }
+Bistooltip_items[48308] = { name = ru and "Набедренники триумфа Тралла" or "Thrall's Legguards of Triumph", icon = "inv_pants_mail_28" }
+Bistooltip_items[48309] = { name = ru and "Наплеч триумфа Тралла" or "Thrall's Spaulders of Triumph", icon = "INV_SHOULDER_67" }
+Bistooltip_items[48310] = { name = ru and "Хауберк завоеваний Нобундо" or "Nobundo's Hauberk of Conquest", icon = "inv_chest_mail_07" }
+Bistooltip_items[48312] = { name = ru and "Перчатки завоеваний Нобундо" or "Nobundo's Gloves of Conquest", icon = "inv_gauntlets_73" }
+Bistooltip_items[48316] = { name = ru and "Хауберк триумфа Нобундо" or "Nobundo's Hauberk of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48317] = { name = ru and "Перчатки триумфа Нобундо" or "Nobundo's Gloves of Triumph", icon = "inv_gauntlets_73" }
+Bistooltip_items[48319] = { name = ru and "Килт триумфа Нобундо" or "Nobundo's Kilt of Triumph", icon = "inv_pants_mail_25" }
+Bistooltip_items[48321] = { name = ru and "Наплечные пластины триумфа Нобундо" or "Nobundo's Shoulderpads of Triumph", icon = "inv_shoulder_107" }
+Bistooltip_items[48322] = { name = ru and "Килт триумфа Нобундо" or "Nobundo's Kilt of Triumph", icon = "inv_pants_mail_25" }
+Bistooltip_items[48323] = { name = ru and "Шлем триумфа Нобундо" or "Nobundo's Helm of Triumph", icon = "inv_helmet_95" }
+Bistooltip_items[48324] = { name = ru and "Перчатки триумфа Нобундо" or "Nobundo's Gloves of Triumph", icon = "inv_gauntlets_73" }
+Bistooltip_items[48325] = { name = ru and "Хауберк триумфа Нобундо" or "Nobundo's Hauberk of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48326] = { name = ru and "Хауберк триумфа Тралла" or "Thrall's Hauberk of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48327] = { name = ru and "Перчатки триумфа Тралла" or "Thrall's Gloves of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48328] = { name = ru and "Шлем триумфа Тралла" or "Thrall's Helm of Triumph", icon = "inv_helmet_100" }
+Bistooltip_items[48329] = { name = ru and "Килт триумфа Тралла" or "Thrall's Kilt of Triumph", icon = "inv_pants_mail_28" }
+Bistooltip_items[48330] = { name = ru and "Наплечные пластины триумфа Тралла" or "Thrall's Shoulderpads of Triumph", icon = "INV_SHOULDER_67" }
+Bistooltip_items[48332] = { name = ru and "Килт триумфа Тралла" or "Thrall's Kilt of Triumph", icon = "inv_pants_mail_28" }
+Bistooltip_items[48334] = { name = ru and "Перчатки триумфа Тралла" or "Thrall's Gloves of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48335] = { name = ru and "Хауберк триумфа Тралла" or "Thrall's Hauberk of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48336] = { name = ru and "Хауберк завоеваний Тралла" or "Thrall's Hauberk of Conquest", icon = "inv_chest_mail_07" }
+Bistooltip_items[48337] = { name = ru and "Перчатки завоеваний Тралла" or "Thrall's Gloves of Conquest", icon = "inv_gauntlets_53" }
+Bistooltip_items[48345] = { name = ru and "Наплечные щитки завоеваний Нобундо" or "Nobundo's Shoulderguards of Conquest", icon = "inv_shoulder_107" }
+Bistooltip_items[48346] = { name = ru and "Нагрудный доспех триумфа Нобундо" or "Nobundo's Chestguard of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48348] = { name = ru and "Большой шлем триумфа Нобундо" or "Nobundo's Faceguard of Triumph", icon = "inv_helmet_95" }
+Bistooltip_items[48349] = { name = ru and "Боевой килт триумфа Нобундо" or "Nobundo's War-Kilt of Triumph", icon = "inv_pants_mail_25" }
+Bistooltip_items[48350] = { name = ru and "Наплечные щитки триумфа Нобундо" or "Nobundo's Shoulderguards of Triumph", icon = "inv_shoulder_107" }
+Bistooltip_items[48351] = { name = ru and "Наплечные щитки триумфа Нобундо" or "Nobundo's Shoulderguards of Triumph", icon = "inv_shoulder_107" }
+Bistooltip_items[48352] = { name = ru and "Боевой килт триумфа Нобундо" or "Nobundo's War-Kilt of Triumph", icon = "inv_pants_mail_25" }
+Bistooltip_items[48353] = { name = ru and "Большой шлем триумфа Нобундо" or "Nobundo's Faceguard of Triumph", icon = "inv_helmet_95" }
+Bistooltip_items[48354] = { name = ru and "Захваты триумфа Нобундо" or "Nobundo's Grips of Triumph", icon = "inv_gauntlets_73" }
+Bistooltip_items[48355] = { name = ru and "Нагрудный доспех триумфа Нобундо" or "Nobundo's Chestguard of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48356] = { name = ru and "Нагрудный доспех триумфа Тралла" or "Thrall's Chestguard of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48357] = { name = ru and "Захваты триумфа Тралла" or "Thrall's Grips of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48358] = { name = ru and "Большой шлем триумфа Тралла" or "Thrall's Faceguard of Triumph", icon = "inv_helmet_100" }
+Bistooltip_items[48359] = { name = ru and "Боевой килт триумфа Тралла" or "Thrall's War-Kilt of Triumph", icon = "inv_pants_mail_28" }
+Bistooltip_items[48360] = { name = ru and "Наплечные щитки триумфа Тралла" or "Thrall's Shoulderguards of Triumph", icon = "INV_SHOULDER_67" }
+Bistooltip_items[48361] = { name = ru and "Наплечные щитки триумфа Тралла" or "Thrall's Shoulderguards of Triumph", icon = "INV_SHOULDER_67" }
+Bistooltip_items[48362] = { name = ru and "Боевой килт триумфа Тралла" or "Thrall's War-Kilt of Triumph", icon = "inv_pants_mail_28" }
+Bistooltip_items[48363] = { name = ru and "Большой шлем триумфа Тралла" or "Thrall's Faceguard of Triumph", icon = "inv_helmet_100" }
+Bistooltip_items[48365] = { name = ru and "Нагрудный доспех триумфа Тралла" or "Thrall's Chestguard of Triumph", icon = "inv_chest_mail_07" }
+Bistooltip_items[48370] = { name = ru and "Наплечные щитки завоеваний Тралла" or "Thrall's Shoulderguards of Conquest", icon = "INV_SHOULDER_67" }
+Bistooltip_items[48376] = { name = ru and "Боевой доспех триумфа Ринна" or "Wrynn's Battleplate of Triumph", icon = "inv_chest_plate_25" }
+Bistooltip_items[48377] = { name = ru and "Рукавицы триумфа Ринна" or "Wrynn's Gauntlets of Triumph", icon = "inv_gauntlets_62" }
+Bistooltip_items[48378] = { name = ru and "Полный шлем триумфа Ринна" or "Wrynn's Helmet of Triumph", icon = "inv_helmet_23" }
+Bistooltip_items[48379] = { name = ru and "Ножные латы триумфа Ринна" or "Wrynn's Legplates of Triumph", icon = "INV_Pants_Plate_24" }
+Bistooltip_items[48380] = { name = ru and "Латные наплечники триумфа Ринна" or "Wrynn's Shoulderplates of Triumph", icon = "inv_shoulder_20" }
+Bistooltip_items[48381] = { name = ru and "Латные наплечники триумфа Ринна" or "Wrynn's Shoulderplates of Triumph", icon = "inv_shoulder_20" }
+Bistooltip_items[48382] = { name = ru and "Ножные латы триумфа Ринна" or "Wrynn's Legplates of Triumph", icon = "INV_Pants_Plate_24" }
+Bistooltip_items[48383] = { name = ru and "Полный шлем триумфа Ринна" or "Wrynn's Helmet of Triumph", icon = "inv_helmet_23" }
+Bistooltip_items[48384] = { name = ru and "Рукавицы триумфа Ринна" or "Wrynn's Gauntlets of Triumph", icon = "inv_gauntlets_62" }
+Bistooltip_items[48385] = { name = ru and "Боевой доспех триумфа Ринна" or "Wrynn's Battleplate of Triumph", icon = "inv_chest_plate_25" }
+Bistooltip_items[48391] = { name = ru and "Боевой доспех триумфа Адского Крика" or "Hellscream's Battleplate of Triumph", icon = "inv_chest_plate_23" }
+Bistooltip_items[48392] = { name = ru and "Рукавицы триумфа Адского Крика" or "Hellscream's Gauntlets of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48393] = { name = ru and "Полный шлем триумфа Адского Крика" or "Hellscream's Helmet of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48394] = { name = ru and "Ножные латы триумфа Адского Крика" or "Hellscream's Legplates of Triumph", icon = "inv_pants_plate_30" }
+Bistooltip_items[48395] = { name = ru and "Латные наплечники триумфа Адского Крика" or "Hellscream's Shoulderplates of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48396] = { name = ru and "Боевой доспех триумфа Адского Крика" or "Hellscream's Battleplate of Triumph", icon = "inv_chest_plate_23" }
+Bistooltip_items[48397] = { name = ru and "Рукавицы триумфа Адского Крика" or "Hellscream's Gauntlets of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48398] = { name = ru and "Полный шлем триумфа Адского Крика" or "Hellscream's Helmet of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48399] = { name = ru and "Ножные латы триумфа Адского Крика" or "Hellscream's Legplates of Triumph", icon = "inv_pants_plate_30" }
+Bistooltip_items[48400] = { name = ru and "Латные наплечники триумфа Адского Крика" or "Hellscream's Shoulderplates of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48429] = { name = ru and "Великий шлем завоеваний Ринна" or "Wrynn's Greathelm of Conquest", icon = "inv_helmet_23" }
+Bistooltip_items[48430] = { name = ru and "Великий шлем триумфа Ринна" or "Wrynn's Greathelm of Triumph", icon = "inv_helmet_23" }
+Bistooltip_items[48433] = { name = ru and "Великий шлем триумфа Ринна" or "Wrynn's Greathelm of Triumph", icon = "inv_helmet_23" }
+Bistooltip_items[48445] = { name = ru and "Набедренники завоеваний Ринна" or "Wrynn's Legguards of Conquest", icon = "inv_pants_plate_24" }
+Bistooltip_items[48446] = { name = ru and "Набедренники триумфа Ринна" or "Wrynn's Legguards of Triumph", icon = "inv_pants_plate_24" }
+Bistooltip_items[48447] = { name = ru and "Набедренники триумфа Ринна" or "Wrynn's Legguards of Triumph", icon = "inv_pants_plate_24" }
+Bistooltip_items[48450] = { name = ru and "Кираса триумфа Ринна" or "Wrynn's Breastplate of Triumph", icon = "inv_chest_plate_25" }
+Bistooltip_items[48451] = { name = ru and "Кираса триумфа Ринна" or "Wrynn's Breastplate of Triumph", icon = "inv_chest_plate_25" }
+Bistooltip_items[48452] = { name = ru and "Боевые рукавицы триумфа Ринна" or "Wrynn's Handguards of Triumph", icon = "inv_gauntlets_62" }
+Bistooltip_items[48453] = { name = ru and "Боевые рукавицы триумфа Ринна" or "Wrynn's Handguards of Triumph", icon = "inv_gauntlets_62" }
+Bistooltip_items[48454] = { name = ru and "Наплечье триумфа Ринна" or "Wrynn's Pauldrons of Triumph", icon = "inv_shoulder_20" }
+Bistooltip_items[48455] = { name = ru and "Наплечье триумфа Ринна" or "Wrynn's Pauldrons of Triumph", icon = "inv_shoulder_20" }
+Bistooltip_items[48458] = { name = ru and "Великий шлем завоеваний Адского Крика" or "Hellscream's Greathelm of Conquest", icon = "inv_helmet_98" }
+Bistooltip_items[48459] = { name = ru and "Набедренники завоеваний Адского Крика" or "Hellscream's Legguards of Conquest", icon = "inv_pants_plate_30" }
+Bistooltip_items[48461] = { name = ru and "Кираса триумфа Адского Крика" or "Hellscream's Breastplate of Triumph", icon = "inv_chest_plate_23" }
+Bistooltip_items[48462] = { name = ru and "Боевые рукавицы триумфа Адского Крика" or "Hellscream's Handguards of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48463] = { name = ru and "Великий шлем триумфа Адского Крика" or "Hellscream's Greathelm of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48464] = { name = ru and "Набедренники триумфа Адского Крика" or "Hellscream's Legguards of Triumph", icon = "inv_pants_plate_30" }
+Bistooltip_items[48465] = { name = ru and "Наплечье триумфа Адского Крика" or "Hellscream's Pauldrons of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48466] = { name = ru and "Кираса триумфа Адского Крика" or "Hellscream's Breastplate of Triumph", icon = "inv_chest_plate_23" }
+Bistooltip_items[48467] = { name = ru and "Боевые рукавицы триумфа Адского Крика" or "Hellscream's Handguards of Triumph", icon = "inv_gauntlets_53" }
+Bistooltip_items[48468] = { name = ru and "Великий шлем триумфа Адского Крика" or "Hellscream's Greathelm of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48469] = { name = ru and "Набедренники триумфа Адского Крика" or "Hellscream's Legguards of Triumph", icon = "inv_pants_plate_30" }
+Bistooltip_items[48470] = { name = ru and "Наплечье триумфа Адского Крика" or "Hellscream's Pauldrons of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48478] = { name = ru and "Латные наплечники завоеваний Тассариана" or "Thassarian's Shoulderplates of Conquest", icon = "inv_shoulder_04" }
+Bistooltip_items[48480] = { name = ru and "Рукавицы завоеваний Тассариана" or "Thassarian's Gauntlets of Conquest", icon = "inv_gauntlets_75" }
+Bistooltip_items[48481] = { name = ru and "Боевой доспех триумфа Тассариана" or "Thassarian's Battleplate of Triumph", icon = "inv_chest_plate_24" }
+Bistooltip_items[48482] = { name = ru and "Рукавицы триумфа Тассариана" or "Thassarian's Gauntlets of Triumph", icon = "inv_gauntlets_75" }
+Bistooltip_items[48483] = { name = ru and "Полный шлем триумфа Тассариана" or "Thassarian's Helmet of Triumph", icon = "inv_helmet_08" }
+Bistooltip_items[48484] = { name = ru and "Ножные латы триумфа Тассариана" or "Thassarian's Legplates of Triumph", icon = "inv_pants_plate_27" }
+Bistooltip_items[48485] = { name = ru and "Латные наплечники триумфа Тассариана" or "Thassarian's Shoulderplates of Triumph", icon = "inv_shoulder_04" }
+Bistooltip_items[48486] = { name = ru and "Латные наплечники триумфа Тассариана" or "Thassarian's Shoulderplates of Triumph", icon = "inv_shoulder_04" }
+Bistooltip_items[48487] = { name = ru and "Ножные латы триумфа Тассариана" or "Thassarian's Legplates of Triumph", icon = "inv_pants_plate_27" }
+Bistooltip_items[48488] = { name = ru and "Полный шлем триумфа Тассариана" or "Thassarian's Helmet of Triumph", icon = "inv_helmet_08" }
+Bistooltip_items[48489] = { name = ru and "Рукавицы триумфа Тассариана" or "Thassarian's Gauntlets of Triumph", icon = "inv_gauntlets_75" }
+Bistooltip_items[48490] = { name = ru and "Боевой доспех триумфа Тассариана" or "Thassarian's Battleplate of Triumph", icon = "inv_chest_plate_24" }
+Bistooltip_items[48491] = { name = ru and "Боевой доспех триумфа Кольтиры" or "Koltira's Battleplate of Triumph", icon = "inv_chest_plate_24" }
+Bistooltip_items[48492] = { name = ru and "Рукавицы триумфа Кольтиры" or "Koltira's Gauntlets of Triumph", icon = "inv_gauntlets_62" }
+Bistooltip_items[48493] = { name = ru and "Полный шлем триумфа Кольтиры" or "Koltira's Helmet of Triumph", icon = "inv_helmet_130" }
+Bistooltip_items[48494] = { name = ru and "Ножные латы триумфа Кольтиры" or "Koltira's Legplates of Triumph", icon = "inv_pants_plate_25" }
+Bistooltip_items[48495] = { name = ru and "Латные наплечники триумфа Кольтиры" or "Koltira's Shoulderplates of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48496] = { name = ru and "Латные наплечники триумфа Кольтиры" or "Koltira's Shoulderplates of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48497] = { name = ru and "Ножные латы триумфа Кольтиры" or "Koltira's Legplates of Triumph", icon = "inv_pants_plate_25" }
+Bistooltip_items[48498] = { name = ru and "Полный шлем триумфа Кольтиры" or "Koltira's Helmet of Triumph", icon = "inv_helmet_130" }
+Bistooltip_items[48499] = { name = ru and "Рукавицы триумфа Кольтиры" or "Koltira's Gauntlets of Triumph", icon = "inv_gauntlets_62" }
+Bistooltip_items[48500] = { name = ru and "Боевой доспех триумфа Кольтиры" or "Koltira's Battleplate of Triumph", icon = "inv_chest_plate_24" }
+Bistooltip_items[48502] = { name = ru and "Рукавицы завоеваний Кольтиры" or "Koltira's Gauntlets of Conquest", icon = "inv_gauntlets_62" }
+Bistooltip_items[48505] = { name = ru and "Латные наплечники завоеваний Кольтиры" or "Koltira's Shoulderplates of Conquest", icon = "inv_shoulder_73" }
+Bistooltip_items[48529] = { name = ru and "Большой шлем завоевания Тассариана" or "Thassarian's Faceguard of Conquest", icon = "inv_helmet_08" }
+Bistooltip_items[48535] = { name = ru and "Наплечье завоевания Тассариана" or "Thassarian's Pauldrons of Conquest", icon = "inv_shoulder_04" }
+Bistooltip_items[48537] = { name = ru and "Боевые рукавицы завоеваний Тассариана" or "Thassarian's Handguards of Conquest", icon = "inv_gauntlets_75" }
+Bistooltip_items[48539] = { name = ru and "Боевые рукавицы триумфа Тассариана" or "Thassarian's Handguards of Triumph", icon = "inv_gauntlets_75" }
+Bistooltip_items[48540] = { name = ru and "Большой шлем триумфа Тассариана" or "Thassarian's Faceguard of Triumph", icon = "inv_helmet_08" }
+Bistooltip_items[48541] = { name = ru and "Набедренники триумфа Тассариана" or "Thassarian's Legguards of Triumph", icon = "inv_pants_plate_27" }
+Bistooltip_items[48542] = { name = ru and "Наплечье триумфа Тассариана" or "Thassarian's Pauldrons of Triumph", icon = "inv_shoulder_04" }
+Bistooltip_items[48543] = { name = ru and "Наплечье триумфа Тассариана" or "Thassarian's Pauldrons of Triumph", icon = "inv_shoulder_04" }
+Bistooltip_items[48544] = { name = ru and "Набедренники триумфа Тассариана" or "Thassarian's Legguards of Triumph", icon = "inv_pants_plate_27" }
+Bistooltip_items[48545] = { name = ru and "Большой шлем триумфа Тассариана" or "Thassarian's Faceguard of Triumph", icon = "inv_helmet_08" }
+Bistooltip_items[48546] = { name = ru and "Боевые рукавицы триумфа Тассариана" or "Thassarian's Handguards of Triumph", icon = "inv_gauntlets_75" }
+Bistooltip_items[48547] = { name = ru and "Нагрудный доспех триумфа Тассариана" or "Thassarian's Chestguard of Triumph", icon = "inv_chest_plate_24" }
+Bistooltip_items[48548] = { name = ru and "Нагрудный доспех триумфа Кольтиры" or "Koltira's Chestguard of Triumph", icon = "inv_chest_plate_24" }
+Bistooltip_items[48549] = { name = ru and "Боевые рукавицы триумфа Кольтиры" or "Koltira's Handguards of Triumph", icon = "INV_Gauntlets_62" }
+Bistooltip_items[48550] = { name = ru and "Большой шлем триумфа Кольтиры" or "Koltira's Faceguard of Triumph", icon = "inv_helmet_130" }
+Bistooltip_items[48551] = { name = ru and "Набедренники триумфа Кольтиры" or "Koltira's Legguards of Triumph", icon = "inv_pants_plate_25" }
+Bistooltip_items[48552] = { name = ru and "Наплечье триумфа Кольтиры" or "Koltira's Pauldrons of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48553] = { name = ru and "Наплечье триумфа Кольтиры" or "Koltira's Pauldrons of Triumph", icon = "inv_shoulder_73" }
+Bistooltip_items[48554] = { name = ru and "Набедренники триумфа Кольтиры" or "Koltira's Legguards of Triumph", icon = "inv_pants_plate_25" }
+Bistooltip_items[48555] = { name = ru and "Большой шлем триумфа Кольтиры" or "Koltira's Faceguard of Triumph", icon = "inv_helmet_130" }
+Bistooltip_items[48556] = { name = ru and "Боевые рукавицы триумфа Кольтиры" or "Koltira's Handguards of Triumph", icon = "INV_Gauntlets_62" }
+Bistooltip_items[48559] = { name = ru and "Боевые рукавицы завоевания Кольтиры" or "Koltira's Handguards of Conquest", icon = "INV_Gauntlets_62" }
+Bistooltip_items[48560] = { name = ru and "Большой шлем завоевания Кольтиры" or "Koltira's Faceguard of Conquest", icon = "inv_helmet_130" }
+Bistooltip_items[48562] = { name = ru and "Наплечье завоевания Кольтиры" or "Koltira's Pauldrons of Conquest", icon = "inv_shoulder_73" }
+Bistooltip_items[48564] = { name = ru and "Головной убор завоеваний Туралиона" or "Turalyon's Headpiece of Conquest", icon = "inv_helmet_25" }
+Bistooltip_items[48576] = { name = ru and "Перчатки триумфа Туралиона" or "Turalyon's Gloves of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48577] = { name = ru and "Головной убор триумфа Туралиона" or "Turalyon's Headpiece of Triumph", icon = "inv_helmet_25" }
+Bistooltip_items[48579] = { name = ru and "Наплеч триумфа Туралиона" or "Turalyon's Spaulders of Triumph", icon = "inv_shoulder_30" }
+Bistooltip_items[48580] = { name = ru and "Наплеч триумфа Туралиона" or "Turalyon's Spaulders of Triumph", icon = "inv_shoulder_30" }
+Bistooltip_items[48582] = { name = ru and "Головной убор триумфа Туралиона" or "Turalyon's Headpiece of Triumph", icon = "inv_helmet_25" }
+Bistooltip_items[48583] = { name = ru and "Перчатки триумфа Туралиона" or "Turalyon's Gloves of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48585] = { name = ru and "Наплеч триумфа Лиадрин" or "Liadrin's Spaulders of Triumph", icon = "inv_shoulder_62" }
+Bistooltip_items[48587] = { name = ru and "Головной убор триумфа Лиадрин" or "Liadrin's Headpiece of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48588] = { name = ru and "Перчатки триумфа Лиадрин" or "Liadrin's Gloves of Triumph", icon = "inv_gauntlets_65" }
+Bistooltip_items[48590] = { name = ru and "Наплеч триумфа Лиадрин" or "Liadrin's Spaulders of Triumph", icon = "inv_shoulder_62" }
+Bistooltip_items[48592] = { name = ru and "Головной убор триумфа Лиадрин" or "Liadrin's Headpiece of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48593] = { name = ru and "Перчатки триумфа Лиадрин" or "Liadrin's Gloves of Triumph", icon = "inv_gauntlets_65" }
+Bistooltip_items[48597] = { name = ru and "Головной убор завоеваний Лиадрин" or "Liadrin's Headpiece of Conquest", icon = "inv_helmet_98" }
+Bistooltip_items[48606] = { name = ru and "Латные наплечники завоеваний Туралиона" or "Turalyon's Shoulderplates of Conquest", icon = "inv_shoulder_30" }
+Bistooltip_items[48608] = { name = ru and "Рукавицы триумфа Туралиона" or "Turalyon's Gauntlets of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48611] = { name = ru and "Латные наплечники триумфа Туралиона" or "Turalyon's Shoulderplates of Triumph", icon = "inv_shoulder_30" }
+Bistooltip_items[48612] = { name = ru and "Латные наплечники триумфа Туралиона" or "Turalyon's Shoulderplates of Triumph", icon = "inv_shoulder_30" }
+Bistooltip_items[48613] = { name = ru and "Ножные латы триумфа Туралиона" or "Turalyon's Legplates of Triumph", icon = "inv_pants_plate_29" }
+Bistooltip_items[48614] = { name = ru and "Шлем триумфа Туралиона" or "Turalyon's Helm of Triumph", icon = "inv_helmet_25" }
+Bistooltip_items[48615] = { name = ru and "Рукавицы триумфа Туралиона" or "Turalyon's Gauntlets of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48616] = { name = ru and "Боевой доспех триумфа Туралиона" or "Turalyon's Battleplate of Triumph", icon = "inv_chest_plate_22" }
+Bistooltip_items[48617] = { name = ru and "Боевой доспех триумфа Лиадрин" or "Liadrin's Battleplate of Triumph", icon = "inv_chest_plate_23" }
+Bistooltip_items[48618] = { name = ru and "Рукавицы триумфа Лиадрин" or "Liadrin's Gauntlets of Triumph", icon = "inv_gauntlets_65" }
+Bistooltip_items[48619] = { name = ru and "Шлем триумфа Лиадрин" or "Liadrin's Helm of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48620] = { name = ru and "Ножные латы триумфа Лиадрин" or "Liadrin's Legplates of Triumph", icon = "inv_pants_plate_30" }
+Bistooltip_items[48621] = { name = ru and "Латные наплечники триумфа Лиадрин" or "Liadrin's Shoulderplates of Triumph", icon = "inv_shoulder_62" }
+Bistooltip_items[48622] = { name = ru and "Латные наплечники триумфа Лиадрин" or "Liadrin's Shoulderplates of Triumph", icon = "inv_shoulder_62" }
+Bistooltip_items[48625] = { name = ru and "Рукавицы триумфа Лиадрин" or "Liadrin's Gauntlets of Triumph", icon = "inv_gauntlets_65" }
+Bistooltip_items[48627] = { name = ru and "Латные наплечники завоеваний Лиадрин" or "Liadrin's Shoulderplates of Conquest", icon = "inv_shoulder_62" }
+Bistooltip_items[48633] = { name = ru and "Боевые рукавицы завоеваний Туралиона" or "Turalyon's Handguards of Conquest", icon = "inv_gauntlets_79" }
+Bistooltip_items[48634] = { name = ru and "Большой шлем завоеваний Туралиона" or "Turalyon's Faceguard of Conquest", icon = "inv_helmet_25" }
+Bistooltip_items[48636] = { name = ru and "Наплечные щитки завоеваний Туралиона" or "Turalyon's Shoulderguards of Conquest", icon = "inv_shoulder_30" }
+Bistooltip_items[48637] = { name = ru and "Наплечные щитки триумфа Туралиона" or "Turalyon's Shoulderguards of Triumph", icon = "inv_shoulder_30" }
+Bistooltip_items[48638] = { name = ru and "Набедренники триумфа Туралиона" or "Turalyon's Legguards of Triumph", icon = "inv_pants_plate_29" }
+Bistooltip_items[48639] = { name = ru and "Большой шлем триумфа Туралиона" or "Turalyon's Faceguard of Triumph", icon = "inv_helmet_25" }
+Bistooltip_items[48640] = { name = ru and "Боевые рукавицы триумфа Туралиона" or "Turalyon's Handguards of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48641] = { name = ru and "Кираса триумфа Туралиона" or "Turalyon's Breastplate of Triumph", icon = "inv_chest_plate_22" }
+Bistooltip_items[48642] = { name = ru and "Кираса триумфа Туралиона" or "Turalyon's Breastplate of Triumph", icon = "inv_chest_plate_22" }
+Bistooltip_items[48643] = { name = ru and "Боевые рукавицы триумфа Туралиона" or "Turalyon's Handguards of Triumph", icon = "inv_gauntlets_79" }
+Bistooltip_items[48644] = { name = ru and "Большой шлем триумфа Туралиона" or "Turalyon's Faceguard of Triumph", icon = "inv_helmet_25" }
+Bistooltip_items[48645] = { name = ru and "Набедренники триумфа Туралиона" or "Turalyon's Legguards of Triumph", icon = "inv_pants_plate_29" }
+Bistooltip_items[48646] = { name = ru and "Наплечные щитки триумфа Туралиона" or "Turalyon's Shoulderguards of Triumph", icon = "inv_shoulder_30" }
+Bistooltip_items[48647] = { name = ru and "Наплечные щитки триумфа Лиадрин" or "Liadrin's Shoulderguards of Triumph", icon = "inv_shoulder_62" }
+Bistooltip_items[48648] = { name = ru and "Набедренники триумфа Лиадрин" or "Liadrin's Legguards of Triumph", icon = "inv_pants_plate_30" }
+Bistooltip_items[48649] = { name = ru and "Большой шлем триумфа Лиадрин" or "Liadrin's Faceguard of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48650] = { name = ru and "Боевые рукавицы триумфа Лиадрин" or "Liadrin's Handguards of Triumph", icon = "inv_gauntlets_65" }
+Bistooltip_items[48651] = { name = ru and "Кираса триумфа Лиадрин" or "Liadrin's Breastplate of Triumph", icon = "inv_chest_plate_23" }
+Bistooltip_items[48653] = { name = ru and "Боевые рукавицы завоеваний Лиадрин" or "Liadrin's Handguards of Conquest", icon = "inv_gauntlets_65" }
+Bistooltip_items[48654] = { name = ru and "Большой шлем завоеваний Лиадрин" or "Liadrin's Faceguard of Conquest", icon = "inv_helmet_98" }
+Bistooltip_items[48656] = { name = ru and "Наплечные щитки завоеваний Лиадрин" or "Liadrin's Shoulderguards of Conquest", icon = "inv_shoulder_62" }
+Bistooltip_items[48657] = { name = ru and "Кираса триумфа Лиадрин" or "Liadrin's Breastplate of Triumph", icon = "inv_chest_plate_23" }
+Bistooltip_items[48658] = { name = ru and "Боевые рукавицы триумфа Лиадрин" or "Liadrin's Handguards of Triumph", icon = "inv_gauntlets_65" }
+Bistooltip_items[48659] = { name = ru and "Большой шлем триумфа Лиадрин" or "Liadrin's Faceguard of Triumph", icon = "inv_helmet_98" }
+Bistooltip_items[48660] = { name = ru and "Набедренники триумфа Лиадрин" or "Liadrin's Legguards of Triumph", icon = "inv_pants_plate_30" }
+Bistooltip_items[48661] = { name = ru and "Наплечные щитки триумфа Лиадрин" or "Liadrin's Shoulderguards of Triumph", icon = "inv_shoulder_62" }
+Bistooltip_items[48666] = { name = ru and "Пелерина Похитителей Солнца" or "Drape of the Sunreavers", icon = "inv_misc_cape_18" }
+Bistooltip_items[48667] = { name = ru and "Шаль благочестивого рыцаря" or "Shawl of the Devout Crusader", icon = "inv_misc_cape_18" }
+Bistooltip_items[48668] = { name = ru and "Плащ зазубренных клинков" or "Cloak of Serrated Blades", icon = "inv_misc_cape_18" }
+Bistooltip_items[48669] = { name = ru and "Плащ торжествующего бойца" or "Cloak of the Triumphant Combatant", icon = "inv_misc_cape_18" }
+Bistooltip_items[48670] = { name = ru and "Плащ стойкого стража" or "Cloak of the Unflinching Guardian", icon = "inv_misc_cape_18" }
+Bistooltip_items[48671] = { name = ru and "Пелерина мучительных заклинаний" or "Drape of Bitter Incantation", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[48672] = { name = ru and "Шаль ревностного рыцаря" or "Shawl of Fervent Crusader", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[48673] = { name = ru and "Плащ Серебряного союза" or "Cloak of the Silver Covenant", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[48674] = { name = ru and "Плащ победившего бойца" or "Cloak of the Victorious Combatant", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[48675] = { name = ru and "Плащ неподвижного стража" or "Cloak of the Unmoving Guardian", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[48693] = { name = ru and "Крушитель сердец" or "Heartsmasher", icon = "inv_mace_103" }
+Bistooltip_items[48695] = { name = ru and "Мор'кош, разрушитель крови" or "Mor'kosh, the Bloodreaver", icon = "inv_axe_106" }
+Bistooltip_items[48697] = { name = ru and "Длинный лук приступа бешенства" or "Frenzystrike Longbow", icon = "INV_Weapon_Bow_51" }
+Bistooltip_items[48699] = { name = ru and "Кровь и слава" or "Blood and Glory", icon = "INV_Mace_101" }
+Bistooltip_items[48701] = { name = ru and "Сбор заклинаний" or "Spellharvest", icon = "inv_sword_137" }
+Bistooltip_items[48708] = { name = ru and "Клинок чародейской бури" or "Spellstorm Blade", icon = "inv_sword_144" }
+Bistooltip_items[48709] = { name = ru and "Дробитель сердец" or "Heartcrusher", icon = "inv_mace_107" }
+Bistooltip_items[48711] = { name = ru and "Рок'шалла, убийца теней" or "Rhok'shalla, the Shadow's Bane", icon = "inv_weapon_bow_52" }
+Bistooltip_items[48713] = { name = ru and "Лезвие Лотара" or "Lothar's Edge", icon = "inv_axe_103" }
+Bistooltip_items[48714] = { name = ru and "Честь павших" or "Honor of the Fallen", icon = "INV_Mace_105" }
+Bistooltip_items[48724] = { name = ru and "Талисман восстановления" or "Talisman of Resurgence", icon = "inv_misc_gem_bloodstone_03" }
+Bistooltip_items[49110] = { name = ru and "Слеза кошмаров" or "Nightmare Tear", icon = "INV_Misc_Gem_Pearl_12" }
+Bistooltip_items[49233] = { name = ru and "Сандалии скорбящей души" or "Sandals of the Grieving Soul", icon = "inv_boots_cloth_23" }
+Bistooltip_items[49234] = { name = ru and "Сапоги скорбящей души" or "Boots of the Grieving Soul", icon = "inv_boots_cloth_23" }
+Bistooltip_items[49328] = { name = ru and "Шлем Ярости Бури" or "Stormrage Helm", icon = "INV_Helmet_09" }
+Bistooltip_items[49331] = { name = ru and "Капюшон десяти бурь" or "Coif of Ten Storms", icon = "INV_Helmet_69" }
+Bistooltip_items[49332] = { name = ru and "Закаленный льдом кольцевой шлем" or "Frostforged Ringhelm", icon = "inv_helmet_146" }
+Bistooltip_items[49333] = { name = ru and "Закаленный льдом полный шлем" or "Frostforged Helmet", icon = "inv_helmet_146" }
+Bistooltip_items[49466] = { name = ru and "Закаленный льдом шлем" or "Frostforged Helm", icon = "inv_helmet_146" }
+Bistooltip_items[49467] = { name = ru and "Закаленный льдом великий шлем" or "Frostforged Greathelm", icon = "inv_helmet_146" }
+Bistooltip_items[49468] = { name = ru and "Шлем десяти бурь" or "Helm of Ten Storms", icon = "INV_Helmet_69" }
+Bistooltip_items[49469] = { name = ru and "Корона десяти бурь" or "Crown of Ten Storms", icon = "INV_Helmet_69" }
+Bistooltip_items[49471] = { name = ru and "Покрывало Ярости Бури" or "Stormrage Coverlet", icon = "INV_Helmet_09" }
+Bistooltip_items[49472] = { name = ru and "Корона Ярости Бури" or "Stormrage Crown", icon = "INV_Helmet_09" }
+Bistooltip_items[49473] = { name = ru and "Убор Ярости Бури" or "Stormrage Cover", icon = "INV_Helmet_09" }
+Bistooltip_items[49474] = { name = ru and "Капюшон правосудия" or "Judgement Hood", icon = "INV_Helmet_74" }
+Bistooltip_items[49475] = { name = ru and "Топхельм правосудия" or "Judgement Heaume", icon = "INV_Helmet_74" }
+Bistooltip_items[49476] = { name = ru and "Корона правосудия" or "Judgement Crown", icon = "INV_Helmet_74" }
+Bistooltip_items[49477] = { name = ru and "Капюшон кровавых клыков" or "Bloodfang Hood", icon = "INV_Helmet_41" }
+Bistooltip_items[49478] = { name = ru and "Полный шлем гнева" or "Helmet of Wrath", icon = "INV_Helmet_71" }
+Bistooltip_items[49479] = { name = ru and "Шлем гнева" or "Helm of Wrath", icon = "INV_Helmet_71" }
+Bistooltip_items[49480] = { name = ru and "Шлем охотника на драконов" or "Dragonstalker's Helm", icon = "INV_Helmet_05" }
+Bistooltip_items[49481] = { name = ru and "Корона ветра Пустоты" or "Netherwind Crown", icon = "INV_Helmet_70" }
+Bistooltip_items[49482] = { name = ru and "Зарево превосходства" or "Aurora of Transcendence", icon = "INV_Helmet_24" }
+Bistooltip_items[49483] = { name = ru and "Ореол превосходства" or "Halo of Transcendence", icon = "INV_Helmet_24" }
+Bistooltip_items[49484] = { name = ru and "Большой шлем возмездия" or "Nemesis Skullcap", icon = "INV_Helmet_08" }
+Bistooltip_items[49485] = { name = ru and "Искрящаяся подвеска клыка Ониксии" or "Sparkling Onyxia Tooth Pendant", icon = "INV_Jewelry_Necklace_09" }
+Bistooltip_items[49487] = { name = ru and "Очищенный кровный талисман Ониксии" or "Purified Onyxia Blood Talisman", icon = "Spell_Shadow_LifeDrain" }
+Bistooltip_items[49489] = { name = ru and "Означенное кольцо обета" or "Signified Ring of Binding", icon = "INV_Jewelry_Ring_13" }
+Bistooltip_items[49490] = { name = ru and "Допотопный краеугольный гримуар" or "Antediluvian Cornerstone Grimoire", icon = "INV_Misc_Book_07" }
+Bistooltip_items[49492] = { name = ru and "Узы Эсхандара" or "Eskhandar's Links", icon = "INV_Belt_12" }
+Bistooltip_items[49623] = { name = ru and "Темная Скорбь" or "Shadowmourne", icon = "inv_axe_113" }
+Bistooltip_items[49888] = { name = ru and "Грань Тьмы" or "Shadow's Edge", icon = "inv_axe_113" }
+Bistooltip_items[49890] = { name = ru and "Сапоги смертной стужи" or "Deathfrost Boots", icon = "inv_boots_cloth_25" }
+Bistooltip_items[49891] = { name = ru and "Поножи паутины смерти" or "Leggings of Woven Death", icon = "inv_pants_cloth_34" }
+Bistooltip_items[49892] = { name = ru and "Светлотканые поножи" or "Lightweave Leggings", icon = "INV_Pants_Cloth_12" }
+Bistooltip_items[49893] = { name = ru and "Сандалии освящения" or "Sandals of Consecration", icon = "inv_boots_cloth_26" }
+Bistooltip_items[49894] = { name = ru and "Благословенные кенарийские сапоги" or "Blessed Cenarion Boots", icon = "inv_boots_leather_8" }
+Bistooltip_items[49895] = { name = ru and "Сапоги надвигающейся смерти" or "Footpads of Impending Death", icon = "inv_boots_leather_07" }
+Bistooltip_items[49896] = { name = ru and "Сапоги духа земли" or "Earthsoul Boots", icon = "inv_boots_mail_10" }
+Bistooltip_items[49899] = { name = ru and "Поножи клинка" or "Bladeborn Leggings", icon = "inv_pants_leather_34" }
+Bistooltip_items[49901] = { name = ru and "Набедренники из осколков драконьих костей" or "Draconic Bonesplinter Legguards", icon = "inv_pants_mail_32" }
+Bistooltip_items[49903] = { name = ru and "Ножные латы мучительной смерти" or "Legplates of Painful Death", icon = "inv_pants_plate_32" }
+Bistooltip_items[49904] = { name = ru and "Столпы мощи" or "Pillars of Might", icon = "inv_pants_plate_32" }
+Bistooltip_items[49906] = { name = ru and "Костомолы леденящего ада" or "Hellfrozen Bonegrinders", icon = "inv_boots_plate_12" }
+Bistooltip_items[49907] = { name = ru and "Сапоги королевского бунта" or "Boots of Kingly Upheaval", icon = "inv_boots_plate_12" }
+Bistooltip_items[49949] = { name = ru and "Кольцо костяного колосса" or "Band of the Bone Colossus", icon = "inv_jewelry_ring_83" }
+Bistooltip_items[49950] = { name = ru and "Оледенелые меховые сапоги" or "Frostbitten Fur Boots", icon = "inv_boots_leather_07" }
+Bistooltip_items[49951] = { name = ru and "Панцирь жандарма" or "Gendarme's Cuirass", icon = "inv_chest_plate_25" }
+Bistooltip_items[49952] = { name = ru and "Кольчужный шлем поземки" or "Snowserpent Mail Helm", icon = "inv_helmet_158" }
+Bistooltip_items[49960] = { name = ru and "Наручи темной расплаты" or "Bracers of Dark Reckoning", icon = "inv_bracer_42" }
+Bistooltip_items[49964] = { name = ru and "Набедренники утраченной надежды" or "Legguards of Lost Hope", icon = "inv_pants_plate_32" }
+Bistooltip_items[49967] = { name = ru and "Хладное око Ребрада" or "Marrowgar's Frigid Eye", icon = "item_icecrownringb" }
+Bistooltip_items[49975] = { name = ru and "Амулет костяного часового" or "Bone Sentinel's Amulet", icon = "inv_jewelry_necklace_53" }
+Bistooltip_items[49976] = { name = ru and "Сила тлеющей стали" or "Bulwark of Smouldering Steel", icon = "inv_shield_72" }
+Bistooltip_items[49977] = { name = ru and "Кольцо бесконечного лабиринта" or "Loop of the Endless Labyrinth", icon = "inv_jewelry_ring_82" }
+Bistooltip_items[49978] = { name = ru and "Пояс сокрушающего хладного духа" or "Crushing Coldwraith Belt", icon = "inv_belt_66" }
+Bistooltip_items[49981] = { name = ru and "Фал'инраш, Защитник Кель'Таласа" or "Fal'inrush, Defender of Quel'thalas", icon = "inv_weapon_crossbow_38" }
+Bistooltip_items[49983] = { name = ru and "Окровавленные высокие саронитовые ботинки" or "Blood-Soaked Saronite Stompers", icon = "inv_boots_plate_12" }
+Bistooltip_items[49986] = { name = ru and "Шлем из проломленного бараньего черепа" or "Broken Ram Skull Helm", icon = "inv_helmet_158" }
+Bistooltip_items[49987] = { name = ru and "Омоченный кровью наплеч сектанта" or "Cultist's Bloodsoaked Spaulders", icon = "inv_shoulder_112" }
+Bistooltip_items[49988] = { name = ru and "Поножи северного сияния" or "Leggings of Northern Lights", icon = "inv_pants_mail_32" }
+Bistooltip_items[49989] = { name = ru and "Ониксовое воинское ожерелье Ан'кахара" or "Ahn'kahar Onyx Neckguard", icon = "inv_jewelry_necklace_48" }
+Bistooltip_items[49991] = { name = ru and "Наплечники милосердной смерти" or "Shoulders of Mercy Killing", icon = "inv_shoulder_116" }
+Bistooltip_items[49994] = { name = ru and "Легкие дамские наручи" or "The Lady's Brittle Bracers", icon = "inv_bracer_45" }
+Bistooltip_items[49995] = { name = ru and "Боевые рукавицы павшего властителя" or "Fallen Lord's Handguards", icon = "inv_gauntlets_85" }
+Bistooltip_items[49997] = { name = ru and "Митриос, наследие Бронзоборода" or "Mithrios, Bronzebeard's Legacy", icon = "inv_mace_117" }
+Bistooltip_items[49998] = { name = ru and "Плащ убийцы Мрачного Свода" or "Shadowvault Slayer's Cloak", icon = "item_icecrowncloak" }
+Bistooltip_items[50000] = { name = ru and "Тяжелые наручи охотника Плети" or "Scourge Hunter's Vambraces", icon = "inv_bracer_40" }
+Bistooltip_items[50001] = { name = ru and "Чудесный мешок Икфирия" or "Ikfirus's Sack of Wonder", icon = "inv_chest_leather_22" }
+Bistooltip_items[50002] = { name = ru and "Наручи из когтей северного медведя" or "Polar Bear Claw Bracers", icon = "inv_bracer_42" }
+Bistooltip_items[50003] = { name = ru and "Наплечье костяного командира" or "Boneguard Commander's Pauldrons", icon = "inv_shoulder_129" }
+Bistooltip_items[50005] = { name = ru and "Амулет безгласного надгробного слова" or "Amulet of the Silent Eulogy", icon = "item_icecrownnecklaced" }
+Bistooltip_items[50006] = { name = ru and "Корпретарская церемониальная корона" or "Corp'rethar Ceremonial Crown", icon = "inv_helmet_156" }
+Bistooltip_items[50008] = { name = ru and "Перстень стремительного восхождения" or "Ring of Rapid Ascent", icon = "inv_jewelry_ring_86" }
+Bistooltip_items[50011] = { name = ru and "Полуперчатки капитана артиллерии" or "Gunship Captain's Mittens", icon = "inv_gauntlets_90" }
+Bistooltip_items[50012] = { name = ru and "Зов хаоса, топор королей Лордерона" or "Havoc's Call, Blade of Lordaeron Kings", icon = "inv_axe_113" }
+Bistooltip_items[50014] = { name = ru and "Теплый плащ обращенного защитника" or "Greatcloak of the Turned Champion", icon = "item_icecrowncape" }
+Bistooltip_items[50020] = { name = ru and "Латные наплечники яростного чудища" or "Raging Behemoth's Shoulderplates", icon = "inv_shoulder_129" }
+Bistooltip_items[50021] = { name = ru and "Перчатки скрытности Алдрианы" or "Aldriana's Gloves of Secrecy", icon = "inv_gauntlets_79" }
+Bistooltip_items[50023] = { name = ru and "Покрытый желчью медальон" or "Bile-Encrusted Medallion", icon = "item_icecrownnecklaceb" }
+Bistooltip_items[50024] = { name = ru and "Гнилостойкие боевые латы" or "Blightborne Warplate", icon = "inv_chest_plate_25" }
+Bistooltip_items[50027] = { name = ru and "Устойчивая к загниванию кираса" or "Rot-Resistant Breastplate", icon = "inv_chest_plate22" }
+Bistooltip_items[50030] = { name = ru and "Наручи Кровосмерча" or "Bloodsunder's Bracers", icon = "inv_bracer_60" }
+Bistooltip_items[50032] = { name = ru and "Рукава акушера смерти" or "Death Surgeon's Sleeves", icon = "inv_bracer_47" }
+Bistooltip_items[50033] = { name = ru and "Шип для пронзания трупов" or "Corpse-Impaling Spike", icon = "inv_wand_35" }
+Bistooltip_items[50036] = { name = ru and "Пояс переломанных костей" or "Belt of Broken Bones", icon = "inv_belt_62" }
+Bistooltip_items[50038] = { name = ru and "Панцирь забытых королей" or "Carapace of Forgotten Kings", icon = "inv_chest_mail_11" }
+Bistooltip_items[50041] = { name = ru and "Брюки из кожи воинов Плети" or "Leather of Stitched Scourge Parts", icon = "inv_pants_leather_35" }
+Bistooltip_items[50042] = { name = ru and "Омертвелые поножи" or "Gangrenous Leggings", icon = "inv_pants_leather_34" }
+Bistooltip_items[50056] = { name = ru and "Запятнанные штаны разносчика чумы" or "Plaguebringer's Stained Pants", icon = "inv_pants_cloth_34" }
+Bistooltip_items[50059] = { name = ru and "Ужасающие живые эполеты" or "Horrific Flesh Epaulets", icon = "inv_shoulder_133" }
+Bistooltip_items[50061] = { name = ru and "Праздничное очарование" or "Holiday's Grace", icon = "inv_jewelry_necklace_49" }
+Bistooltip_items[50062] = { name = ru and "Сапоги исследователя чумы" or "Plague Scientist's Boots", icon = "inv_boots_cloth_25" }
+Bistooltip_items[50063] = { name = ru and "Непроходящая болезнь" or "Lingering Illness", icon = "inv_belt_68" }
+Bistooltip_items[50064] = { name = ru and "Грязные хирургические перчатки" or "Unclean Surgical Gloves", icon = "inv_gauntlets_104" }
+Bistooltip_items[50065] = { name = ru and "Мерзлая стена ледяной цитадели" or "Icecrown Glacial Wall", icon = "inv_shield_75" }
+Bistooltip_items[50067] = { name = ru and "Стеганый кушак Астрилиана" or "Astrylian's Sutured Cinch", icon = "inv_belt_61" }
+Bistooltip_items[50069] = { name = ru and "Окровавленная хламида профессора" or "Professor's Bloodied Smock", icon = "inv_belt_59" }
+Bistooltip_items[50070] = { name = ru and "Глоренцельг, священный клинок Серебряной Длани" or "Glorenzelg, High-Blade of the Silver Hand", icon = "inv_sword_153" }
+Bistooltip_items[50071] = { name = ru and "Ботфорты Пустошей" or "Treads of the Wasteland", icon = "inv_boots_mail_06" }
+Bistooltip_items[50072] = { name = ru and "Великий рогатый шлем земляного духа" or "Landsoul's Horned Greathelm", icon = "inv_helmet_158" }
+Bistooltip_items[50073] = { name = ru and "Мешок для казни верховного упыря" or "Geistlord's Punishment Sack", icon = "inv_helmet_149" }
+Bistooltip_items[50074] = { name = ru and "Королевский багровый плащ" or "Royal Crimson Cloak", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[50075] = { name = ru and "Латные боевые перчатки Талдарама" or "Taldaram's Plated Fists", icon = "inv_gauntlets_86" }
+Bistooltip_items[50170] = { name = ru and "Второй перстень-печатка Валанара" or "Valanar's Other Signet Ring", icon = "inv_jewelry_ring_81" }
+Bistooltip_items[50171] = { name = ru and "Наплечники обледенелых шипов" or "Shoulders of Frost-Tipped Thorns", icon = "inv_shoulder_111" }
+Bistooltip_items[50172] = { name = ru and "Окровавленные шелковые одеяния" or "Sanguine Silk Robes", icon = "inv_chest_cloth_80" }
+Bistooltip_items[50173] = { name = ru and "Катушка тенешелка" or "Shadow Silk Spindle", icon = "inv_misc_thread_01" }
+Bistooltip_items[50174] = { name = ru and "Кроваво-красное кольцо лечения" or "Incarnadine Band of Mending", icon = "inv_jewelry_ring_84" }
+Bistooltip_items[50175] = { name = ru and "Наручи хранителя тайны" or "Crypt Keeper's Bracers", icon = "inv_bracer_46" }
+Bistooltip_items[50176] = { name = ru and "Перчатки ритуалиста Сан'лейна" or "San'layn Ritualist Gloves", icon = "inv_gauntlets_92" }
+Bistooltip_items[50180] = { name = ru and "Истязающая цепь Лана'тель" or "Lana'thel's Chain of Flagellation", icon = "inv_jewelry_necklace_50" }
+Bistooltip_items[50182] = { name = ru and "Багровое колье Кровавой королевы" or "Blood Queen's Crimson Choker", icon = "inv_jewelcrafting_crimsonspinel_02" }
+Bistooltip_items[50184] = { name = ru and "Келесетов искуситель" or "Keleseth's Seducer", icon = "inv_weapon_hand_33" }
+Bistooltip_items[50185] = { name = ru and "Вечно холодное кольцо Девия" or "Devium's Eternally Cold Ring", icon = "inv_jewelry_ring_86" }
+Bistooltip_items[50186] = { name = ru and "Сапфировое кольцо ледяного наследия" or "Frostbrood Sapphire Ring", icon = "item_icecrownringa" }
+Bistooltip_items[50187] = { name = ru and "Узы хладного духа" or "Coldwraith Links", icon = "inv_belt_62" }
+Bistooltip_items[50188] = { name = ru and "Перчатки ануб'арского охотника" or "Anub'ar Stalker's Gloves", icon = "inv_gauntlets_84" }
+Bistooltip_items[50190] = { name = ru and "Великие сапоги скалящегося черепа" or "Grinning Skull Greatboots", icon = "inv_boots_plate_12" }
+Bistooltip_items[50192] = { name = ru and "Ножные латы разорителя Плети" or "Scourge Reaver's Legplates", icon = "inv_pants_plate_32" }
+Bistooltip_items[50195] = { name = ru and "Малахитовая петля" or "Noose of Malachite", icon = "item_icecrownnecklacec" }
+Bistooltip_items[50205] = { name = ru and "Изорванная накидка повелителя льда" or "Frostbinder's Shredded Cape", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[50333] = { name = ru and "Громадные накулачники Тоскка" or "Toskk's Maximized Wristguards", icon = "inv_bracer_41" }
+Bistooltip_items[50342] = { name = ru and "Шепчущий клыкастый череп" or "Whispering Fanged Skull", icon = "inv_misc_bone_skull_02" }
+Bistooltip_items[50343] = { name = ru and "Шепчущий клыкастый череп" or "Whispering Fanged Skull", icon = "inv_misc_bone_skull_02" }
+Bistooltip_items[50344] = { name = ru and "Неизвестный орган" or "Unidentifiable Organ", icon = "inv_ore_feliron_01" }
+Bistooltip_items[50345] = { name = ru and "Подзорная труба Мурадина" or "Muradin's Spyglass", icon = "INV_Misc_Spyglass_02" }
+Bistooltip_items[50346] = { name = ru and "Осколок чистейшего льда" or "Sliver of Pure Ice", icon = "inv_jewelry_trinket_05" }
+Bistooltip_items[50348] = { name = ru and "Объект из другого измерения" or "Dislodged Foreign Object", icon = "inv_jewelry_trinket_01" }
+Bistooltip_items[50351] = { name = ru and "Миниатюрное поганище в колбе" or "Tiny Abomination in a Jar", icon = "inv_alchemy_enchantedvial" }
+Bistooltip_items[50353] = { name = ru and "Объект из другого измерения" or "Dislodged Foreign Object", icon = "inv_jewelry_trinket_01" }
+Bistooltip_items[50355] = { name = ru and "Геркумлийский боевой знак" or "Herkuml War Token", icon = "INV_Misc_Rune_12" }
+Bistooltip_items[50356] = { name = ru and "Проржавевший костяной ключ" or "Corroded Skeleton Key", icon = "inv_misc_key_15" }
+Bistooltip_items[50357] = { name = ru and "Заговоренное перо Магхиа" or "Maghia's Misguided Quill", icon = "inv_jewelry_trinket_02" }
+Bistooltip_items[50358] = { name = ru and "Очищенная лунная пыль" or "Purified Lunar Dust", icon = "inv_misc_ammo_gunpowder_05" }
+Bistooltip_items[50359] = { name = ru and "Счеты Алтора" or "Althor's Abacus", icon = "inv_jewelry_trinket_02" }
+Bistooltip_items[50360] = { name = ru and "Талисман безымянного лича" or "Phylactery of the Nameless Lich", icon = "inv_jewelry_trinket_03" }
+Bistooltip_items[50361] = { name = ru and "Безупречный клык Синдрагосы" or "Sindragosa's Flawless Fang", icon = "inv_jewelry_trinket_06" }
+Bistooltip_items[50362] = { name = ru and "Воля Смертоносного" or "Deathbringer's Will", icon = "inv_jewelry_trinket_04" }
+Bistooltip_items[50363] = { name = ru and "Воля Смертоносного" or "Deathbringer's Will", icon = "inv_jewelry_trinket_04" }
+Bistooltip_items[50364] = { name = ru and "Безупречный клык Синдрагосы" or "Sindragosa's Flawless Fang", icon = "inv_jewelry_trinket_06" }
+Bistooltip_items[50365] = { name = ru and "Талисман безымянного лича" or "Phylactery of the Nameless Lich", icon = "inv_jewelry_trinket_03" }
+Bistooltip_items[50366] = { name = ru and "Счеты Алтора" or "Althor's Abacus", icon = "inv_jewelry_trinket_02" }
+Bistooltip_items[50398] = { name = ru and "Пепельное кольцо бесконечного разрушения" or "Ashen Band of Endless Destruction", icon = "inv_jewelry_ring_83" }
+Bistooltip_items[50400] = { name = ru and "Пепельное кольцо безграничной мудрости" or "Ashen Band of Endless Wisdom", icon = "inv_jewelry_ring_85" }
+Bistooltip_items[50402] = { name = ru and "Пепельное кольцо бесконечного отмщения" or "Ashen Band of Endless Vengeance", icon = "inv_jewelry_ring_81" }
+Bistooltip_items[50404] = { name = ru and "Пепельное кольцо безграничной отваги" or "Ashen Band of Endless Courage", icon = "inv_jewelry_ring_84" }
+Bistooltip_items[50411] = { name = ru and "Кованая Плетью секира" or "Scourgeborne Waraxe", icon = "inv_axe_113" }
+Bistooltip_items[50412] = { name = ru and "Клинок отравленной крови" or "Bloodvenom Blade", icon = "inv_sword_154" }
+Bistooltip_items[50413] = { name = ru and "Шнурованный ремень неруб'арского ловца" or "Nerub'ar Stalker's Cord", icon = "inv_belt_60" }
+Bistooltip_items[50418] = { name = ru and "Одеяние пробуждающего кошмара" or "Robe of the Waking Nightmare", icon = "inv_chest_cloth_78" }
+Bistooltip_items[50421] = { name = ru and "Коготь жестокости Синдрагосы" or "Sindragosa's Cruel Claw", icon = "inv_misc_monsterhorn_03" }
+Bistooltip_items[50423] = { name = ru and "Солнечные часы вечного заката" or "Sundial of Eternal Dusk", icon = "inv_offhand_zulaman_d_02" }
+Bistooltip_items[50424] = { name = ru and "Память Малигоса" or "Memory of Malygos", icon = "INV_Jewelry_Ring_40" }
+Bistooltip_items[50425] = { name = ru and "Клятвохранитель, удар предводителя следопытов" or "Oathbinder, Charge of the Ranger-General", icon = "inv_weapon_staff_109" }
+Bistooltip_items[50426] = { name = ru and "Падение Небес, крис вечной лжи" or "Heaven's Fall, Kryss of a Thousand Lies", icon = "inv_weapon_shortblade_104" }
+Bistooltip_items[50427] = { name = ru and "Прилив Крови, клинок агонии Кел'Тузада" or "Bloodsurge, Kel'Thuzad's Blade of Agony", icon = "inv_sword_150" }
+Bistooltip_items[50428] = { name = ru and "Королевский скипетр Теренаса II" or "Royal Scepter of Terenas II", icon = "inv_mace_115" }
+Bistooltip_items[50444] = { name = ru and "Винтовка Ровэна с серебряными пулями" or "Rowan's Rifle of Silver Bullets", icon = "inv_weapon_rifle_39" }
+Bistooltip_items[50447] = { name = ru and "Костяное кольцо провозвестника" or "Harbinger's Bone Band", icon = "inv_jewelry_ring_84" }
+Bistooltip_items[50449] = { name = ru and "Наплечные пластины окоченевшего трупа" or "Stiffened Corpse Shoulderpads", icon = "inv_shoulder_119" }
+Bistooltip_items[50451] = { name = ru and "Пояс одинокого благородства" or "Belt of the Lonely Noble", icon = "inv_belt_70" }
+Bistooltip_items[50452] = { name = ru and "Счастливое ожерелье Водина" or "Wodin's Lucky Necklace", icon = "inv_misc_pelt_wolf_ruin_01" }
+Bistooltip_items[50453] = { name = ru and "Кольцо из гниющих сухожилий" or "Ring of Rotting Sinew", icon = "inv_jewelry_ring_81" }
+Bistooltip_items[50454] = { name = ru and "Идол черной ивы" or "Idol of the Black Willow", icon = "trade_herbalism" }
+Bistooltip_items[50455] = { name = ru and "Манускрипт трех истин" or "Libram of Three Truths", icon = "INV_Scroll_15" }
+Bistooltip_items[50456] = { name = ru and "Идол плачущей луны" or "Idol of the Crying Moon", icon = "Spell_Nature_NatureGuardian" }
+Bistooltip_items[50457] = { name = ru and "Идол лунного затмения" or "Idol of the Lunar Eclipse", icon = "inv_offhand_1h_ulduarraid_d_01" }
+Bistooltip_items[50458] = { name = ru and "Тотем расколотого льда Бизури" or "Bizuri's Totem of Shattered Ice", icon = "spell_frost_frostnova" }
+Bistooltip_items[50459] = { name = ru and "Печать повешенного" or "Sigil of the Hanged Man", icon = "inv_misc_noose_01" }
+Bistooltip_items[50460] = { name = ru and "Манускрипт слепящего света" or "Libram of Blinding Light", icon = "spell_holy_blessedresillience" }
+Bistooltip_items[50461] = { name = ru and "Манускрипт башни вечности" or "Libram of the Eternal Tower", icon = "inv_offhand_ulduarraid_d_02" }
+Bistooltip_items[50462] = { name = ru and "Печать костяного грифона" or "Sigil of the Bone Gryphon", icon = "ability_mount_ebonblade" }
+Bistooltip_items[50463] = { name = ru and "Тотем застывшей лавины" or "Totem of the Avalanche", icon = "inv_misc_gem_diamond_03" }
+Bistooltip_items[50464] = { name = ru and "Тотем бушующего моря" or "Totem of the Surging Sea", icon = "Spell_Frost_SummonWaterElemental" }
+Bistooltip_items[50466] = { name = ru and "Зимний плащ часового" or "Sentinel's Winter Cloak", icon = "inv_misc_cape_13" }
+Bistooltip_items[50467] = { name = ru and "Мощь океанического змея" or "Might of the Ocean Serpent", icon = "INV_Misc_Cape_17" }
+Bistooltip_items[50468] = { name = ru and "Пелерина Аметистовой башни" or "Drape of the Violet Tower", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[50470] = { name = ru and "Починенная алая накидка натиска" or "Recovered Scarlet Onslaught Cape", icon = "inv_misc_cape_14" }
+Bistooltip_items[50472] = { name = ru and "Избавление от кошмаров" or "Nightmare Ender", icon = "inv_wand_34" }
+Bistooltip_items[50603] = { name = ru and "Ваятель гробниц" or "Cryptmaker", icon = "inv_mace_116" }
+Bistooltip_items[50604] = { name = ru and "Кольцо костяного колосса" or "Band of the Bone Colossus", icon = "inv_jewelry_ring_83" }
+Bistooltip_items[50605] = { name = ru and "Кольчужный шлем поземки" or "Snowserpent Mail Helm", icon = "inv_helmet_158" }
+Bistooltip_items[50606] = { name = ru and "Панцирь жандарма" or "Gendarme's Cuirass", icon = "inv_chest_plate_26" }
+Bistooltip_items[50607] = { name = ru and "Оледенелые меховые сапоги" or "Frostbitten Fur Boots", icon = "inv_boots_leather_07" }
+Bistooltip_items[50608] = { name = ru and "Застывший костяной шип" or "Frozen Bonespike", icon = "inv_weapon_shortblade_101" }
+Bistooltip_items[50609] = { name = ru and "Амулет костяного часового" or "Bone Sentinel's Amulet", icon = "inv_jewelry_necklace_53" }
+Bistooltip_items[50610] = { name = ru and "Хладное око Ребрада" or "Marrowgar's Frigid Eye", icon = "item_icecrownringb" }
+Bistooltip_items[50611] = { name = ru and "Наручи темной расплаты" or "Bracers of Dark Reckoning", icon = "inv_bracer_43" }
+Bistooltip_items[50612] = { name = ru and "Набедренники утраченной надежды" or "Legguards of Lost Hope", icon = "inv_pants_plate_31" }
+Bistooltip_items[50613] = { name = ru and "Пояс сокрушающего хладного духа" or "Crushing Coldwraith Belt", icon = "inv_belt_64" }
+Bistooltip_items[50614] = { name = ru and "Кольцо бесконечного лабиринта" or "Loop of the Endless Labyrinth", icon = "inv_jewelry_ring_82" }
+Bistooltip_items[50615] = { name = ru and "Боевые рукавицы зимней оттепели" or "Handguards of Winter's Respite", icon = "inv_gauntlets_83" }
+Bistooltip_items[50616] = { name = ru and "Сила тлеющей стали" or "Bulwark of Smouldering Steel", icon = "inv_shield_72" }
+Bistooltip_items[50617] = { name = ru and "Заржавелое наплечье из костяных шипов" or "Rusted Bonespike Pauldrons", icon = "inv_shoulder_117" }
+Bistooltip_items[50618] = { name = ru and "Сапфировое кольцо ледяного наследия" or "Frostbrood Sapphire Ring", icon = "item_icecrownringa" }
+Bistooltip_items[50619] = { name = ru and "Перчатки ануб'арского охотника" or "Anub'ar Stalker's Gloves", icon = "inv_gauntlets_84" }
+Bistooltip_items[50620] = { name = ru and "Узы хладного духа" or "Coldwraith Links", icon = "inv_belt_63" }
+Bistooltip_items[50621] = { name = ru and "Пробиватель легких" or "Lungbreaker", icon = "inv_weapon_shortblade_105" }
+Bistooltip_items[50622] = { name = ru and "Вечно холодное кольцо Девия" or "Devium's Eternally Cold Ring", icon = "inv_jewelry_ring_86" }
+Bistooltip_items[50623] = { name = ru and "Поножи догорающих свечей" or "Leggings of Dying Candles", icon = "inv_pants_plate_33" }
+Bistooltip_items[50624] = { name = ru and "Ножные латы разорителя Плети" or "Scourge Reaver's Legplates", icon = "inv_pants_plate_31" }
+Bistooltip_items[50625] = { name = ru and "Великие сапоги скалящегося черепа" or "Grinning Skull Greatboots", icon = "inv_boots_plate_13" }
+Bistooltip_items[50626] = { name = ru and "Шлем метели" or "Snowstorm Helm", icon = "inv_helmet_169" }
+Bistooltip_items[50627] = { name = ru and "Малахитовая петля" or "Noose of Malachite", icon = "item_icecrownnecklacec" }
+Bistooltip_items[50628] = { name = ru and "Изорванная накидка повелителя льда" or "Frostbinder's Shredded Cape", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[50629] = { name = ru and "Одеяние пробуждающего кошмара" or "Robe of the Waking Nightmare", icon = "inv_chest_cloth_77" }
+Bistooltip_items[50630] = { name = ru and "Наручи вечных грез" or "Bracers of Eternal Dreaming", icon = "inv_bracer_40" }
+Bistooltip_items[50631] = { name = ru and "Избавление от кошмаров" or "Nightmare Ender", icon = "inv_wand_34" }
+Bistooltip_items[50632] = { name = ru and "Сапоги похоронного марша" or "Boots of the Funeral March", icon = "inv_boots_plate_14" }
+Bistooltip_items[50633] = { name = ru and "Коготь жестокости Синдрагосы" or "Sindragosa's Cruel Claw", icon = "inv_misc_monsterhorn_03" }
+Bistooltip_items[50635] = { name = ru and "Солнечные часы вечного заката" or "Sundial of Eternal Dusk", icon = "inv_offhand_zulaman_d_02" }
+Bistooltip_items[50636] = { name = ru and "Память Малигоса" or "Memory of Malygos", icon = "INV_Jewelry_Ring_40" }
+Bistooltip_items[50638] = { name = ru and "Самозарядный длинный лук Зода" or "Zod's Repeating Longbow", icon = "inv_weapon_bow_55" }
+Bistooltip_items[50639] = { name = ru and "Окровавленные высокие саронитовые ботинки" or "Blood-Soaked Saronite Stompers", icon = "inv_boots_plate_13" }
+Bistooltip_items[50640] = { name = ru and "Шлем из проломленного бараньего черепа" or "Broken Ram Skull Helm", icon = "inv_helmet_151" }
+Bistooltip_items[50642] = { name = ru and "Кольцо владыки мира" or "Juggernaut Band", icon = "item_icecrownringd" }
+Bistooltip_items[50643] = { name = ru and "Наплечники милосердной смерти" or "Shoulders of Mercy Killing", icon = "inv_shoulder_114" }
+Bistooltip_items[50644] = { name = ru and "Кольцо сводящего с ума шепота" or "Ring of Maddening Whispers", icon = "INV_Jewelry_Ring_AhnQiraj_05" }
+Bistooltip_items[50645] = { name = ru and "Поножи северного сияния" or "Leggings of Northern Lights", icon = "inv_pants_mail_32" }
+Bistooltip_items[50646] = { name = ru and "Омоченный кровью наплеч сектанта" or "Cultist's Bloodsoaked Spaulders", icon = "inv_shoulder_112" }
+Bistooltip_items[50647] = { name = ru and "Ониксовое воинское ожерелье Ан'кахара" or "Ahn'kahar Onyx Neckguard", icon = "inv_jewelry_necklace_48" }
+Bistooltip_items[50649] = { name = ru and "Облачение Леди Смертный Шепот" or "Deathwhisper Raiment", icon = "inv_chest_leather_21" }
+Bistooltip_items[50650] = { name = ru and "Боевые рукавицы павшего властителя" or "Fallen Lord's Handguards", icon = "inv_gauntlets_85" }
+Bistooltip_items[50651] = { name = ru and "Легкие дамские наручи" or "The Lady's Brittle Bracers", icon = "inv_bracer_44" }
+Bistooltip_items[50652] = { name = ru and "Некрофотические наголенники" or "Necrophotic Greaves", icon = "inv_boots_mail_10" }
+Bistooltip_items[50653] = { name = ru and "Плащ убийцы Мрачного Свода" or "Shadowvault Slayer's Cloak", icon = "item_icecrowncloak" }
+Bistooltip_items[50654] = { name = ru and "Кованая Плетью секира" or "Scourgeborne Waraxe", icon = "inv_axe_113" }
+Bistooltip_items[50655] = { name = ru and "Тяжелые наручи охотника Плети" or "Scourge Hunter's Vambraces", icon = "inv_bracer_40" }
+Bistooltip_items[50656] = { name = ru and "Чудесный мешок Икфирия" or "Ikfirus's Sack of Wonder", icon = "inv_chest_leather_22" }
+Bistooltip_items[50657] = { name = ru and "Кольцо повелителя скелетов" or "Skeleton Lord's Circle", icon = "inv_jewelry_ring_83" }
+Bistooltip_items[50658] = { name = ru and "Амулет безгласного надгробного слова" or "Amulet of the Silent Eulogy", icon = "item_icecrownnecklaced" }
+Bistooltip_items[50659] = { name = ru and "Наручи из когтей северного медведя" or "Polar Bear Claw Bracers", icon = "inv_bracer_43" }
+Bistooltip_items[50660] = { name = ru and "Наплечье костяного командира" or "Boneguard Commander's Pauldrons", icon = "inv_shoulder_130" }
+Bistooltip_items[50661] = { name = ru and "Корпретарская церемониальная корона" or "Corp'rethar Ceremonial Crown", icon = "inv_helmet_156" }
+Bistooltip_items[50663] = { name = ru and "Полуперчатки капитана артиллерии" or "Gunship Captain's Mittens", icon = "inv_gauntlets_88" }
+Bistooltip_items[50664] = { name = ru and "Перстень стремительного восхождения" or "Ring of Rapid Ascent", icon = "inv_jewelry_ring_86" }
+Bistooltip_items[50665] = { name = ru and "Сапоги сверхъестественного роста" or "Boots of Unnatural Growth", icon = "inv_boots_leather_8" }
+Bistooltip_items[50668] = { name = ru and "Теплый плащ обращенного защитника" or "Greatcloak of the Turned Champion", icon = "item_icecrowncape" }
+Bistooltip_items[50670] = { name = ru and "Громадные накулачники Тоскка" or "Toskk's Maximized Wristguards", icon = "inv_bracer_41" }
+Bistooltip_items[50671] = { name = ru and "Пояс кольца крови" or "Belt of the Blood Nova", icon = "inv_belt_83" }
+Bistooltip_items[50672] = { name = ru and "Клинок отравленной крови" or "Bloodvenom Blade", icon = "inv_sword_154" }
+Bistooltip_items[50673] = { name = ru and "Наплечье заостренных лезвий" or "Dual-Bladed Pauldrons", icon = "inv_shoulder_113" }
+Bistooltip_items[50674] = { name = ru and "Латные наплечники яростного чудища" or "Raging Behemoth's Shoulderplates", icon = "inv_shoulder_130" }
+Bistooltip_items[50675] = { name = ru and "Перчатки скрытности Алдрианы" or "Aldriana's Gloves of Secrecy", icon = "inv_gauntlets_79" }
+Bistooltip_items[50676] = { name = ru and "Остеотом" or "Rib Spreader", icon = "inv_weapon_shortblade_105" }
+Bistooltip_items[50677] = { name = ru and "Развевающийся саван" or "Winding Sheet", icon = "item_icecrowncape" }
+Bistooltip_items[50678] = { name = ru and "Печать сонма ртов" or "Seal of Many Mouths", icon = "item_icecrownringc" }
+Bistooltip_items[50679] = { name = ru and "Шлем старой луны" or "Helm of the Elder Moon", icon = "inv_helmet_148" }
+Bistooltip_items[50680] = { name = ru and "Устойчивая к загниванию кираса" or "Rot-Resistant Breastplate", icon = "inv_chest_plate22" }
+Bistooltip_items[50681] = { name = ru and "Гнилостойкие боевые латы" or "Blightborne Warplate", icon = "inv_chest_plate_26" }
+Bistooltip_items[50682] = { name = ru and "Покрытый желчью медальон" or "Bile-Encrusted Medallion", icon = "item_icecrownnecklaceb" }
+Bistooltip_items[50684] = { name = ru and "Шип для пронзания трупов" or "Corpse-Impaling Spike", icon = "inv_wand_35" }
+Bistooltip_items[50685] = { name = ru and "Травма" or "Trauma", icon = "inv_mace_118" }
+Bistooltip_items[50686] = { name = ru and "Рукава акушера смерти" or "Death Surgeon's Sleeves", icon = "inv_bracer_47" }
+Bistooltip_items[50687] = { name = ru and "Наручи Кровосмерча" or "Bloodsunder's Bracers", icon = "inv_bracer_60" }
+Bistooltip_items[50688] = { name = ru and "Шнурованный ремень неруб'арского ловца" or "Nerub'ar Stalker's Cord", icon = "inv_belt_60" }
+Bistooltip_items[50689] = { name = ru and "Панцирь забытых королей" or "Carapace of Forgotten Kings", icon = "inv_chest_mail_11" }
+Bistooltip_items[50690] = { name = ru and "Раздирающие плоть рукавицы" or "Fleshrending Gauntlets", icon = "inv_gauntlets_87" }
+Bistooltip_items[50691] = { name = ru and "Пояс переломанных костей" or "Belt of Broken Bones", icon = "inv_belt_63" }
+Bistooltip_items[50693] = { name = ru and "Сила Гнили" or "Might of Blight", icon = "inv_jewelry_ring_84" }
+Bistooltip_items[50694] = { name = ru and "Запятнанные штаны разносчика чумы" or "Plaguebringer's Stained Pants", icon = "inv_kilt_cloth_02" }
+Bistooltip_items[50695] = { name = ru and "Далекая земля" or "Distant Land", icon = "inv_staff_107" }
+Bistooltip_items[50696] = { name = ru and "Брюки из кожи воинов Плети" or "Leather of Stitched Scourge Parts", icon = "inv_pants_leather_35" }
+Bistooltip_items[50697] = { name = ru and "Омертвелые поножи" or "Gangrenous Leggings", icon = "inv_pants_leather_34" }
+Bistooltip_items[50698] = { name = ru and "Ужасающие эполеты из плоти" or "Horrific Flesh Epaulets", icon = "inv_shoulder_133" }
+Bistooltip_items[50699] = { name = ru and "Сапоги исследователя чумы" or "Plague Scientist's Boots", icon = "inv_boots_cloth_24" }
+Bistooltip_items[50700] = { name = ru and "Праздничное очарование" or "Holiday's Grace", icon = "inv_jewelry_necklace_49" }
+Bistooltip_items[50701] = { name = ru and "Личина забытых" or "Faceplate of the Forgotten", icon = "inv_helmet_154" }
+Bistooltip_items[50702] = { name = ru and "Непроходящая болезнь" or "Lingering Illness", icon = "inv_belt_68" }
+Bistooltip_items[50703] = { name = ru and "Грязные хирургические перчатки" or "Unclean Surgical Gloves", icon = "inv_gauntlets_104" }
+Bistooltip_items[50704] = { name = ru and "Трупное окоченение" or "Rigormortis", icon = "inv_sword_152" }
+Bistooltip_items[50705] = { name = ru and "Окровавленная хламида профессора" or "Professor's Bloodied Smock", icon = "inv_belt_59" }
+Bistooltip_items[50706] = { name = ru and "Миниатюрное поганище в колбе" or "Tiny Abomination in a Jar", icon = "inv_alchemy_enchantedvial" }
+Bistooltip_items[50707] = { name = ru and "Стеганый кушак Астрилиана" or "Astrylian's Sutured Cinch", icon = "inv_belt_61" }
+Bistooltip_items[50708] = { name = ru and "Последнее желание" or "Last Word", icon = "inv_mace_114" }
+Bistooltip_items[50710] = { name = ru and "Келесетов искуситель" or "Keleseth's Seducer", icon = "inv_weapon_hand_33" }
+Bistooltip_items[50711] = { name = ru and "Ботфорты Пустошей" or "Treads of the Wasteland", icon = "inv_boots_mail_06" }
+Bistooltip_items[50712] = { name = ru and "Великий рогатый шлем земляного духа" or "Landsoul's Horned Greathelm", icon = "inv_helmet_151" }
+Bistooltip_items[50713] = { name = ru and "Мешок для казни верховного упыря" or "Geistlord's Punishment Sack", icon = "inv_helmet_149" }
+Bistooltip_items[50714] = { name = ru and "Второй перстень-печатка Валанара" or "Valanar's Other Signet Ring", icon = "inv_jewelry_ring_81" }
+Bistooltip_items[50715] = { name = ru and "Наплечники обледенелых шипов" or "Shoulders of Frost-Tipped Thorns", icon = "inv_shoulder_111" }
+Bistooltip_items[50716] = { name = ru and "Латные боевые перчатки Талдарама" or "Taldaram's Plated Fists", icon = "inv_gauntlets_87" }
+Bistooltip_items[50717] = { name = ru and "Окровавленные шелковые одеяния" or "Sanguine Silk Robes", icon = "inv_chest_cloth_80" }
+Bistooltip_items[50718] = { name = ru and "Королевский багровый плащ" or "Royal Crimson Cloak", icon = "INV_Misc_Cape_18" }
+Bistooltip_items[50719] = { name = ru and "Катушка тенешелка" or "Shadow Silk Spindle", icon = "inv_misc_thread_01" }
+Bistooltip_items[50720] = { name = ru and "Кроваво-красное кольцо лечения" or "Incarnadine Band of Mending", icon = "inv_jewelry_ring_84" }
+Bistooltip_items[50721] = { name = ru and "Наручи хранителя тайны" or "Crypt Keeper's Bracers", icon = "inv_bracer_46" }
+Bistooltip_items[50722] = { name = ru and "Перчатки ритуалиста Сан'лейна" or "San'layn Ritualist Gloves", icon = "inv_gauntlets_92" }
+Bistooltip_items[50723] = { name = ru and "Доспех багровых монет" or "Mail of Crimson Coins", icon = "inv_chest_mail_15" }
+Bistooltip_items[50724] = { name = ru and "Багровое колье Кровавой королевы" or "Blood Queen's Crimson Choker", icon = "inv_jewelcrafting_crimsonspinel_02" }
+Bistooltip_items[50725] = { name = ru and "Угасающий Свет" or "Dying Light", icon = "inv_staff_106" }
+Bistooltip_items[50727] = { name = ru and "Кровавая пучина" or "Bloodfall", icon = "inv_weapon_staff_109" }
+Bistooltip_items[50728] = { name = ru and "Истязающая цепь Лана'тель" or "Lana'thel's Chain of Flagellation", icon = "inv_jewelry_necklace_50" }
+Bistooltip_items[50729] = { name = ru and "Мерзлая стена ледяной цитадели" or "Icecrown Glacial Wall", icon = "inv_shield_75" }
+Bistooltip_items[50730] = { name = ru and "Глоренцельг, священный клинок Серебряной Длани" or "Glorenzelg, High-Blade of the Silver Hand", icon = "inv_sword_153" }
+Bistooltip_items[50731] = { name = ru and "Аркус, большой посох Антонидаса" or "Archus, Greatstaff of Antonidas", icon = "inv_staff_108" }
+Bistooltip_items[50732] = { name = ru and "Прилив Крови, клинок агонии Кел'Тузада" or "Bloodsurge, Kel'Thuzad's Blade of Agony", icon = "inv_sword_150" }
+Bistooltip_items[50733] = { name = ru and "Фал'инраш, Защитник Кель'Таласа" or "Fal'inrush, Defender of Quel'thalas", icon = "inv_weapon_crossbow_38" }
+Bistooltip_items[50734] = { name = ru and "Королевский скипетр Теренаса II" or "Royal Scepter of Terenas II", icon = "inv_mace_115" }
+Bistooltip_items[50735] = { name = ru and "Клятвохранитель, алебарда предводителя следопытов" or "Oathbinder, Charge of the Ranger-General", icon = "inv_weapon_staff_109" }
+Bistooltip_items[50736] = { name = ru and "Падение Небес, крис вечной лжи" or "Heaven's Fall, Kryss of a Thousand Lies", icon = "inv_weapon_shortblade_104" }
+Bistooltip_items[50737] = { name = ru and "Зов хаоса, топор королей Лордерона" or "Havoc's Call, Blade of Lordaeron Kings", icon = "inv_axe_113" }
+Bistooltip_items[50738] = { name = ru and "Митриос, наследие Бронзоборода" or "Mithrios, Bronzebeard's Legacy", icon = "inv_mace_117" }
+Bistooltip_items[50794] = { name = ru and "Вечная зима" or "Neverending Winter", icon = "inv_shield_73" }
+Bistooltip_items[50965] = { name = ru and "Боевой доспех мастера осады" or "Castle Breaker's Battleplate", icon = "inv_chest_plate_25" }
+Bistooltip_items[50968] = { name = ru and "Нагрудный доспех катаклизма" or "Cataclysmic Chestguard", icon = "inv_chest_plate_25" }
+Bistooltip_items[50970] = { name = ru and "Нагрудник путешественника" or "Longstrider's Vest", icon = "inv_chest_mail_11" }
+Bistooltip_items[50972] = { name = ru and "Мундир Искательницы Теней" or "Shadow Seeker's Tunic", icon = "inv_chest_leather_22" }
+Bistooltip_items[50973] = { name = ru and "Одежды из пихты и ели" or "Vestments of Spruce and Fir", icon = "inv_chest_leather_21" }
+Bistooltip_items[50974] = { name = ru and "Облачение ловца метеоров" or "Meteor Chaser's Raiment", icon = "inv_chest_cloth_78" }
+Bistooltip_items[50975] = { name = ru and "Горностаевые одеяния для коронации" or "Ermine Coronation Robes", icon = "inv_chest_cloth_80" }
+Bistooltip_items[50976] = { name = ru and "Рукавицы облучения" or "Gauntlets of Overexposure", icon = "inv_gauntlets_85" }
+Bistooltip_items[50978] = { name = ru and "Рукавицы кракена" or "Gauntlets of the Kraken", icon = "inv_gauntlets_86" }
+Bistooltip_items[50980] = { name = ru and "Полуперчатки хранителя снежной бури" or "Blizzard Keeper's Mitts", icon = "inv_gauntlets_104" }
+Bistooltip_items[50982] = { name = ru and "Когтистые захваты взломщика" or "Cat Burglar's Grips", icon = "inv_gauntlets_79" }
+Bistooltip_items[50983] = { name = ru and "Перчатки ложных знаков" or "Gloves of False Gestures", icon = "inv_gauntlets_90" }
+Bistooltip_items[50984] = { name = ru and "Перчатки неопределенности" or "Gloves of Ambivalence", icon = "inv_gauntlets_92" }
+Bistooltip_items[50987] = { name = ru and "Ремень недоброжелателя" or "Malevolent Girdle", icon = "inv_belt_62" }
+Bistooltip_items[50989] = { name = ru and "Ремень убийцы лича" or "Lich Killer's Lanyard", icon = "inv_belt_70" }
+Bistooltip_items[50991] = { name = ru and "Плетеный пояс в патинах" or "Verdigris Chain Belt", icon = "inv_belt_62" }
+Bistooltip_items[50992] = { name = ru and "Боевой пояс отчаяния" or "Waistband of Despair", icon = "inv_belt_83" }
+Bistooltip_items[50993] = { name = ru and "Пояс ночного ворона" or "Band of the Night Raven", icon = "inv_belt_60" }
+Bistooltip_items[50995] = { name = ru and "Вервие мести" or "Vengeful Noose", icon = "inv_misc_noose_01" }
+Bistooltip_items[50996] = { name = ru and "Пояс несвершившегося" or "Belt of Omission", icon = "inv_belt_66" }
+Bistooltip_items[50997] = { name = ru and "Кушак Оссия" or "Circle of Ossus", icon = "inv_belt_68" }
+Bistooltip_items[51000] = { name = ru and "Ремешок ваятеля плоти" or "Flesh-Shaper's Gurney Strap", icon = "inv_belt_62" }
+Bistooltip_items[51125] = { name = ru and "Освященные латные наплечники повелителя Плети" or "Sanctified Scourgelord Shoulderplates", icon = "inv_shoulder_130" }
+Bistooltip_items[51127] = { name = ru and "Освященный полный шлем повелителя Плети" or "Sanctified Scourgelord Helmet", icon = "inv_helmet_151" }
+Bistooltip_items[51128] = { name = ru and "Освященные рукавицы повелителя Плети" or "Sanctified Scourgelord Gauntlets", icon = "inv_gauntlets_87" }
+Bistooltip_items[51129] = { name = ru and "Освященный боевой доспех повелителя Плети" or "Sanctified Scourgelord Battleplate", icon = "inv_chest_plate_26" }
+Bistooltip_items[51130] = { name = ru and "Освященное наплечье повелителя Плети" or "Sanctified Scourgelord Pauldrons", icon = "inv_shoulder_130" }
+Bistooltip_items[51132] = { name = ru and "Освященные боевые рукавицы повелителя Плети" or "Sanctified Scourgelord Handguards", icon = "inv_gauntlets_87" }
+Bistooltip_items[51133] = { name = ru and "Освященный большой шлем повелителя Плети" or "Sanctified Scourgelord Faceguard", icon = "inv_helmet_151" }
+Bistooltip_items[51134] = { name = ru and "Освященный нагрудный доспех повелителя Плети" or "Sanctified Scourgelord Chestguard", icon = "inv_chest_plate_26" }
+Bistooltip_items[51136] = { name = ru and "Освященные плеточные ножные латы" or "Sanctified Lasherweave Legplates", icon = "inv_pants_leather_35" }
+Bistooltip_items[51138] = { name = ru and "Освященные плеточные рукавицы" or "Sanctified Lasherweave Gauntlets", icon = "inv_gauntlets_83" }
+Bistooltip_items[51140] = { name = ru and "Освященные плеточные наплечные пластины" or "Sanctified Lasherweave Shoulderpads", icon = "inv_shoulder_111" }
+Bistooltip_items[51141] = { name = ru and "Освященное плеточное облачение" or "Sanctified Lasherweave Raiment", icon = "inv_chest_leather_21" }
+Bistooltip_items[51142] = { name = ru and "Освященные плеточные набедренники" or "Sanctified Lasherweave Legguards", icon = "inv_pants_leather_35" }
+Bistooltip_items[51143] = { name = ru and "Освященный плеточный наголовник" or "Sanctified Lasherweave Headguard", icon = "inv_helmet_148" }
+Bistooltip_items[51144] = { name = ru and "Освященные плеточные боевые перчатки" or "Sanctified Lasherweave Handgrips", icon = "inv_gauntlets_83" }
+Bistooltip_items[51146] = { name = ru and "Освященные плеточные брюки" or "Sanctified Lasherweave Trousers", icon = "inv_pants_leather_35" }
+Bistooltip_items[51148] = { name = ru and "Освященные плеточные перчатки" or "Sanctified Lasherweave Gloves", icon = "inv_gauntlets_83" }
+Bistooltip_items[51153] = { name = ru and "Освященный головной убор ан'кахарского охотника за кровью" or "Sanctified Ahn'Kahar Blood Hunter's Headpiece", icon = "inv_helmet_158" }
+Bistooltip_items[51154] = { name = ru and "Освященные боевые рукавицы ан'кахарского охотника за кровью" or "Sanctified Ahn'Kahar Blood Hunter's Handguards", icon = "inv_gauntlets_84" }
+Bistooltip_items[51155] = { name = ru and "Освященные наплечные пластины волшебника крови" or "Sanctified Bloodmage Shoulderpads", icon = "inv_shoulder_116" }
+Bistooltip_items[51156] = { name = ru and "Освященное одеяние волшебника крови" or "Sanctified Bloodmage Robe", icon = "inv_chest_cloth_78" }
+Bistooltip_items[51157] = { name = ru and "Освященные поножи волшебника крови" or "Sanctified Bloodmage Leggings", icon = "inv_pants_cloth_34" }
+Bistooltip_items[51158] = { name = ru and "Освященный капюшон волшебника крови" or "Sanctified Bloodmage Hood", icon = "inv_helmet_150red" }
+Bistooltip_items[51159] = { name = ru and "Освященные перчатки волшебника крови" or "Sanctified Bloodmage Gloves", icon = "inv_gauntlets_90" }
+Bistooltip_items[51161] = { name = ru and "Освященные ножные латы клятвы Свету" or "Sanctified Lightsworn Legplates", icon = "inv_pants_plate_33" }
+Bistooltip_items[51163] = { name = ru and "Освященные рукавицы клятвы Свету" or "Sanctified Lightsworn Gauntlets", icon = "inv_gauntlets_85" }
+Bistooltip_items[51166] = { name = ru and "Освященный наплеч клятвы Свету" or "Sanctified Lightsworn Spaulders", icon = "inv_shoulder_117" }
+Bistooltip_items[51167] = { name = ru and "Освященный головной убор клятвы Свету" or "Sanctified Lightsworn Headpiece", icon = "inv_helmet_154" }
+Bistooltip_items[51170] = { name = ru and "Освященные наплечные щитки клятвы Свету" or "Sanctified Lightsworn Shoulderguards", icon = "inv_shoulder_117" }
+Bistooltip_items[51171] = { name = ru and "Освященные набедренники клятвы Свету" or "Sanctified Lightsworn Legguards", icon = "inv_pants_plate_33" }
+Bistooltip_items[51172] = { name = ru and "Освященные боевые рукавицы клятвы Свету" or "Sanctified Lightsworn Handguards", icon = "inv_gauntlets_85" }
+Bistooltip_items[51173] = { name = ru and "Освященный большой шлем клятвы Свету" or "Sanctified Lightsworn Faceguard", icon = "inv_helmet_154" }
+Bistooltip_items[51174] = { name = ru and "Освященный нагрудный доспех клятвы Свету" or "Sanctified Lightsworn Chestguard", icon = "inv_chest_plate22" }
+Bistooltip_items[51175] = { name = ru and "Освященные наплечные пластины послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Shoulderpads", icon = "inv_shoulder_119" }
+Bistooltip_items[51176] = { name = ru and "Освященное одеяние послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Robe", icon = "inv_chest_cloth_80" }
+Bistooltip_items[51177] = { name = ru and "Освященные поножи послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Leggings", icon = "inv_pants_cloth_35" }
+Bistooltip_items[51178] = { name = ru and "Освященный капюшон послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Hood", icon = "inv_helmet_156" }
+Bistooltip_items[51179] = { name = ru and "Освященные перчатки послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Gloves", icon = "inv_gauntlets_92" }
+Bistooltip_items[51181] = { name = ru and "Освященные штаны послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Pants", icon = "inv_pants_cloth_35" }
+Bistooltip_items[51182] = { name = ru and "Освященное оплечье послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Mantle", icon = "inv_shoulder_119" }
+Bistooltip_items[51183] = { name = ru and "Освященные повязки послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Handwraps", icon = "inv_gauntlets_92" }
+Bistooltip_items[51184] = { name = ru and "Освященный клобук послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Cowl", icon = "inv_helmet_156" }
+Bistooltip_items[51185] = { name = ru and "Освященное наплечье теневого клинка" or "Sanctified Shadowblade Pauldrons", icon = "inv_shoulder_112" }
+Bistooltip_items[51186] = { name = ru and "Освященные ножные латы теневого клинка" or "Sanctified Shadowblade Legplates", icon = "inv_pants_leather_34" }
+Bistooltip_items[51187] = { name = ru and "Освященный полный шлем теневого клинка" or "Sanctified Shadowblade Helmet", icon = "inv_helmet_149" }
+Bistooltip_items[51189] = { name = ru and "Освященная кираса теневого клинка" or "Sanctified Shadowblade Breastplate", icon = "inv_chest_leather_22" }
+Bistooltip_items[51190] = { name = ru and "Освященный мундир ледяной ведьмы" or "Sanctified Frost Witch's Tunic", icon = "inv_chest_mail_15" }
+Bistooltip_items[51192] = { name = ru and "Освященный головной убор ледяной ведьмы" or "Sanctified Frost Witch's Headpiece", icon = "inv_helmet_169" }
+Bistooltip_items[51194] = { name = ru and "Освященный наплеч ледяной ведьмы" or "Sanctified Frost Witch's Spaulders", icon = "inv_shoulder_133" }
+Bistooltip_items[51195] = { name = ru and "Освященный нагрудный доспех ледяной ведьмы" or "Sanctified Frost Witch's Chestguard", icon = "inv_chest_mail_15" }
+Bistooltip_items[51196] = { name = ru and "Освященные захваты ледяной ведьмы" or "Sanctified Frost Witch's Grips", icon = "inv_gauntlets_104" }
+Bistooltip_items[51197] = { name = ru and "Освященный большой шлем ледяной ведьмы" or "Sanctified Frost Witch's Faceguard", icon = "inv_helmet_169" }
+Bistooltip_items[51198] = { name = ru and "Освященный боевой килт ледяной ведьмы" or "Sanctified Frost Witch's War-Kilt", icon = "inv_kilt_mail_01" }
+Bistooltip_items[51201] = { name = ru and "Освященные перчатки ледяной ведьмы" or "Sanctified Frost Witch's Gloves", icon = "inv_gauntlets_104" }
+Bistooltip_items[51202] = { name = ru and "Освященный шлем ледяной ведьмы" or "Sanctified Frost Witch's Helm", icon = "inv_helmet_169" }
+Bistooltip_items[51203] = { name = ru and "Освященный килт ледяной ведьмы" or "Sanctified Frost Witch's Kilt", icon = "inv_kilt_mail_01" }
+Bistooltip_items[51205] = { name = ru and "Освященные наплечные пластины мрачного шабаша" or "Sanctified Dark Coven Shoulderpads", icon = "inv_shoulder_114" }
+Bistooltip_items[51207] = { name = ru and "Освященные поножи мрачного шабаша" or "Sanctified Dark Coven Leggings", icon = "inv_kilt_cloth_02" }
+Bistooltip_items[51208] = { name = ru and "Освященный капюшон мрачного шабаша" or "Sanctified Dark Coven Hood", icon = "inv_helmet_152" }
+Bistooltip_items[51209] = { name = ru and "Освященные перчатки мрачного шабаша" or "Sanctified Dark Coven Gloves", icon = "inv_gauntlets_88" }
+Bistooltip_items[51210] = { name = ru and "Освященные латные наплечники имирьярского повелителя" or "Sanctified Ymirjar Lord's Shoulderplates", icon = "inv_shoulder_129" }
+Bistooltip_items[51215] = { name = ru and "Освященное наплечье имирьярского повелителя" or "Sanctified Ymirjar Lord's Pauldrons", icon = "inv_shoulder_129" }
+Bistooltip_items[51216] = { name = ru and "Освященные набедренники имирьярского повелителя" or "Sanctified Ymirjar Lord's Legguards", icon = "inv_pants_plate_32" }
+Bistooltip_items[51217] = { name = ru and "Освященные боевые рукавицы имирьярского повелителя" or "Sanctified Ymirjar Lord's Handguards", icon = "inv_gauntlets_86" }
+Bistooltip_items[51218] = { name = ru and "Освященный великий шлем имирьярского повелителя" or "Sanctified Ymirjar Lord's Greathelm", icon = "inv_helmet_158" }
+Bistooltip_items[51220] = { name = ru and "Освященная кираса имирьярского повелителя" or "Sanctified Ymirjar Lord's Breastplate", icon = "inv_chest_plate_25" }
+Bistooltip_items[51221] = { name = ru and "Освященный великий шлем имирьярского повелителя" or "Sanctified Ymirjar Lord's Greathelm", icon = "inv_helmet_158" }
+Bistooltip_items[51222] = { name = ru and "Освященные боевые рукавицы имирьярского повелителя" or "Sanctified Ymirjar Lord's Handguards", icon = "inv_gauntlets_86" }
+Bistooltip_items[51223] = { name = ru and "Освященные набедренники имирьярского повелителя" or "Sanctified Ymirjar Lord's Legguards", icon = "inv_pants_plate_32" }
+Bistooltip_items[51224] = { name = ru and "Освященное наплечье имирьярского повелителя" or "Sanctified Ymirjar Lord's Pauldrons", icon = "inv_shoulder_129" }
+Bistooltip_items[51225] = { name = ru and "Освященный боевой доспех имирьярского повелителя" or "Sanctified Ymirjar Lord's Battleplate", icon = "inv_chest_plate_25" }
+Bistooltip_items[51226] = { name = ru and "Освященные рукавицы имирьярского повелителя" or "Sanctified Ymirjar Lord's Gauntlets", icon = "inv_gauntlets_86" }
+Bistooltip_items[51227] = { name = ru and "Освященный полный шлем имирьярского повелителя" or "Sanctified Ymirjar Lord's Helmet", icon = "inv_helmet_158" }
+Bistooltip_items[51228] = { name = ru and "Освященные ножные латы имирьярского повелителя" or "Sanctified Ymirjar Lord's Legplates", icon = "inv_pants_plate_32" }
+Bistooltip_items[51229] = { name = ru and "Освященные латные наплечники имирьярского повелителя" or "Sanctified Ymirjar Lord's Shoulderplates", icon = "inv_shoulder_129" }
+Bistooltip_items[51230] = { name = ru and "Освященные перчатки мрачного шабаша" or "Sanctified Dark Coven Gloves", icon = "inv_gauntlets_88" }
+Bistooltip_items[51231] = { name = ru and "Освященный капюшон мрачного шабаша" or "Sanctified Dark Coven Hood", icon = "inv_helmet_152" }
+Bistooltip_items[51232] = { name = ru and "Освященные поножи мрачного шабаша" or "Sanctified Dark Coven Leggings", icon = "inv_kilt_cloth_02" }
+Bistooltip_items[51233] = { name = ru and "Освященное одеяние мрачного шабаша" or "Sanctified Dark Coven Robe", icon = "inv_chest_cloth_77" }
+Bistooltip_items[51234] = { name = ru and "Освященные наплечные пластины мрачного шабаша" or "Sanctified Dark Coven Shoulderpads", icon = "inv_shoulder_114" }
+Bistooltip_items[51235] = { name = ru and "Освященные наплечные пластины ледяной ведьмы" or "Sanctified Frost Witch's Shoulderpads", icon = "inv_shoulder_133" }
+Bistooltip_items[51236] = { name = ru and "Освященный килт ледяной ведьмы" or "Sanctified Frost Witch's Kilt", icon = "inv_kilt_mail_01" }
+Bistooltip_items[51237] = { name = ru and "Освященный шлем ледяной ведьмы" or "Sanctified Frost Witch's Helm", icon = "inv_helmet_169" }
+Bistooltip_items[51238] = { name = ru and "Освященные перчатки ледяной ведьмы" or "Sanctified Frost Witch's Gloves", icon = "inv_gauntlets_104" }
+Bistooltip_items[51239] = { name = ru and "Освященный хауберк ледяной ведьмы" or "Sanctified Frost Witch's Hauberk", icon = "inv_chest_mail_15" }
+Bistooltip_items[51240] = { name = ru and "Освященные наплечные щитки ледяной ведьмы" or "Sanctified Frost Witch's Shoulderguards", icon = "inv_shoulder_133" }
+Bistooltip_items[51241] = { name = ru and "Освященный боевой килт ледяной ведьмы" or "Sanctified Frost Witch's War-Kilt", icon = "inv_kilt_mail_01" }
+Bistooltip_items[51242] = { name = ru and "Освященный большой шлем ледяной ведьмы" or "Sanctified Frost Witch's Faceguard", icon = "inv_helmet_169" }
+Bistooltip_items[51243] = { name = ru and "Освященные захваты ледяной ведьмы" or "Sanctified Frost Witch's Grips", icon = "inv_gauntlets_104" }
+Bistooltip_items[51244] = { name = ru and "Освященный нагрудный доспех ледяной ведьмы" or "Sanctified Frost Witch's Chestguard", icon = "inv_chest_mail_15" }
+Bistooltip_items[51246] = { name = ru and "Освященные набедренники ледяной ведьмы" or "Sanctified Frost Witch's Legguards", icon = "inv_kilt_mail_01" }
+Bistooltip_items[51247] = { name = ru and "Освященный головной убор ледяной ведьмы" or "Sanctified Frost Witch's Headpiece", icon = "inv_helmet_169" }
+Bistooltip_items[51248] = { name = ru and "Освященные боевые рукавицы ледяной ведьмы" or "Sanctified Frost Witch's Handguards", icon = "inv_gauntlets_104" }
+Bistooltip_items[51249] = { name = ru and "Освященный мундир ледяной ведьмы" or "Sanctified Frost Witch's Tunic", icon = "inv_chest_mail_15" }
+Bistooltip_items[51250] = { name = ru and "Освященная кираса теневого клинка" or "Sanctified Shadowblade Breastplate", icon = "inv_chest_leather_22" }
+Bistooltip_items[51251] = { name = ru and "Освященные рукавицы теневого клинка" or "Sanctified Shadowblade Gauntlets", icon = "inv_gauntlets_85" }
+Bistooltip_items[51252] = { name = ru and "Освященный полный шлем теневого клинка" or "Sanctified Shadowblade Helmet", icon = "inv_helmet_149" }
+Bistooltip_items[51253] = { name = ru and "Освященные ножные латы теневого клинка" or "Sanctified Shadowblade Legplates", icon = "inv_pants_leather_34" }
+Bistooltip_items[51254] = { name = ru and "Освященное наплечье теневого клинка" or "Sanctified Shadowblade Pauldrons", icon = "inv_shoulder_112" }
+Bistooltip_items[51255] = { name = ru and "Освященный клобук послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Cowl", icon = "inv_helmet_156" }
+Bistooltip_items[51256] = { name = ru and "Освященные повязки послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Handwraps", icon = "inv_gauntlets_92" }
+Bistooltip_items[51257] = { name = ru and "Освященное оплечье послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Mantle", icon = "inv_shoulder_119" }
+Bistooltip_items[51258] = { name = ru and "Освященные штаны послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Pants", icon = "inv_pants_cloth_35" }
+Bistooltip_items[51259] = { name = ru and "Освященное облачение послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Raiments", icon = "inv_chest_cloth_80" }
+Bistooltip_items[51260] = { name = ru and "Освященные перчатки послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Gloves", icon = "inv_gauntlets_92" }
+Bistooltip_items[51261] = { name = ru and "Освященный капюшон послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Hood", icon = "inv_helmet_156" }
+Bistooltip_items[51262] = { name = ru and "Освященные поножи послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Leggings", icon = "inv_pants_cloth_35" }
+Bistooltip_items[51263] = { name = ru and "Освященное одеяние послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Robe", icon = "inv_chest_cloth_80" }
+Bistooltip_items[51264] = { name = ru and "Освященные наплечные пластины послушника из Багрового Легиона" or "Sanctified Crimson Acolyte Shoulderpads", icon = "inv_shoulder_119" }
+Bistooltip_items[51265] = { name = ru and "Освященный нагрудный доспех клятвы Свету" or "Sanctified Lightsworn Chestguard", icon = "inv_chest_plate22" }
+Bistooltip_items[51266] = { name = ru and "Освященный большой шлем клятвы Свету" or "Sanctified Lightsworn Faceguard", icon = "inv_helmet_154" }
+Bistooltip_items[51267] = { name = ru and "Освященные боевые рукавицы клятвы Свету" or "Sanctified Lightsworn Handguards", icon = "inv_gauntlets_85" }
+Bistooltip_items[51268] = { name = ru and "Освященные набедренники клятвы Свету" or "Sanctified Lightsworn Legguards", icon = "inv_pants_plate_33" }
+Bistooltip_items[51269] = { name = ru and "Освященные наплечные щитки клятвы Свету" or "Sanctified Lightsworn Shoulderguards", icon = "inv_shoulder_117" }
+Bistooltip_items[51271] = { name = ru and "Освященные наголенники клятвы Свету" or "Sanctified Lightsworn Greaves", icon = "inv_pants_plate_33" }
+Bistooltip_items[51272] = { name = ru and "Освященный головной убор клятвы Свету" or "Sanctified Lightsworn Headpiece", icon = "inv_helmet_154" }
+Bistooltip_items[51273] = { name = ru and "Освященный наплеч клятвы Свету" or "Sanctified Lightsworn Spaulders", icon = "inv_shoulder_117" }
+Bistooltip_items[51274] = { name = ru and "Освященный мундир клятвы Свету" or "Sanctified Lightsworn Tunic", icon = "inv_chest_plate22" }
+Bistooltip_items[51275] = { name = ru and "Освященный боевой доспех клятвы Свету" or "Sanctified Lightsworn Battleplate", icon = "inv_chest_plate22" }
+Bistooltip_items[51276] = { name = ru and "Освященные рукавицы клятвы Свету" or "Sanctified Lightsworn Gauntlets", icon = "inv_gauntlets_85" }
+Bistooltip_items[51277] = { name = ru and "Освященный полный шлем клятвы Свету" or "Sanctified Lightsworn Helmet", icon = "inv_helmet_154" }
+Bistooltip_items[51278] = { name = ru and "Освященные ножные латы клятвы Свету" or "Sanctified Lightsworn Legplates", icon = "inv_pants_plate_33" }
+Bistooltip_items[51279] = { name = ru and "Освященные латные наплечники клятвы Свету" or "Sanctified Lightsworn Shoulderplates", icon = "inv_shoulder_117" }
+Bistooltip_items[51280] = { name = ru and "Освященные перчатки волшебника крови" or "Sanctified Bloodmage Gloves", icon = "inv_gauntlets_90black" }
+Bistooltip_items[51281] = { name = ru and "Освященный капюшон волшебника крови" or "Sanctified Bloodmage Hood", icon = "inv_helmet_150black" }
+Bistooltip_items[51282] = { name = ru and "Освященные поножи волшебника крови" or "Sanctified Bloodmage Leggings", icon = "inv_pants_cloth_34black" }
+Bistooltip_items[51283] = { name = ru and "Освященное одеяние волшебника крови" or "Sanctified Bloodmage Robe", icon = "inv_chest_cloth_78black" }
+Bistooltip_items[51284] = { name = ru and "Освященные наплечные пластины волшебника крови" or "Sanctified Bloodmage Shoulderpads", icon = "inv_shoulder_116black" }
+Bistooltip_items[51285] = { name = ru and "Освященные боевые рукавицы ан'кахарского охотника за кровью" or "Sanctified Ahn'Kahar Blood Hunter's Handguards", icon = "inv_gauntlets_84" }
+Bistooltip_items[51286] = { name = ru and "Освященный головной убор ан'кахарского охотника за кровью" or "Sanctified Ahn'Kahar Blood Hunter's Headpiece", icon = "inv_helmet_158" }
+Bistooltip_items[51287] = { name = ru and "Освященные набедренники ан'кахарского охотника за кровью" or "Sanctified Ahn'Kahar Blood Hunter's Legguards", icon = "inv_pants_mail_32" }
+Bistooltip_items[51288] = { name = ru and "Освященный наплеч ан'кахарского охотника за кровью" or "Sanctified Ahn'Kahar Blood Hunter's Spaulders", icon = "inv_shoulder_113" }
+Bistooltip_items[51289] = { name = ru and "Освященный мундир ан'кахарского охотника за кровью" or "Sanctified Ahn'Kahar Blood Hunter's Tunic", icon = "inv_chest_mail_11" }
+Bistooltip_items[51290] = { name = ru and "Освященный плеточный убор" or "Sanctified Lasherweave Cover", icon = "inv_helmet_148" }
+Bistooltip_items[51291] = { name = ru and "Освященные плеточные перчатки" or "Sanctified Lasherweave Gloves", icon = "inv_gauntlets_83" }
+Bistooltip_items[51292] = { name = ru and "Освященное плеточное оплечье" or "Sanctified Lasherweave Mantle", icon = "inv_shoulder_111" }
+Bistooltip_items[51293] = { name = ru and "Освященные плеточные брюки" or "Sanctified Lasherweave Trousers", icon = "inv_pants_leather_35" }
+Bistooltip_items[51294] = { name = ru and "Освященные плеточные одежды" or "Sanctified Lasherweave Vestment", icon = "inv_chest_leather_21" }
+Bistooltip_items[51295] = { name = ru and "Освященные плеточные боевые перчатки" or "Sanctified Lasherweave Handgrips", icon = "inv_gauntlets_83" }
+Bistooltip_items[51296] = { name = ru and "Освященный плеточный наголовник" or "Sanctified Lasherweave Headguard", icon = "inv_helmet_148" }
+Bistooltip_items[51297] = { name = ru and "Освященные плеточные набедренники" or "Sanctified Lasherweave Legguards", icon = "inv_pants_leather_35" }
+Bistooltip_items[51298] = { name = ru and "Освященное плеточное облачение" or "Sanctified Lasherweave Raiment", icon = "inv_chest_leather_21" }
+Bistooltip_items[51299] = { name = ru and "Освященные плеточные наплечные пластины" or "Sanctified Lasherweave Shoulderpads", icon = "inv_shoulder_111" }
+Bistooltip_items[51301] = { name = ru and "Освященные плеточные рукавицы" or "Sanctified Lasherweave Gauntlets", icon = "inv_gauntlets_83" }
+Bistooltip_items[51302] = { name = ru and "Освященный плеточный полный шлем" or "Sanctified Lasherweave Helmet", icon = "inv_helmet_148" }
+Bistooltip_items[51303] = { name = ru and "Освященные плеточные ножные латы" or "Sanctified Lasherweave Legplates", icon = "inv_pants_leather_35" }
+Bistooltip_items[51304] = { name = ru and "Освященное плеточное наплечье" or "Sanctified Lasherweave Pauldrons", icon = "inv_shoulder_111" }
+Bistooltip_items[51305] = { name = ru and "Освященный нагрудный доспех повелителя Плети" or "Sanctified Scourgelord Chestguard", icon = "inv_chest_plate_26" }
+Bistooltip_items[51306] = { name = ru and "Освященный большой шлем повелителя Плети" or "Sanctified Scourgelord Faceguard", icon = "inv_helmet_151" }
+Bistooltip_items[51307] = { name = ru and "Освященные боевые рукавицы повелителя Плети" or "Sanctified Scourgelord Handguards", icon = "inv_gauntlets_87" }
+Bistooltip_items[51308] = { name = ru and "Освященные набедренники повелителя Плети" or "Sanctified Scourgelord Legguards", icon = "inv_pants_plate_31" }
+Bistooltip_items[51309] = { name = ru and "Освященное наплечье повелителя Плети" or "Sanctified Scourgelord Pauldrons", icon = "inv_shoulder_130" }
+Bistooltip_items[51310] = { name = ru and "Освященный боевой доспех повелителя Плети" or "Sanctified Scourgelord Battleplate", icon = "inv_chest_plate_26" }
+Bistooltip_items[51311] = { name = ru and "Освященные рукавицы повелителя Плети" or "Sanctified Scourgelord Gauntlets", icon = "inv_gauntlets_87" }
+Bistooltip_items[51312] = { name = ru and "Освященный полный шлем повелителя Плети" or "Sanctified Scourgelord Helmet", icon = "inv_helmet_151" }
+Bistooltip_items[51313] = { name = ru and "Освященные ножные латы повелителя Плети" or "Sanctified Scourgelord Legplates", icon = "inv_pants_plate_31" }
+Bistooltip_items[51314] = { name = ru and "Освященные латные наплечники повелителя Плети" or "Sanctified Scourgelord Shoulderplates", icon = "inv_shoulder_130" }
+Bistooltip_items[51564] = { name = ru and "Имирьярский пояс из железной нити" or "Ironrope Belt of Ymirjar", icon = "inv_belt_62" }
+Bistooltip_items[51811] = { name = ru and "Наплечные щитки из кристаллической кости" or "Shoulderguards of Crystalline Bone", icon = "inv_shoulder_133" }
+Bistooltip_items[51812] = { name = ru and "Утерянная павеза синих драконов" or "Lost Pavise of the Blue Flight", icon = "inv_shield_74" }
+Bistooltip_items[51813] = { name = ru and "Одеяния лазурного падения" or "Robes of Azure Downfall", icon = "inv_chest_cloth_77" }
+Bistooltip_items[51815] = { name = ru and "Стылый хладаррский резак" or "Bleak Coldarra Carver", icon = "inv_weapon_shortblade_101" }
+Bistooltip_items[51816] = { name = ru and "Высокие шипованные ботинки Плети" or "Scourge Fanged Stompers", icon = "inv_boots_plate_13" }
+Bistooltip_items[51817] = { name = ru and "Ножные латы небесного раздора" or "Legplates of Aetheric Strife", icon = "inv_pants_plate_31" }
+Bistooltip_items[51818] = { name = ru and "Ботфорты драконьего крыла" or "Wyrmwing Treads", icon = "inv_boots_mail_06" }
+Bistooltip_items[51820] = { name = ru and "Тяжелые наручи королевы ледяных змеев" or "Vambraces of the Frost Wyrm Queen", icon = "inv_bracer_41" }
+Bistooltip_items[51822] = { name = ru and "Подвеска инеевого узора" or "Rimetooth Pendant", icon = "INV_Jewelry_Amulet_06" }
+Bistooltip_items[51823] = { name = ru and "Поножи искаженного разума" or "Leggings of the Refracted Mind", icon = "inv_pants_cloth_35" }
+Bistooltip_items[51826] = { name = ru and "Длинный плащ лича" or "Lich Wrappings", icon = "INV_Misc_Cape_19" }
+Bistooltip_items[51827] = { name = ru and "Перчатки вестника шторма" or "Stormbringer Gloves", icon = "inv_gauntlets_104" }
+Bistooltip_items[51829] = { name = ru and "Набедренники переплетения снов" or "Legguards of the Twisted Dream", icon = "inv_pants_mail_32" }
+Bistooltip_items[51830] = { name = ru and "Наплечники из кожи дракончика" or "Skinned Whelp Shoulders", icon = "inv_shoulder_112" }
+Bistooltip_items[51831] = { name = ru and "Имирьярский пояс из железной нити" or "Ironrope Belt of Ymirjar", icon = "inv_belt_63" }
+Bistooltip_items[51832] = { name = ru and "Наручники тайги" or "Taiga Bindings", icon = "inv_bracer_43" }
+Bistooltip_items[51834] = { name = ru and "Карабин охотника снов" or "Dreamhunter's Carbine", icon = "inv_weapon_rifle_39" }
+Bistooltip_items[51835] = { name = ru and "Венорежущие рукавицы" or "Veincrusher Gauntlets", icon = "inv_gauntlets_87" }
+Bistooltip_items[51837] = { name = ru and "Клобук пагубного спокойствия" or "Cowl of Malefic Repose", icon = "inv_helmet_152" }
+Bistooltip_items[51838] = { name = ru and "Кровавый ноготь Лана'тель" or "Lana'thel's Bloody Nail", icon = "inv_wand_35" }
+Bistooltip_items[51839] = { name = ru and "Наплечные пластины опаляющего поцелуя" or "Shoulderpads of the Searing Kiss", icon = "inv_shoulder_111" }
+Bistooltip_items[51840] = { name = ru and "Нагрудный доспех переливающихся стихий" or "Chestguard of Siphoned Elements", icon = "inv_chest_mail_15" }
+Bistooltip_items[51841] = { name = ru and "Инкрустированные слоновой костью поножи" or "Ivory-Inlaid Leggings", icon = "inv_pants_leather_34" }
+Bistooltip_items[51843] = { name = ru and "Печать королевы сумерек" or "Seal of the Twilight Queen", icon = "INV_Jewelry_Ring_70" }
+Bistooltip_items[51844] = { name = ru and "Пастераздирающие боевые рукавицы" or "Throatrender Handguards", icon = "inv_gauntlets_87" }
+Bistooltip_items[51845] = { name = ru and "Копьестрел" or "Stakethrower", icon = "inv_weapon_rifle_39" }
+Bistooltip_items[51847] = { name = ru and "Наплеч Кровавых принцев" or "Spaulders of the Blood Princes", icon = "inv_shoulder_130" }
+Bistooltip_items[51848] = { name = ru and "Накидка удрученного целителя" or "Heartsick Mender's Cape", icon = "inv_misc_cape_20" }
+Bistooltip_items[51849] = { name = ru and "Плетеное рубиновое кольцо" or "Cerise Coiled Ring", icon = "item_icecrownringc" }
+Bistooltip_items[51850] = { name = ru and "Сапоги бледного трупа" or "Pale Corpse Boots", icon = "inv_boots_cloth_27" }
+Bistooltip_items[51851] = { name = ru and "Облачениe кровавого духа" or "Bloodsoul Raiment", icon = "inv_chest_cloth_80" }
+Bistooltip_items[51852] = { name = ru and "Жезл багряной крови" or "Wand of Ruby Claret", icon = "inv_wand_34" }
+Bistooltip_items[51853] = { name = ru and "Ремень кровопийцы" or "Blood-Drinker's Girdle", icon = "inv_belt_60" }
+Bistooltip_items[51854] = { name = ru and "Набедренники воительницы" or "Battle-Maiden's Legguards", icon = "inv_pants_plate_31" }
+Bistooltip_items[51855] = { name = ru and "Печатка тройных клыков" or "Thrice Fanged Signet", icon = "item_icecrownringb" }
+Bistooltip_items[51856] = { name = ru and "Мягкие туфли Талдарама" or "Taldaram's Soft Slippers", icon = "inv_boots_leather_07" }
+Bistooltip_items[51857] = { name = ru and "Большое копье Герсира" or "Hersir's Greatspear", icon = "inv_weapon_staff_109" }
+Bistooltip_items[51858] = { name = ru and "Душегуб" or "Soulbreaker", icon = "inv_sword_151" }
+Bistooltip_items[51859] = { name = ru and "Наплечники губительной немощи" or "Shoulders of Ruinous Senility", icon = "inv_shoulder_114" }
+Bistooltip_items[51860] = { name = ru and "Килт из пульсирующей плоти" or "Rippling Flesh Kilt", icon = "inv_kilt_mail_01" }
+Bistooltip_items[51862] = { name = ru and "Клейменый шнурованный ремень" or "Cauterized Cord", icon = "inv_belt_64" }
+Bistooltip_items[51863] = { name = ru and "Подвеска раздвоенных вен" or "Pendant of Split Veins", icon = "inv_jewelry_talisman_16" }
+Bistooltip_items[51864] = { name = ru and "Наплечные пластины отвратительного ритуала" or "Shoulderpads of the Morbid Ritual", icon = "inv_shoulder_113" }
+Bistooltip_items[51865] = { name = ru and "Скальпельные наплечные щитки" or "Scalpel-Sharpening Shoulderguards", icon = "inv_shoulder_130" }
+Bistooltip_items[51866] = { name = ru and "Выброшенный мешок внутренностей" or "Discarded Bag of Entrails", icon = "inv_helmet_149" }
+Bistooltip_items[51867] = { name = ru and "Зараженное колье" or "Infected Choker", icon = "item_icecrownnecklaceb" }
+Bistooltip_items[51868] = { name = ru and "Скальпель для кромсания плоти" or "Flesh-Carving Scalpel", icon = "inv_weapon_shortblade_102" }
+Bistooltip_items[51869] = { name = ru and "Пластический хирург" or "The Facelifter", icon = "inv_sword_154" }
+Bistooltip_items[51871] = { name = ru and "Колье из порочных бриллиантов" or "Choker of Filthy Diamonds", icon = "inv_jewelry_necklace_49" }
+Bistooltip_items[51872] = { name = ru and "Наручи эфирного погружения" or "Ether-Soaked Bracers", icon = "inv_bracer_44" }
+Bistooltip_items[51874] = { name = ru and "Перчатки сломанных пальцев" or "Gloves of Broken Fingers", icon = "inv_gauntlets_92" }
+Bistooltip_items[51877] = { name = ru and "Затрудняющий обзор шлем Талдрона" or "Taldron's Short-Sighted Helm", icon = "inv_helmet_158" }
+Bistooltip_items[51878] = { name = ru and "Разрушающее кольцо Гниломорда" or "Rotface's Rupturing Ring", icon = "item_icecrownringd" }
+Bistooltip_items[51879] = { name = ru and "Ремешок ваятеля плоти" or "Flesh-Shaper's Gurney Strap", icon = "inv_belt_63" }
+Bistooltip_items[51880] = { name = ru and "Точный нож Глута" or "Gluth's Fetching Knife", icon = "INV_ThrowingKnife_01" }
+Bistooltip_items[51881] = { name = ru and "Стержень прозрачного льда" or "Shaft of Glacial Ice", icon = "inv_staff_106" }
+Bistooltip_items[51882] = { name = ru and "Килт открытых ран" or "Kilt of Untreated Wounds", icon = "inv_kilt_cloth_02" }
+Bistooltip_items[51883] = { name = ru and "Наплечные щитки кровавого хирурга" or "Bloodstained Surgeon's Shoulderguards", icon = "inv_shoulder_119" }
+Bistooltip_items[51884] = { name = ru and "Печатка гниения" or "Signet of Putrefaction", icon = "inv_jewelry_ring_82" }
+Bistooltip_items[51888] = { name = ru and "Многослойный кожаный плащ" or "Cloak of Many Skins", icon = "INV_Misc_Cape_Naxxramas_01" }
+Bistooltip_items[51889] = { name = ru and "Впитавшие чуму кожаные поножи" or "Plague-Soaked Leather Leggings", icon = "inv_pants_leather_34" }
+Bistooltip_items[51890] = { name = ru and "Прогнивший ошейник Прелести" or "Precious's Putrid Collar", icon = "INV_JEWELRY_RING_78" }
+Bistooltip_items[51892] = { name = ru and "Напалечники гниения" or "Festering Fingerguards", icon = "inv_gauntlets_87" }
+Bistooltip_items[51893] = { name = ru and "Выворачиватель кишок" or "Gutbuster", icon = "inv_mace_114" }
+Bistooltip_items[51894] = { name = ru and "Подвеска расколотой души" or "Soulcleave Pendant", icon = "item_icecrownnecklacea" }
+Bistooltip_items[51895] = { name = ru and "Ножные латы из Кузницы Смерти" or "Deathforged Legplates", icon = "inv_pants_plate_31" }
+Bistooltip_items[51896] = { name = ru and "Сверкающий клобук чудотворца" or "Thaumaturge's Crackling Cowl", icon = "inv_helmet_156" }
+Bistooltip_items[51897] = { name = ru and "Поножи нескончаемого кровопролития" or "Leggings of Unrelenting Blood", icon = "inv_pants_leather_35" }
+Bistooltip_items[51899] = { name = ru and "Сандали ледяного шпиля" or "Icecrown Spire Sandals", icon = "inv_boots_cloth_24" }
+Bistooltip_items[51900] = { name = ru and "Закаленное льдом кольцо Саурфанга" or "Saurfang's Cold-Forged Band", icon = "inv_jewelry_ring_81" }
+Bistooltip_items[51901] = { name = ru and "Наручи плевка горгульи" or "Gargoyle Spit Bracers", icon = "inv_bracer_43" }
+Bistooltip_items[51902] = { name = ru and "Выщербленный панцирь" or "Blade-Scored Carapace", icon = "inv_chest_plate_26" }
+Bistooltip_items[51903] = { name = ru and "Хауберк тысячи порезов" or "Hauberk of a Thousand Cuts", icon = "inv_chest_mail_07" }
+Bistooltip_items[51904] = { name = ru and "Душители Плети" or "Scourge Stranglers", icon = "inv_gauntlets_79" }
+Bistooltip_items[51905] = { name = ru and "Клинок очищения Рамаладни" or "Ramaladni's Blade of Culling", icon = "inv_axe_115" }
+Bistooltip_items[51906] = { name = ru and "Укрепленный льдом врайкульский шлем" or "Ice-Reinforced Vrykul Helm", icon = "inv_helmet_169" }
+Bistooltip_items[51907] = { name = ru and "Наручи бледного свечения" or "Bracers of Pale Illumination", icon = "inv_bracer_43" }
+Bistooltip_items[51909] = { name = ru and "Вечная зима" or "Neverending Winter", icon = "inv_shield_73" }
+Bistooltip_items[51911] = { name = ru and "Наплечье утраченной надежды" or "Pauldrons of Lost Hope", icon = "inv_shoulder_113" }
+Bistooltip_items[51912] = { name = ru and "Плащ саронитовой горгульи" or "Saronite Gargoyle Cloak", icon = "inv_misc_cape_26" }
+Bistooltip_items[51913] = { name = ru and "Окровавленное кольцо поганища" or "Abomination's Bloody Ring", icon = "inv_jewelry_ring_85" }
+Bistooltip_items[51914] = { name = ru and "Наручи ледяного бастиона" or "Icecrown Rampart Bracers", icon = "inv_bracer_40" }
+Bistooltip_items[51915] = { name = ru and "Эмалированные сапоги ледяного дракона" or "Bone Drake's Enameled Boots", icon = "inv_boots_plate_13" }
+Bistooltip_items[51916] = { name = ru and "Колун снежного великана" or "Frost Giant's Cleaver", icon = "inv_axe_113" }
+Bistooltip_items[51917] = { name = ru and "Панцирь предводителя вурдалаков" or "Ghoul Commander's Cuirass", icon = "inv_chest_plate_26" }
+Bistooltip_items[51918] = { name = ru and "Наручи темных благословений" or "Bracers of Dark Blessings", icon = "inv_bracer_47" }
+Bistooltip_items[51919] = { name = ru and "Пояс вестника смерти - ученика" or "Deathspeaker Disciple's Belt", icon = "inv_belt_83" }
+Bistooltip_items[51920] = { name = ru and "Сапоги вымерзшего семени" or "Boots of the Frozen Seed", icon = "inv_boots_leather_8" }
+Bistooltip_items[51921] = { name = ru and "Сестринские митенки" or "Sister's Handshrouds", icon = "inv_gauntlets_88" }
+Bistooltip_items[51922] = { name = ru and "Жезл Повелителя Плети" or "Scourgelord's Baton", icon = "INV_Misc_Bone_ElfSkull_01" }
+Bistooltip_items[51923] = { name = ru and "Нагрудный доспех хладных уз" or "Chestguard of the Frigid Noose", icon = "inv_chest_leather_22" }
+Bistooltip_items[51924] = { name = ru and "Шлем вестника смерти - ревнителя" or "Deathspeaker Zealot's Helm", icon = "inv_helmet_151" }
+Bistooltip_items[51925] = { name = ru and "Оплетенный пояс похитителя душ" or "Soulthief's Braided Belt", icon = "inv_belt_61" }
+Bistooltip_items[51926] = { name = ru and "Боевые перчатки из льда и стали" or "Handgrips of Frost and Sleet", icon = "inv_gauntlets_84" }
+Bistooltip_items[51927] = { name = ru and "Ньорндарский костяной лук" or "Njorndar Bone Bow", icon = "inv_weapon_bow_55" }
+Bistooltip_items[51928] = { name = ru and "Оскверненные серебряные латные поножи" or "Corrupted Silverplate Leggings", icon = "inv_pants_plate_33" }
+Bistooltip_items[51929] = { name = ru and "Наручи хладного духа" or "Coldwraith Bracers", icon = "inv_bracer_60" }
+Bistooltip_items[51930] = { name = ru and "Шнурованный ремень заботливого лекаря" or "Cord of the Patronizing Practitioner", icon = "inv_belt_68" }
+Bistooltip_items[51933] = { name = ru and "Шаль из нерубского шелка" or "Shawl of Nerubian Silk", icon = "inv_misc_cape_16" }
+Bistooltip_items[51934] = { name = ru and "Колючий ошейник Ребрада" or "Marrowgar's Scratching Choker", icon = "inv_jewelry_necklace_52" }
+Bistooltip_items[51935] = { name = ru and "Переплетенный позвоночник воина Плети" or "Linked Scourge Vertebrae", icon = "inv_belt_60" }
+Bistooltip_items[51937] = { name = ru and "Скипетр костедробильщика" or "Bonebreaker Scepter", icon = "inv_mace_117" }
+Bistooltip_items[51938] = { name = ru and "Дробитель костяного хранителя" or "Bone Warden's Splitter", icon = "inv_axe_113" }
+Bistooltip_items[51939] = { name = ru and "Тель'тас, кинжал Кровавого короля" or "Tel'thas, Dagger of the Blood King", icon = "inv_weapon_shortblade_101" }
+Bistooltip_items[51940] = { name = ru and "Пронзатель сердец Ветрокрылых" or "Windrunner's Heartseeker", icon = "inv_weapon_crossbow_38" }
+Bistooltip_items[51942] = { name = ru and "Ярость Шторма, черный клинок Предателя" or "Stormfury, Black Blade of the Betrayer", icon = "inv_weapon_shortblade_105" }
+Bistooltip_items[51943] = { name = ru and "Халион, посох забытой любви" or "Halion, Staff of Forgotten Love", icon = "inv_staff_109" }
+Bistooltip_items[51944] = { name = ru and "Валий, молот Светоносного" or "Valius, Gavel of the Lightbringer", icon = "inv_mace_115" }
+Bistooltip_items[51945] = { name = ru and "Оскверненная ветвь Нордрассила" or "Tainted Twig of Nordrassil", icon = "inv_staff_108" }
+Bistooltip_items[51946] = { name = ru and "Боевая палица Менетила" or "Warmace of Menethil", icon = "inv_mace_116" }
+Bistooltip_items[51947] = { name = ru and "Проклятье Трогга, секира зиморожденного короля" or "Troggbane, Axe of the Frostborne King", icon = "inv_axe_113" }
+Bistooltip_items[52572] = { name = ru and "Пепельное кольцо безграничной мощи" or "Ashen Band of Endless Might", icon = "inv_jewelry_ring_81" }
+Bistooltip_items[53125] = { name = ru and "Приближение Апокалипсиса" or "Apocalypse's Advance", icon = "inv_boots_plate_12" }
+Bistooltip_items[53126] = { name = ru and "Поручи полной тени" or "Umbrage Armbands", icon = "inv_bracer_41" }
+Bistooltip_items[53127] = { name = ru and "Возвращающиеся шаги" or "Returning Footfalls", icon = "inv_boots_mail_06" }
+Bistooltip_items[53129] = { name = ru and "Ботфорты надвигающегося воскрешения" or "Treads of Impending Resurrection", icon = "inv_boots_plate_12" }
+Bistooltip_items[53132] = { name = ru and "Подвеска полутени" or "Penumbra Pendant", icon = "inv_jewelry_necklace_48" }
+Bistooltip_items[53133] = { name = ru and "Печатка Сумеречного Молота" or "Signet of Twilight", icon = "item_icecrownringc" }
+Bistooltip_items[53134] = { name = ru and "Наручи астрального беглеца" or "Phaseshifter's Bracers", icon = "inv_bracer_40" }
+Bistooltip_items[53486] = { name = ru and "Наручи пылающей ночи" or "Bracers of Fiery Night", icon = "inv_bracer_45" }
+Bistooltip_items[53487] = { name = ru and "Шаги предзнаменования" or "Foreshadow Steps", icon = "inv_boots_plate_14" }
+Bistooltip_items[53488] = { name = ru and "Раздвоенный пояс" or "Split Shape Belt", icon = "inv_belt_83" }
+Bistooltip_items[53489] = { name = ru and "Плащ горящего заката" or "Cloak of Burning Dusk", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[53490] = { name = ru and "Перстень постепенной регенерации" or "Ring of Phased Regeneration", icon = "item_icecrownringb" }
+Bistooltip_items[54556] = { name = ru and "Покрывало похищения" or "Abduction's Cover", icon = "inv_misc_cape_20" }
+Bistooltip_items[54557] = { name = ru and "Дар Балтара" or "Baltharus' Gift", icon = "INV_Jewelry_Amulet_06" }
+Bistooltip_items[54558] = { name = ru and "Сапоги раздвоенного бытия" or "Boots of Divided Being", icon = "inv_boots_mail_10" }
+Bistooltip_items[54559] = { name = ru and "Наручи наследника" or "Bracers of the Heir", icon = "inv_bracer_42" }
+Bistooltip_items[54560] = { name = ru and "Перчатки изменчивости" or "Changeling Gloves", icon = "inv_gauntlets_83" }
+Bistooltip_items[54561] = { name = ru and "Нижняя рубашка полудымки" or "Gloaming Sark", icon = "inv_chest_leather_22" }
+Bistooltip_items[54562] = { name = ru and "Неправедный пояс" or "Misbegotten Belt", icon = "inv_belt_66green" }
+Bistooltip_items[54563] = { name = ru and "Подношение Савианы" or "Saviana's Tribute", icon = "item_icecrownringc" }
+Bistooltip_items[54564] = { name = ru and "Ботфорты потомка" or "Scion's Treads", icon = "inv_boots_plate_12" }
+Bistooltip_items[54565] = { name = ru and "Суррогатный пояс" or "Surrogate Belt", icon = "inv_belt_70" }
+Bistooltip_items[54566] = { name = ru and "Наплечники из сумеречной чешуи" or "Twilight Scale Shoulders", icon = "inv_shoulder_113" }
+Bistooltip_items[54567] = { name = ru and "Подношение Заритриана" or "Zarithrian's Offering", icon = "item_icecrownringb" }
+Bistooltip_items[54569] = { name = ru and "Заостренная сумеречная чешуя" or "Sharpened Twilight Scale", icon = "inv_misc_rubysanctum4" }
+Bistooltip_items[54572] = { name = ru and "Обугленная сумеречная чешуя" or "Charred Twilight Scale", icon = "inv_misc_rubysanctum2" }
+Bistooltip_items[54573] = { name = ru and "Светящаяся сумеречная чешуя" or "Glowing Twilight Scale", icon = "inv_misc_rubysanctum1" }
+Bistooltip_items[54576] = { name = ru and "Печатка Сумеречного Молота" or "Signet of Twilight", icon = "item_icecrownringc" }
+Bistooltip_items[54577] = { name = ru and "Возвращающиеся шаги" or "Returning Footfalls", icon = "inv_boots_mail_06" }
+Bistooltip_items[54578] = { name = ru and "Приближение Апокалипсиса" or "Apocalypse's Advance", icon = "inv_boots_plate_12" }
+Bistooltip_items[54579] = { name = ru and "Ботфорты надвигающегося воскрешения" or "Treads of Impending Resurrection", icon = "inv_boots_plate_12" }
+Bistooltip_items[54580] = { name = ru and "Поручи полной тени" or "Umbrage Armbands", icon = "inv_bracer_41" }
+Bistooltip_items[54581] = { name = ru and "Подвеска полутени" or "Penumbra Pendant", icon = "inv_jewelry_necklace_48" }
+Bistooltip_items[54582] = { name = ru and "Наручи пылающей ночи" or "Bracers of Fiery Night", icon = "inv_bracer_45" }
+Bistooltip_items[54583] = { name = ru and "Плащ горящего заката" or "Cloak of Burning Dusk", icon = "INV_Misc_Cape_16" }
+Bistooltip_items[54584] = { name = ru and "Наручи астрального беглеца" or "Phaseshifter's Bracers", icon = "inv_bracer_40" }
+Bistooltip_items[54585] = { name = ru and "Перстень постепенной регенерации" or "Ring of Phased Regeneration", icon = "item_icecrownringb" }
+Bistooltip_items[54586] = { name = ru and "Шаги предзнаменования" or "Foreshadow Steps", icon = "inv_boots_plate_14" }
+Bistooltip_items[54587] = { name = ru and "Раздвоенный пояс" or "Split Shape Belt", icon = "inv_belt_83" }
+Bistooltip_items[54588] = { name = ru and "Обугленная сумеречная чешуя" or "Charred Twilight Scale", icon = "inv_misc_rubysanctum2" }
+Bistooltip_items[54589] = { name = ru and "Светящаяся сумеречная чешуя" or "Glowing Twilight Scale", icon = "inv_misc_rubysanctum1" }
+Bistooltip_items[54590] = { name = ru and "Заостренная сумеречная чешуя" or "Sharpened Twilight Scale", icon = "inv_misc_rubysanctum4" }
+Bistooltip_items[54591] = { name = ru and "Окаменелая сумеречная чешуя" or "Petrified Twilight Scale", icon = "inv_misc_rubysanctum3" }

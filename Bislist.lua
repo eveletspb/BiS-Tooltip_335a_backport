@@ -87,7 +87,7 @@ end
 
 local function createItemFrame(id, size, gear)
     local _, link, _, _, _, _, _, _, _, icon = GetItemInfo(id)
-    local widget = createIcon(size, icon or GetItemIcon(id) or "Interface\\Icons\\INV_Misc_PocketWatch_01")
+    local widget = createIcon(size, icon or ("Interface\\Icons\\" .. Bistooltip_items[id].icon))
     if not link then queueItem(id, widget) end
     if gear then
         widget:SetUserData("BistooltipGear", true)
@@ -110,8 +110,8 @@ local function createItemFrame(id, size, gear)
         if current then
             GameTooltip:SetHyperlink(current)
         else
-            GameTooltip:AddLine(Bistooltip_enhancement_names[id] or ("ID " .. id), 1, 1, 1)
-            GameTooltip:AddLine(BistooltipL("Waiting for item data"), 1, 0.82, 0)
+            GameTooltip:AddLine(Bistooltip_items[id].name .. "  (#" .. id .. ")", 1, 1, 1)
+            GameTooltip:AddLine(BistooltipL("Item details unavailable"), 1, 0.82, 0)
             if gear then BistooltipAddon:addSelectedEnhancements(GameTooltip, id) end
             if not pending[id] then queueItem(id, widget) end
             GameTooltip:Show()
@@ -461,9 +461,9 @@ function BistooltipAddon:createMainFrame()
     end
 
     main_frame = AceGUI:Create("Frame")
-    main_frame:SetWidth(450)
+    main_frame:SetWidth(480)
     main_frame:SetHeight(550) -- Adjust the height here as needed
-    main_frame.frame:SetMinResize(450, 300)
+    main_frame.frame:SetMinResize(480, 300)
     main_frame.frame:SetMaxResize(800, 600)
 
     main_frame:SetCallback("OnRelease", function()

@@ -13,6 +13,7 @@ import csv
 import json
 import re
 import ssl
+import struct
 import sys
 import urllib.error
 import urllib.request
@@ -233,11 +234,37 @@ class ItemIndex(NamedTuple):
     by_name: dict[str, list[tuple[int, int]]]
     spells: dict[str, int]
     inventory_types: dict[int, int]
+    fallback: dict[int, tuple[str, str, str]]
 
 
-def load_item_index(item_sql: Path) -> ItemIndex:
+def read_icons(path: Path) -> dict[int, str]:
+    if not path.exists():
+        raise RuntimeError(f"3.3.5 ItemDisplayInfo.dbc not found: {path}")
+    data = path.read_bytes()
+    magic, count, fields, size, _ = struct.unpack_from("<4s4I", data)
+    if (magic, fields, size) != (b"WDBC", 25, 100):
+        raise RuntimeError(f"not a 3.3.5 ItemDisplayInfo.dbc: {path}")
+    strings = 20 + count * size
+    icons = {}
+    for offset in range(20, strings, size):
+        display, index = struct.unpack_from("<I16xI", data, offset)
+        start = strings + index
+        # The client resolves texture paths without the legacy .tga suffix.
+        icons[display] = data[start:data.index(b"\0", start)].decode("utf-8").removesuffix(".tga")
+    return icons
+
+
+def load_item_index(item_sql: Path, display_dbc: Path) -> ItemIndex:
     if not item_sql.exists():
         raise RuntimeError(f"item_template.sql not found: {item_sql}")
+    locale_sql = item_sql.with_name("item_template_locale.sql")
+    if not locale_sql.exists():
+        raise RuntimeError(f"item_template_locale.sql not found: {locale_sql}")
+    with locale_sql.open(encoding="utf-8") as source:
+        russian = {int(row[0]): row[2] for line in source
+                   if "'ruRU'" in line and (row := parse_sql_row(line)) and row[1] == "ruRU"}
+    icons = read_icons(display_dbc)
+    fallback = {}
     result: dict[str, list[tuple[int, int]]] = defaultdict(list)
     spells = {}
     inventory_types = {}
@@ -251,7 +278,8 @@ def load_item_index(item_sql: Path) -> ItemIndex:
             except ValueError:
                 continue
             inventory_types[item_id] = int(row[12])
-            name = row[4]
+            name = row[4].strip()
+            fallback[item_id] = (name, russian.get(item_id) or name, icons.get(int(row[5]), ""))
             result[canonical(name)].append((item_id, item_level))
             # Scrolls cast the actual enchant. Ring enchants have a formula only.
             if name.startswith("Scroll of Enchant ") and int(row[65]):
@@ -260,7 +288,7 @@ def load_item_index(item_sql: Path) -> ItemIndex:
             elif name.startswith("Formula: Enchant Ring -"):
                 spells[canonical(name.removeprefix("Formula: Enchant "))] = int(row[72])
     print(f"item index: {sum(map(len, result.values()))} records from {item_sql}")
-    return ItemIndex(result, spells, inventory_types)
+    return ItemIndex(result, spells, inventory_types, fallback)
 
 
 def get_context(cache_dir: Path, expansion: str, slug: str) -> dict[str, Any]:
@@ -324,7 +352,7 @@ def enhancements(
     context: dict[str, Any],
     page_ids: dict[str, int],
     item_index: ItemIndex,
-    names: dict[int, str],
+    used: set[int],
 ) -> str:
     fields = []
     name = (data.get("enchant") or {}).get("name")
@@ -340,7 +368,7 @@ def enhancements(
             if not item_id:
                 raise RuntimeError(f"unknown enchant: {name}")
             fields.append(f"enchant = {item_id}")
-            names[item_id] = name
+            used.add(item_id)
     gems = []
     for gem in data.get("gems") or []:
         name = gem.get("name")
@@ -349,7 +377,7 @@ def enhancements(
         gem_id = resolve_item_id(name, context, page_ids, item_index)
         if not gem_id:
             raise RuntimeError(f"unknown gem: {name}")
-        names[gem_id] = name
+        used.add(gem_id)
         gems.append(str(gem_id))
     if len(fields) + len(gems) > 4:
         raise RuntimeError(f"too many enhancements for the 2x2 icon grid: {data}")
@@ -378,7 +406,7 @@ def build_slot(
     raw_slots: tuple[str, ...],
     item_index: ItemIndex,
     unresolved: dict[str, set[str]],
-    names: dict[int, str],
+    used: set[int],
 ) -> tuple[list[int], int, list[str]]:
     phase_key = PHASE_KEYS[phase]
     candidates = [
@@ -416,7 +444,7 @@ def build_slot(
         data = item.get(phase_key) or {}
         if data.get("bis"):
             bis_count += 1
-        fields = enhancements(data, context, page_ids, item_index, names)
+        fields = enhancements(data, context, page_ids, item_index, used)
         if fields:
             by_rank.append(f"[{rank}] = {{ {fields} }}")
     return item_ids, bis_count, by_rank
@@ -427,7 +455,7 @@ def generate_expansion(
     cache_dir: Path,
     item_index: ItemIndex,
 ) -> tuple[str, dict[str, set[str]]]:
-    names = {}
+    used = set()
     prefix = f"Bistooltip_{expansion}"
     output = [
         "-- Generated exclusively from cached wowtbc.gg BiS pages.",
@@ -452,8 +480,9 @@ def generate_expansion(
                 output.append(f'{prefix}_bislists[{lua_string(class_name)}][{lua_string(spec_name)}][{lua_string(phase)}] = {{}}')
                 for slot_index, (slot_name, raw_slots) in enumerate(SLOTS, 1):
                     item_ids, bis_count, by_rank = build_slot(
-                        context, phase, slot_name, raw_slots, item_index, unresolved, names
+                        context, phase, slot_name, raw_slots, item_index, unresolved, used
                     )
+                    used.update(item_ids)
                     enh_lua = ", ".join(by_rank)
                     items_lua = "".join(f", [{index}] = {item_id}" for index, item_id in enumerate(item_ids, 1))
                     output.append(
@@ -462,9 +491,18 @@ def generate_expansion(
                         f'{{ ["slot_name"] = {lua_string(slot_name)}, bis = {bis_count}, enhs = {{ {enh_lua} }}{items_lua} }}'
                     )
             output.append("")
-    output.append("Bistooltip_enhancement_names = Bistooltip_enhancement_names or {}")
-    for item_id, name in sorted(names.items()):
-        output.append(f"Bistooltip_enhancement_names[{item_id}] = {lua_string(name)}")
+    # Include both variants even if the ranking only names one faction.
+    pairs = (ROOT / "Bistooltip_horde_to_ali.lua").read_text(encoding="utf-8")
+    for a, h in re.findall(r"Bistooltip_horde_to_ali\[(\d+)\] = (\d+)", pairs):
+        if int(a) in used or int(h) in used:
+            used.update((int(a), int(h)))
+    output.extend(["Bistooltip_items = Bistooltip_items or {}", 'local ru = GetLocale() == "ruRU"'])
+    for item_id in sorted(used):
+        en, ru, icon = item_index.fallback[item_id]
+        if not icon or "questionmark" in icon.lower():
+            raise RuntimeError(f"missing icon for {item_id} {en}")
+        output.append(f"Bistooltip_items[{item_id}] = {{ name = ru and {lua_string(ru)} "
+                      f"or {lua_string(en)}, icon = {lua_string(icon)} }}")
     return "\n".join(output).rstrip() + "\n", unresolved
 
 
@@ -472,6 +510,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE)
     parser.add_argument("--item-sql", type=Path, default=DEFAULT_ITEM_SQL)
+    parser.add_argument("--item-display-dbc", type=Path, default=DEFAULT_CACHE / "ItemDisplayInfo.dbc")
     parser.add_argument("--refresh", action="store_true", help="redownload every wowtbc.gg page")
     parser.add_argument("--offline", action="store_true", help="fail instead of using the network")
     args = parser.parse_args()
@@ -480,7 +519,7 @@ def main() -> int:
 
     try:
         ensure_cache(args.cache_dir, args.refresh, args.offline)
-        item_index = load_item_index(args.item_sql)
+        item_index = load_item_index(args.item_sql, args.item_display_dbc)
         all_unresolved: dict[str, set[str]] = {"gear": set()}
         for expansion in ("classic", "tbc", "wotlk"):
             lua, unresolved = generate_expansion(expansion, args.cache_dir, item_index)

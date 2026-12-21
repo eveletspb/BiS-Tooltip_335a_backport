@@ -33,7 +33,7 @@ if GetLocale() == "ruRU" then
         ["Top 1 +"] = "Топ 1 +",
         ["Enchant"] = "Чары",
         ["Gem"] = "Камень",
-        ["Waiting for item data"] = "Ожидание данных предмета",
+        ["Item details unavailable"] = "Описание предмета пока недоступно",
         ["Lesser Arcanum of Voracity (+8 to one attribute of your choice)"] =
             "Малый магический знак ненасытности (+8 к одной характеристике на выбор)",
         ["Hover over a ranked item for its enchants and gems. The icons on the left are for Top 1."] =

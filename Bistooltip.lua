@@ -69,7 +69,7 @@ function BistooltipAddon:factionItem(id)
 end
 
 local function enhancementName(id)
-    return GetItemInfo(id) or Bistooltip_enhancement_names[id] or ("ID " .. id)
+    return GetItemInfo(id) or Bistooltip_items[id].name
 end
 
 function BistooltipAddon:addEnhancements(tooltip, data)
@@ -98,8 +98,8 @@ function BistooltipAddon:addSelectedEnhancements(tooltip, id)
     for _, slot in ipairs(Bistooltip_bislists[class.name][spec][phase]) do
         for rank, data in pairs(slot.enhs) do
             if BistooltipAddon:factionItem(slot[rank]) == id then
-                tooltip:AddLine(BistooltipL(class.name) .. " · " .. BistooltipL(spec) .. " · " ..
-                    BistooltipL(phase) .. " · " .. BistooltipL(slot.slot_name), 1, 0.82, 0)
+                tooltip:AddLine(BistooltipL(class.name) .. " - " .. BistooltipL(spec) .. " - " ..
+                    BistooltipL(phase) .. " - " .. BistooltipL(slot.slot_name), 1, 0.82, 0)
                 BistooltipAddon:addEnhancements(tooltip, data)
                 break
             end

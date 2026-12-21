@@ -17,6 +17,8 @@ Data source:
 
 Regeneration:
 
+Place the 3.3.5 client file `ItemDisplayInfo.dbc` in `tools/cache/wowtbc/` or pass `--item-display-dbc`. Keep `item_template_locale.sql` beside AzerothCore's `item_template.sql` (select the latter with `--item-sql`). These supply icon paths and Russian and English item names when the server does not return a link. The client still supplies the full tooltip when available.
+
 ```sh
 python3 tools/generate_wowtbc_bislists.py
 ```
