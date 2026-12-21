@@ -8,7 +8,7 @@ Included BiS data:
 
 Select the expansion in the addon's `Data source` setting. Existing installations keep WotLK selected after upgrading.
 
-Open `/bistooltip` and choose a class, specialization and phase. The small icons show the first item's enhancements. Hover over an item to see its own enchant and gems for the selected setup, including repeated gems. Alternatives only show recommendations supplied by the source. Blood DPS has full recommendations for T10 and T10.5 only.
+Open `/bistooltip` and choose a class, specialization and phase. The small icons show the first item's enhancements. Hold Shift before hovering over an item in the BiS list to see its own enchant and gems for the selected setup, including repeated gems. Alternatives only show recommendations supplied by the source. Blood DPS has full recommendations for T10 and T10.5 only.
 
 Data source:
 

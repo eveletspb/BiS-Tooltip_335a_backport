@@ -90,6 +90,7 @@ function BistooltipAddon:addEnhancements(tooltip, data)
 end
 
 function BistooltipAddon:addSelectedEnhancements(tooltip, id)
+    if not IsShiftKeyDown() then return end
     local selected = BistooltipAddon.db.char
     local class = Bistooltip_classes[selected.class_index]
     local spec = class and class.specs[selected.spec_index]
@@ -263,7 +264,7 @@ local function OnGameTooltipSetItem(tooltip)
     end
 
     local factionId = BistooltipAddon:factionItem(itemId)
-    BistooltipAddon:addSelectedEnhancements(tooltip, factionId)
+    if inList then BistooltipAddon:addSelectedEnhancements(tooltip, factionId) end
     if ctrlRequired then return end
 
     -- -- Iterate through each class and specialization

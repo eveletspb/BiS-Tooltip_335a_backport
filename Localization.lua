@@ -36,8 +36,8 @@ if GetLocale() == "ruRU" then
         ["Item details unavailable"] = "Описание предмета пока недоступно",
         ["Lesser Arcanum of Voracity (+8 to one attribute of your choice)"] =
             "Малый магический знак ненасытности (+8 к одной характеристике на выбор)",
-        ["Hover over a ranked item for its enchants and gems. The icons on the left are for Top 1."] =
-            "Наведите курсор на предмет, чтобы увидеть чары и камни. Слева показаны улучшения для Топ 1.",
+        ["Hold Shift and hover for enchants and gems. Left icons show Top 1."] =
+            "Зажмите Shift и наведите на предмет, чтобы увидеть чары и камни. Слева улучшения для Топ 1.",
         ["Blood DPS recommendations are available for T10 and T10.5 only."] =
             "Для «Крови» (урон) есть рекомендации только для T10 и T10.5.",
         ["Source:"] = "Источник:",

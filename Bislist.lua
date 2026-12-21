@@ -509,7 +509,7 @@ function BistooltipAddon:createMainFrame()
 
     -- Create the note label
     local noteLabel = AceGUI:Create("Label")
-    noteLabel:SetText(BistooltipL("Hover over a ranked item for its enchants and gems. The icons on the left are for Top 1."))
+    noteLabel:SetText(BistooltipL("Hold Shift and hover for enchants and gems. Left icons show Top 1."))
     noteLabel:SetWidth(250) -- Adjust width to fit the note text
 
     -- Set font size and font type
