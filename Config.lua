@@ -24,6 +24,7 @@ local db_defaults = {
         class_index = 1,
         spec_index = 1,
         phase_index = 1,
+        hidden_phases = { classic = {}, tbc = {}, wotlk = {} },
         filter_specs = {},
         highlight_spec = {},
         data_source = nil,
@@ -97,9 +98,24 @@ local configTable = {
                 return BistooltipAddon.db.char.data_source
             end
         },
+        tooltip_phases = {
+            name = BistooltipL("Tooltip phases"),
+            order = 4,
+            desc = BistooltipL("Only checked phases appear in item tooltips for this expansion."),
+            type = "multiselect",
+            values = function() return BistooltipLocalizedList(Bistooltip_phases) end,
+            get = function(_, index)
+                local char = BistooltipAddon.db.char
+                return not char.hidden_phases[char.data_source][Bistooltip_phases[index]]
+            end,
+            set = function(_, index, checked)
+                local char = BistooltipAddon.db.char
+                char.hidden_phases[char.data_source][Bistooltip_phases[index]] = not checked or nil
+            end
+        },
         filter_specs = {
             name = BistooltipL("Hide specs"),
-            order = 4,
+            order = 5,
             desc = BistooltipL("Removes unselected specs from item tooltips"),
             type = "multiselect",
             values = {}, -- Initialize as an empty table
@@ -128,7 +144,7 @@ local configTable = {
         },
         highlight_spec = {
             name = BistooltipL("Highlight spec"),
-            order = 5,
+            order = 6,
             desc = BistooltipL("Highlights selected spec in item tooltips"),
             type = "multiselect",
             values = {}, -- Initialize as an empty table

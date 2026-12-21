@@ -112,34 +112,29 @@ function searchIDInBislistsClassSpec(structure, id, class, spec)
     local paths = {}
     local seen = {} -- To track unique phase labels
 
-    -- Sort phases according to the selected data source.
-    local sortedPhases = {}
+    local byPhase = structure[class] and structure[class][spec]
+    if not byPhase then return end
+    local char = BistooltipAddon.db.char
+    local hidden = char.hidden_phases[char.data_source]
     for _, phase in ipairs(Bistooltip_phases) do
-        if structure[class] and structure[class][spec] and structure[class][spec][phase] then
-            table.insert(sortedPhases, phase)
-        end
-    end
+        if not hidden[phase] and byPhase[phase] then
+            for index, itemData in pairs(byPhase[phase]) do
+                if type(itemData) == "table" and itemData[1] then
+                    for i, itemId in ipairs(itemData) do
+                        if BistooltipAddon:factionItem(itemId) == id then
+                            -- Determine the phase label based on the value of i
+                            local phaseLabel
+                            if i <= itemData.bis then
+                                phaseLabel = BistooltipL(phase) .. " BIS"
+                            else
+                                phaseLabel = BistooltipL(phase) .. " " .. BistooltipL("alt") .. " " .. i
+                            end
 
-    -- Iterate over sorted phases
-    for _, phase in ipairs(sortedPhases) do
-        local items = structure[class][spec][phase]
-
-        for index, itemData in pairs(items) do
-            if type(itemData) == "table" and itemData[1] then
-                for i, itemId in ipairs(itemData) do
-                    if BistooltipAddon:factionItem(itemId) == id then
-                        -- Determine the phase label based on the value of i
-                        local phaseLabel
-                        if i <= itemData.bis then
-                            phaseLabel = BistooltipL(phase) .. " BIS"
-                        else
-                            phaseLabel = BistooltipL(phase) .. " " .. BistooltipL("alt") .. " " .. i
-                        end
-
-                        -- Add phase label to paths if not already seen
-                        if not seen[phaseLabel] then
-                            table.insert(paths, phaseLabel)
-                            seen[phaseLabel] = true
+                            -- Add phase label to paths if not already seen
+                            if not seen[phaseLabel] then
+                                table.insert(paths, phaseLabel)
+                                seen[phaseLabel] = true
+                            end
                         end
                     end
                 end

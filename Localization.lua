@@ -14,6 +14,9 @@ if GetLocale() == "ruRU" then
         ["Show item tooltips only when holding Ctrl key"] = "Показывает BiS-информацию только при зажатой клавише Ctrl",
         ["Data source"] = "Дополнение",
         ["Changes bis data source"] = "Выбор дополнения, для которого отображаются BiS-списки",
+        ["Tooltip phases"] = "Фазы в подсказках",
+        ["Only checked phases appear in item tooltips for this expansion."] =
+            "В подсказках предметов видны только отмеченные фазы выбранного дополнения.",
         ["Hide specs"] = "Отображаемые специализации",
         ["Removes unselected specs from item tooltips"] = "Скрывает невыбранные специализации в подсказках предметов",
         ["Highlight spec"] = "Выделить специализацию",
