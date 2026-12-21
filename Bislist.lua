@@ -13,8 +13,6 @@ local class_options_to_class = {}
 local spec_options = {}
 local spec_options_to_spec = {}
 local spec_frame = nil
-local items = {}
-local spells = {}
 local main_frame = nil
 
 local classDropdown = nil
@@ -22,163 +20,150 @@ local specDropdown = nil
 local phaseDropDown = nil
 
 local checkmarks = {}
-local boemarks = {}
+local loader = CreateFrame("Frame")
+local query = CreateFrame("GameTooltip", "BistooltipItemQuery", UIParent, "GameTooltipTemplate")
+local pending = {}
+local elapsed = 0
+loader:Hide()
 
-local isHorde = UnitFactionGroup("player") == "Horde"
-
-local function createItemFrame(item_id, size, with_checkmark)
-    if item_id < 0 then
-        return AceGUI:Create("Label")
-    end
-
-    local item_frame = AceGUI:Create("Icon")
-    item_frame:SetImageSize(size, size)
-
-    local aliItemID
-    if Bistooltip_horde_to_ali then
-        aliItemID = Bistooltip_horde_to_ali[item_id]
-    end
-
-    if aliItemID then
-        item_id = aliItemID
-    end
-
-    GameTooltip:SetHyperlink("item:" .. item_id .. ":0:0:0:0:0:0:0")
-    local itemName, itemLink, _, _, _, _, _, _, _, itemIcon, _, itemType, _, bindType = GetItemInfo(item_id)
-
-    if not itemName then
-        item_frame:SetImage("Interface\\Icons\\INV_Misc_QuestionMark")
-        return item_frame
-    end
-
-    item_frame:SetImage(itemIcon)
-
-    if with_checkmark then
-        local checkMark = item_frame.frame:CreateTexture(nil, "OVERLAY")
-        checkMark:SetWidth(32)
-        checkMark:SetHeight(32)
-        checkMark:SetPoint("CENTER", 6, -8)
-        checkMark:SetTexture("Interface\\AddOns\\Bistooltip\\checkmark-16.tga")
-        table.insert(checkmarks, checkMark)
-    end
-
-    if bindType == 2 then
-        local boeMark = item_frame.frame:CreateTexture(nil, "OVERLAY")
-        boeMark:SetWidth(12)
-        boeMark:SetHeight(12)
-        boeMark:SetPoint("TOPLEFT", 2, -5)
-        boeMark:SetTexture("Interface\\Icons\\INV_Misc_Coin_01")
-        table.insert(boemarks, boeMark)
-    end
-
-    item_frame:SetCallback("OnClick", function(button)
-        SetItemRef(itemLink, itemLink, "LeftButton")
-    end)
-    item_frame:SetCallback("OnEnter", function(widget)
-        GameTooltip:SetOwner(item_frame.frame)
-        GameTooltip:SetPoint("TOPRIGHT", item_frame.frame, "TOPRIGHT", 220, -13)
-        GameTooltip:SetHyperlink(itemLink)
-    end)
-    item_frame:SetCallback("OnLeave", function(widget)
-        GameTooltip:Hide()
-    end)
-
-    return item_frame
+local function clearPending()
+    loader:Hide()
+    pending = {}
+    elapsed = 0
 end
 
-local function createSpellFrame(spell_id, size)
-    if spell_id < 0 then
-        local f = AceGUI:Create("Label")
-        return f
-    end
-
-    local spell_frame = AceGUI:Create("Icon")
-    spell_frame:SetImageSize(size, size)
-
-    -- Retrieve spell info directly using GetSpellInfo
-    local name, rank, icon, castTime, minRange, maxRange = GetSpellInfo(spell_id)
-    if not name then
-        print(BistooltipL("Failed to retrieve spell info for spell ID:"), spell_id)
-        return spell_frame
-    end
-
-    spell_frame:SetImage(icon)
-    local link = GetSpellLink(spell_id)
-    if not link then
-        link = "\124cffffd000\124Hspell:" .. spell_id .. "\124h[" .. name .. "]\124h\124r"
-    end
-
-    -- Set callbacks for interactivity
-    spell_frame:SetCallback("OnClick", function(button)
-        SetItemRef(link, link, "LeftButton")
-    end)
-    spell_frame:SetCallback("OnEnter", function(widget)
-        GameTooltip:SetOwner(spell_frame.frame)
-        GameTooltip:SetPoint("TOPRIGHT", spell_frame.frame, "TOPRIGHT", 220, -13)
-        GameTooltip:SetHyperlink(link)
-    end)
-    spell_frame:SetCallback("OnLeave", function(widget)
-        GameTooltip:Hide()
-    end)
-
-    return spell_frame
+local function itemString(id)
+    return "item:" .. id .. ":0:0:0:0:0:0:0"
 end
 
-local function createTextEnhancementFrame(enhancement, size)
-    local enhancement_frame = AceGUI:Create("Icon")
-    enhancement_frame:SetImageSize(size, size)
-    enhancement_frame:SetImage("Interface\\Icons\\INV_Misc_Note_01")
-
-    enhancement_frame:SetCallback("OnEnter", function()
-        GameTooltip:SetOwner(enhancement_frame.frame)
-        GameTooltip:SetPoint("TOPRIGHT", enhancement_frame.frame, "TOPRIGHT", 220, -13)
-        GameTooltip:AddLine(enhancement.name or "", 1, 1, 1)
-        if enhancement.description and enhancement.description ~= "" then
-            GameTooltip:AddLine(enhancement.description, 0.8, 0.8, 0.8, true)
+-- 3.3.5 can supply an icon before the server has returned the item link.
+-- Query a few distinct IDs per tick without changing the player's tooltip.
+loader:SetScript("OnUpdate", function(self, dt)
+    elapsed = elapsed + dt
+    if elapsed < 0.15 then return end
+    elapsed = 0
+    local requests = 0
+    for id, entry in pairs(pending) do
+        local _, link, _, _, _, _, _, _, _, icon = GetItemInfo(id)
+        if link then
+            pending[id] = nil
+            for _, widget in ipairs(entry.widgets) do
+                if icon then widget:SetImage(icon) end
+                if GameTooltip:IsOwned(widget.frame) then widget:Fire("OnEnter") end
+            end
+        elseif entry.wait > 0 then
+            entry.wait = entry.wait - 1
+        elseif entry.attempts >= 3 then
+            pending[id] = nil
+        elseif requests < 4 then
+            entry.attempts = entry.attempts + 1
+            entry.wait = 20
+            requests = requests + 1
+            query:SetOwner(UIParent, "ANCHOR_NONE")
+            query:SetHyperlink(itemString(id))
+            query:Hide()
         end
-        GameTooltip:Show()
-    end)
-    enhancement_frame:SetCallback("OnLeave", function()
-        GameTooltip:Hide()
-    end)
+    end
+    if not next(pending) then self:Hide() end
+end)
 
-    return enhancement_frame
+local function queueItem(id, widget)
+    if not pending[id] then
+        pending[id] = { widgets = {}, attempts = 0, wait = 0 }
+    end
+    if widget then table.insert(pending[id].widgets, widget) end
+    loader:Show()
 end
 
-local function createEnhancementsFrame(enhancements)
+local function createIcon(size, texture)
+    local widget = AceGUI:Create("Icon")
+    widget:SetImageSize(size, size)
+    widget:SetWidth(size + 4)
+    widget:SetHeight(size + 5)
+    widget:SetImage(texture)
+    widget:SetCallback("OnLeave", function() GameTooltip:Hide() end)
+    return widget
+end
+
+local function createItemFrame(id, size, gear)
+    local _, link, _, _, _, _, _, _, _, icon = GetItemInfo(id)
+    local widget = createIcon(size, icon or GetItemIcon(id) or "Interface\\Icons\\INV_Misc_PocketWatch_01")
+    if not link then queueItem(id, widget) end
+    if gear then
+        widget:SetUserData("BistooltipGear", true)
+        if Bistooltip_char_equipment[id] then
+            local mark = widget.frame:CreateTexture(nil, "OVERLAY")
+            mark:SetWidth(32)
+            mark:SetHeight(32)
+            mark:SetPoint("CENTER", 6, -8)
+            mark:SetTexture("Interface\\AddOns\\Bistooltip\\checkmark-16.tga")
+            table.insert(checkmarks, mark)
+        end
+    end
+    widget:SetCallback("OnClick", function()
+        local _, current = GetItemInfo(id)
+        if current then SetItemRef(itemString(id), current, "LeftButton") end
+    end)
+    widget:SetCallback("OnEnter", function()
+        GameTooltip:SetOwner(widget.frame, "ANCHOR_RIGHT")
+        local _, current = GetItemInfo(id)
+        if current then
+            GameTooltip:SetHyperlink(current)
+        else
+            GameTooltip:AddLine(Bistooltip_enhancement_names[id] or ("ID " .. id), 1, 1, 1)
+            GameTooltip:AddLine(BistooltipL("Waiting for item data"), 1, 0.82, 0)
+            if gear then BistooltipAddon:addSelectedEnhancements(GameTooltip, id) end
+            if not pending[id] then queueItem(id, widget) end
+            GameTooltip:Show()
+        end
+    end)
+    return widget
+end
+
+local function createEnchantFrame(data)
+    if data.enchant then return createItemFrame(data.enchant, 16) end
+    local spell = data.spell
+    local icon = spell and select(3, GetSpellInfo(spell))
+    local widget = createIcon(16, icon or "Interface\\Icons\\Trade_Engraving")
+    widget:SetCallback("OnEnter", function()
+        GameTooltip:SetOwner(widget.frame, "ANCHOR_RIGHT")
+        if spell and GetSpellInfo(spell) then
+            GameTooltip:SetHyperlink("spell:" .. spell)
+        else
+            BistooltipAddon:addEnhancements(GameTooltip, data)
+            GameTooltip:Show()
+        end
+    end)
+    if spell then
+        widget:SetCallback("OnClick", function()
+            local link = GetSpellLink(spell)
+            if link then SetItemRef("spell:" .. spell, link, "LeftButton") end
+        end)
+    end
+    return widget
+end
+
+-- AceGUI's Flow padding pushes the second pair of icons into the next row.
+AceGUI:RegisterLayout("BisTooltipEnhancements", function(content, children)
+    for i, child in ipairs(children) do
+        child.frame:ClearAllPoints()
+        child.frame:SetPoint("TOPLEFT", content, "TOPLEFT", ((i - 1) % 2) * 21, -math.floor((i - 1) / 2) * 21)
+        child.frame:Show()
+    end
+end)
+
+local function createEnhancementsFrame(data)
+    if not data then return AceGUI:Create("Label") end
     local frame = AceGUI:Create("SimpleGroup")
-    frame:SetLayout("Table")
-    frame:SetWidth(40)
-    frame:SetHeight(40)
-    frame:SetUserData("table", {
-        columns = {{
-            weight = 14
-        }, {
-            width = 14
-        }},
-        spaceV = -10,
-        spaceH = 0,
-        align = "BOTTOMRIGHT"
-    })
-    frame:SetFullWidth(true)
-    frame:SetFullHeight(true)
-    frame:SetHeight(0)
+    frame:SetLayout("BisTooltipEnhancements")
+    frame:SetWidth(42)
+    frame:SetHeight(42)
     frame:SetAutoAdjustHeight(false)
-    for i, enhancement in ipairs(enhancements) do
-        local size = 16
-
-        if enhancement.type == "none" then
-            frame:AddChild(createItemFrame(-1, size))
-        end
-        if enhancement.type == "item" then
-            frame:AddChild(createItemFrame(enhancement.id, size))
-        end
-        if enhancement.type == "spell" then
-            frame:AddChild(createSpellFrame(enhancement.id, size))
-        end
-        if enhancement.type == "text" then
-            frame:AddChild(createTextEnhancementFrame(enhancement, size))
-        end
+    if data.spell or data.enchant or data.voracity then
+        frame:AddChild(createEnchantFrame(data))
+    end
+    for _, id in ipairs(data.gems or {}) do
+        frame:AddChild(createItemFrame(id, 16))
     end
     return frame
 end
@@ -188,34 +173,21 @@ local function drawItemSlot(slot)
     f:SetText(BistooltipL(slot.slot_name))
     f:SetFont("Fonts\\FRIZQT__.TTF", 14, "")
     spec_frame:AddChild(f)
-    spec_frame:AddChild(createEnhancementsFrame(slot.enhs))
-
-    local item_count = 0
-    for i, original_item_id in ipairs(slot) do
-        local item_id = original_item_id
-        item_count = item_count + 1
-
-        -- Check if Bistooltip_horde_to_ali is defined and use it for translation if available
-        if isHorde and Bistooltip_horde_to_ali then
-            local translated_item_id = Bistooltip_horde_to_ali[original_item_id]
-            if translated_item_id then
-                item_id = translated_item_id
+    spec_frame:AddChild(createEnhancementsFrame(slot.enhs[1]))
+    for rank = 1, 6 do
+        local id = slot[rank]
+        if id then
+            spec_frame:AddChild(createItemFrame(BistooltipAddon:factionItem(id), 40, true))
+            local data = slot.enhs[rank]
+            if rank > 1 and data then
+                if data.enchant and not GetItemInfo(data.enchant) then queueItem(data.enchant) end
+                for _, gem in ipairs(data.gems or {}) do
+                    if not GetItemInfo(gem) then queueItem(gem) end
+                end
             end
-        end
-
-        -- Check if the item_id is valid and exists in Bistooltip_char_equipment
-        if item_id and Bistooltip_char_equipment and Bistooltip_char_equipment[item_id] then
-            spec_frame:AddChild(createItemFrame(item_id, 40, true))
         else
-            spec_frame:AddChild(createItemFrame(item_id, 40))
+            spec_frame:AddChild(AceGUI:Create("Label"))
         end
-    end
-
-    -- The table always has six item columns. Add empty widgets when a data
-    -- source provides fewer alternatives, otherwise the next slot shifts
-    -- into the remaining cells of the current row.
-    for i = item_count + 1, 6 do
-        spec_frame:AddChild(createItemFrame(-1, 40))
     end
 end
 
@@ -226,7 +198,10 @@ local function drawTableHeader(frame)
     local color = 0.6
     f:SetColor(color, color, color)
     frame:AddChild(f)
-    frame:AddChild(AceGUI:Create("Label"))
+    local header = AceGUI:Create("Label")
+    header:SetText(BistooltipL("Top 1 +"))
+    header:SetColor(color, color, color)
+    frame:AddChild(header)
     for i = 1, 6 do
         f = AceGUI:Create("Label")
         f:SetText(BistooltipL("Top") .. " " .. i)
@@ -248,20 +223,16 @@ local function clearCheckMarks()
     checkmarks = {}
 end
 
-local function clearBoeMarks()
-    for key, value in ipairs(boemarks) do
-        value:SetTexture(nil)
-    end
-    boemarks = {}
-end
-
 local function drawSpecData()
     clearCheckMarks()
-    clearBoeMarks()
+    clearPending()
     saveData()
-    items = {}
-    spells = {}
     spec_frame:ReleaseChildren()
+    local status = Bistooltip_source_to_url[BistooltipAddon.db.char.data_source]
+    if class == "Death knight" and spec == "Blood dps" and phase ~= "T10" and phase ~= "T10.5" then
+        status = BistooltipL("Blood DPS recommendations are available for T10 and T10.5 only.")
+    end
+    main_frame:SetStatusText(status)
     drawTableHeader(spec_frame)
     if not spec or not phase then
         return
@@ -434,7 +405,6 @@ function BistooltipAddon:reloadData()
         phaseDropDown:SetValue(phase_index)
 
         drawSpecData()
-        main_frame:SetStatusText(Bistooltip_source_to_url[BistooltipAddon.db.char["data_source"]])
     end
 end
 
@@ -496,18 +466,17 @@ function BistooltipAddon:createMainFrame()
     main_frame.frame:SetMinResize(450, 300)
     main_frame.frame:SetMaxResize(800, 600)
 
-    main_frame:SetCallback("OnClose", function(widget)
+    main_frame:SetCallback("OnRelease", function()
+        clearPending()
         clearCheckMarks()
-        clearBoeMarks()
         spec_frame = nil
-        items = {}
-        spells = {}
-        AceGUI:Release(widget)
         main_frame = nil
+    end)
+    main_frame:SetCallback("OnClose", function(widget)
+        AceGUI:Release(widget)
     end)
     main_frame:SetLayout("List")
     main_frame:SetTitle(BistooltipAddon.AddonNameAndVersion)
-    main_frame:SetStatusText(Bistooltip_source_to_url[BistooltipAddon.db.char["data_source"]])
 
     drawDropdowns()
     createSpecFrame()
@@ -540,7 +509,7 @@ function BistooltipAddon:createMainFrame()
 
     -- Create the note label
     local noteLabel = AceGUI:Create("Label")
-    noteLabel:SetText(BistooltipL("Sometimes servers don't allow to query too many items so keep reloading and reopening the addon."))
+    noteLabel:SetText(BistooltipL("Hover over a ranked item for its enchants and gems. The icons on the left are for Top 1."))
     noteLabel:SetWidth(250) -- Adjust width to fit the note text
 
     -- Set font size and font type

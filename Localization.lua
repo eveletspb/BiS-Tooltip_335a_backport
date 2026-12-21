@@ -30,9 +30,16 @@ if GetLocale() == "ruRU" then
         ["Join our Discord"] = "Наш Discord",
         ["Copy Link"] = "Копировать ссылку",
         ["Close"] = "Закрыть",
-        ["Sometimes servers don't allow to query too many items so keep reloading and reopening the addon."] =
-            "Иногда сервер ограничивает загрузку предметов. Нажмите «Обновить данные» или переоткройте окно.",
-        ["Failed to retrieve spell info for spell ID:"] = "Не удалось получить информацию о заклинании с ID:",
+        ["Top 1 +"] = "Топ 1 +",
+        ["Enchant"] = "Чары",
+        ["Gem"] = "Камень",
+        ["Waiting for item data"] = "Ожидание данных предмета",
+        ["Lesser Arcanum of Voracity (+8 to one attribute of your choice)"] =
+            "Малый магический знак ненасытности (+8 к одной характеристике на выбор)",
+        ["Hover over a ranked item for its enchants and gems. The icons on the left are for Top 1."] =
+            "Наведите курсор на предмет, чтобы увидеть чары и камни. Слева показаны улучшения для Топ 1.",
+        ["Blood DPS recommendations are available for T10 and T10.5 only."] =
+            "Для «Крови» (урон) есть рекомендации только для T10 и T10.5.",
         ["Source:"] = "Источник:",
         ["alt"] = "альт.",
 

@@ -8,10 +8,12 @@ Included BiS data:
 
 Select the expansion in the addon's `Data source` setting. Existing installations keep WotLK selected after upgrading.
 
+Open `/bistooltip` and choose a class, specialization and phase. The small icons show the first item's enhancements. Hover over an item to see its own enchant and gems for the selected setup, including repeated gems. Alternatives only show recommendations supplied by the source. Blood DPS has full recommendations for T10 and T10.5 only.
+
 Data source:
 
 - All Classic Era, TBC and WotLK rankings, enchants and gems are generated exclusively from cached [wowtbc.gg](https://wowtbc.gg/) page data.
-- Item IDs are resolved against the local AzerothCore 3.3.5 `item_template` only so the cached names can be displayed by the game client.
+- The generator uses AzerothCore 3.3.5 `item_template` to resolve items, check slots and look up spell IDs from enchanting scrolls and formulas. The bundled faction table uses Alliance IDs as keys and Horde IDs as values.
 
 Regeneration:
 

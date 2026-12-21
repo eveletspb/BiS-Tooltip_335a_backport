@@ -19,7 +19,7 @@ import urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from typing import Any
+from typing import Any, NamedTuple
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -107,6 +107,40 @@ ITEM_NAME_ALIASES = {
     "Shard of the Splithooves": "Shard of Afrasa",
 }
 
+# Distinct 3.3.5 items share these names. The site disambiguates them
+# with a suffix, or describes the variant only in the equipment stats.
+ITEM_VARIANTS = {
+    "Warblade of the Hakkari (OH)": 19866,
+    "Warglaive of Azzinoth (OH)": 32838,
+    "Mark of the Champion (SP)": 23207,
+    "Mark of the Champion-v2": 23206,
+    "Signet Ring of the Bronze Dragonflight-v2": 21205,
+    "Signet Ring of the Bronze Dragonflight-v3": 21210,
+    "Band of Eternity": 29302,
+    "Band of Eternity v2": 29298,
+    "Atiesh, Greatstaff of the Guardian-v2": 22630,
+    "Atiesh, Greatstaff of the Guardian-v3": 22631,
+    "Atiesh, Greatstaff of the Guardian-v4": 22632,
+    "Terokk's Quill": 29329,
+    "The Saga of Terokk": 29330,
+    "Mooncleaver": 28435,
+    "Dark Matter": 46038,
+    "Royal Seal of Eldre'Thalas (Rogue)": 18465,
+    "Royal Seal of Eldre'Thalas (Warlock)": 18467,
+    "Royal Seal of Eldre'Thalas (Mage)": 18468,
+    "Royal Seal of Eldre'Thalas (Priest)": 18469,
+    "Royal Seal of Eldre'Thalas (Druid)": 18470,
+    "Royal Seal of Eldre'Thalas (Shaman)": 18471,
+    "Royal Seal of Eldre'Thalas (Paladin)": 18472,
+    "Royal Seal of Eldre'Thalas (Hunter)": 18473,
+}
+
+RUNE_SPELLS = {
+    "Rune of Razorice": 53343,
+    "Rune of the Fallen Crusader": 53344,
+    "Rune of the Stoneskin Gargoyle": 62158,
+}
+
 SLOTS: list[tuple[str, tuple[str, ...]]] = [
     ("Head", ("head",)), ("Neck", ("neck",)), ("Shoulder", ("shoulder",)),
     ("Back", ("back",)), ("Chest", ("chest",)), ("Wrist", ("wrist",)),
@@ -120,7 +154,7 @@ SLOTS: list[tuple[str, tuple[str, ...]]] = [
 
 def canonical(name: str) -> str:
     name = re.sub(
-        r"\s*\((?:H|N|OH|SP|Druid|Hunter|Paladin|Priest|Rogue|Shaman|Warlock)\)$",
+        r"\s*\((?:H|N|OH|SP|Druid|Hunter|Mage|Paladin|Priest|Rogue|Shaman|Warlock)\)$",
         "",
         name,
         flags=re.I,
@@ -195,22 +229,38 @@ def parse_sql_row(line: str) -> list[str] | None:
     return next(csv.reader([stripped], delimiter=",", quotechar="'", escapechar="\\"))
 
 
-def load_item_index(item_sql: Path) -> dict[str, list[tuple[int, int]]]:
+class ItemIndex(NamedTuple):
+    by_name: dict[str, list[tuple[int, int]]]
+    spells: dict[str, int]
+    inventory_types: dict[int, int]
+
+
+def load_item_index(item_sql: Path) -> ItemIndex:
     if not item_sql.exists():
         raise RuntimeError(f"item_template.sql not found: {item_sql}")
     result: dict[str, list[tuple[int, int]]] = defaultdict(list)
+    spells = {}
+    inventory_types = {}
     with item_sql.open(encoding="utf-8", errors="replace", newline="") as source:
         for line in source:
             row = parse_sql_row(line)
-            if row is None or len(row) <= 15:
+            if row is None or len(row) <= 72:
                 continue
             try:
                 item_id, item_level = int(row[0]), int(row[15])
             except ValueError:
                 continue
-            result[canonical(row[4])].append((item_id, item_level))
+            inventory_types[item_id] = int(row[12])
+            name = row[4]
+            result[canonical(name)].append((item_id, item_level))
+            # Scrolls cast the actual enchant. Ring enchants have a formula only.
+            if name.startswith("Scroll of Enchant ") and int(row[65]):
+                key = name.removeprefix("Scroll of Enchant ").replace("Bracers -", "Bracer -")
+                spells[canonical(key)] = int(row[65])
+            elif name.startswith("Formula: Enchant Ring -"):
+                spells[canonical(name.removeprefix("Formula: Enchant "))] = int(row[72])
     print(f"item index: {sum(map(len, result.values()))} records from {item_sql}")
-    return result
+    return ItemIndex(result, spells, inventory_types)
 
 
 def get_context(cache_dir: Path, expansion: str, slug: str) -> dict[str, Any]:
@@ -236,20 +286,30 @@ def resolve_item_id(
     name: str,
     context: dict[str, Any],
     ids_from_page: dict[str, int],
-    item_index: dict[str, list[tuple[int, int]]],
+    item_index: ItemIndex,
 ) -> int | None:
     lookup_name = ITEM_NAME_ALIASES.get(name, name)
     if name in ids_from_page:
         return ids_from_page[name]
-    candidates = item_index.get(canonical(lookup_name), [])
+    if name in ITEM_VARIANTS:
+        return ITEM_VARIANTS[name]
+    candidates = item_index.by_name.get(canonical(lookup_name), [])
     if not candidates:
         # Random-suffix greens are stored in item_template under their base
         # name (for example "Adventurer's Belt"), while wowtbc.gg includes
         # the rolled suffix ("of Healing", "of the Tiger", etc.).
         base_name = re.sub(r"\s+of\s+.+$", "", lookup_name, flags=re.I)
-        candidates = item_index.get(canonical(base_name), [])
+        candidates = item_index.by_name.get(canonical(base_name), [])
     if not candidates:
         return None
+    if len(candidates) == 1:
+        return candidates[0][0]
+    if context.get("isClassic"):
+        classic = [(i, level) for i, level in candidates if level <= 99]
+        if classic:
+            candidates = [max(classic, key=lambda entry: entry[1])]
+    elif not context.get("isWrath") and name.startswith(("General's ", "High Warlord's ")):
+        candidates = [max(candidates, key=lambda entry: entry[1])]
     metadata = metadata_by_name(context).get(name, {})
     item_level = metadata.get("ilvl")
     if item_level is not None:
@@ -259,31 +319,43 @@ def resolve_item_id(
     return min(item_id for item_id, _ in candidates)
 
 
-def enchant_description(context: dict[str, Any], name: str) -> str:
-    for entry in context.get("enchantsData", []) or []:
-        if entry.get("name") == name:
-            return entry.get("description") or entry.get("use") or entry.get("equip") or ""
-    return ""
-
-
-def enhancement_for_enchant(
-    enchant: dict[str, Any],
+def enhancements(
+    data: dict[str, Any],
     context: dict[str, Any],
-    ids_from_page: dict[str, int],
-    item_index: dict[str, list[tuple[int, int]]],
-) -> dict[str, Any] | None:
-    name = enchant.get("name")
-    if not name:
-        return None
-    if not enchant.get("recipe"):
-        item_id = resolve_item_id(name, context, ids_from_page, item_index)
-        if item_id:
-            return {"type": "item", "id": item_id}
-    return {
-        "type": "text",
-        "name": name,
-        "description": enchant_description(context, name),
-    }
+    page_ids: dict[str, int],
+    item_index: ItemIndex,
+    names: dict[int, str],
+) -> str:
+    fields = []
+    name = (data.get("enchant") or {}).get("name")
+    if name:
+        spell = RUNE_SPELLS.get(name) or item_index.spells.get(canonical(name))
+        if spell:
+            fields.append(f"spell = {spell}")
+        elif name == "Lesser Arcanum of Voracity":
+            # All five variants have the same name. The source leaves the stat open.
+            fields.append("voracity = true")
+        else:
+            item_id = resolve_item_id(name, context, page_ids, item_index)
+            if not item_id:
+                raise RuntimeError(f"unknown enchant: {name}")
+            fields.append(f"enchant = {item_id}")
+            names[item_id] = name
+    gems = []
+    for gem in data.get("gems") or []:
+        name = gem.get("name")
+        if not name:
+            continue
+        gem_id = resolve_item_id(name, context, page_ids, item_index)
+        if not gem_id:
+            raise RuntimeError(f"unknown gem: {name}")
+        names[gem_id] = name
+        gems.append(str(gem_id))
+    if len(fields) + len(gems) > 4:
+        raise RuntimeError(f"too many enhancements for the 2x2 icon grid: {data}")
+    if gems:
+        fields.append("gems = {" + ", ".join(gems) + "}")
+    return ", ".join(fields)
 
 
 def item_sort_key(item: dict[str, Any], phase_key: str) -> tuple[int, float]:
@@ -304,9 +376,10 @@ def build_slot(
     phase: str,
     slot_name: str,
     raw_slots: tuple[str, ...],
-    item_index: dict[str, list[tuple[int, int]]],
+    item_index: ItemIndex,
     unresolved: dict[str, set[str]],
-) -> tuple[list[int], list[dict[str, Any]]]:
+    names: dict[int, str],
+) -> tuple[list[int], int, list[str]]:
     phase_key = PHASE_KEYS[phase]
     candidates = [
         item for item in context["bisList"]
@@ -323,49 +396,38 @@ def build_slot(
         if item_id is None:
             unresolved["gear"].add(item["name"])
             continue
+        # Some alternatives in the source are main-hand only or necklaces
+        # listed under rings. Never recommend them in an incompatible slot.
+        inventory_type = item_index.inventory_types[item_id]
+        if slot_name == "Off hand" and inventory_type == 21:
+            continue
+        if slot_name == "Finger" and inventory_type != 11:
+            continue
         if item_id not in item_ids:
             item_ids.append(item_id)
             ranked.append(item)
         if len(item_ids) == 6:
             break
 
-    enhancements: list[dict[str, Any]] = []
-    chosen_raw_slots: set[str] = set()
-    for item in ranked:
-        raw_slot = item.get("slot", "")
-        phase_data = item.get(phase_key) or {}
-        if not phase_data.get("bis") or raw_slot in chosen_raw_slots:
-            continue
-        chosen_raw_slots.add(raw_slot)
-        enchant = enhancement_for_enchant(phase_data.get("enchant") or {}, context, page_ids, item_index)
-        if enchant:
-            enhancements.append(enchant)
-        for gem in phase_data.get("gems") or []:
-            gem_id = resolve_item_id(gem["name"], context, page_ids, item_index)
-            if gem_id:
-                enhancements.append({"type": "item", "id": gem_id})
-            else:
-                unresolved["gems"].add(gem["name"])
-    return item_ids, enhancements
-
-
-def format_enhancement(enhancement: dict[str, Any]) -> str:
-    if enhancement["type"] == "item":
-        return f'{{ ["type"] = "item", ["id"] = {enhancement["id"]} }}'
-    return (
-        '{ ["type"] = "text", ["name"] = '
-        + lua_string(enhancement["name"])
-        + ', ["description"] = '
-        + lua_string(enhancement.get("description", ""))
-        + " }"
-    )
+    # Keep the rank: two rings and multiple BiS choices can have different gems.
+    bis_count = 0
+    by_rank = []
+    for rank, item in enumerate(ranked, 1):
+        data = item.get(phase_key) or {}
+        if data.get("bis"):
+            bis_count += 1
+        fields = enhancements(data, context, page_ids, item_index, names)
+        if fields:
+            by_rank.append(f"[{rank}] = {{ {fields} }}")
+    return item_ids, bis_count, by_rank
 
 
 def generate_expansion(
     expansion: str,
     cache_dir: Path,
-    item_index: dict[str, list[tuple[int, int]]],
+    item_index: ItemIndex,
 ) -> tuple[str, dict[str, set[str]]]:
+    names = {}
     prefix = f"Bistooltip_{expansion}"
     output = [
         "-- Generated exclusively from cached wowtbc.gg BiS pages.",
@@ -374,7 +436,7 @@ def generate_expansion(
         f"{prefix}_classes = {{}}",
         "",
     ]
-    unresolved: dict[str, set[str]] = {"gear": set(), "gems": set()}
+    unresolved: dict[str, set[str]] = {"gear": set()}
     for class_index, (class_name, specs) in enumerate(SPECS[expansion].items(), 1):
         spec_names = ", ".join(lua_string(name) for name, _ in specs)
         output.append(f'{prefix}_bislists[{lua_string(class_name)}] = {{}}')
@@ -389,17 +451,20 @@ def generate_expansion(
             for phase in PHASES[expansion]:
                 output.append(f'{prefix}_bislists[{lua_string(class_name)}][{lua_string(spec_name)}][{lua_string(phase)}] = {{}}')
                 for slot_index, (slot_name, raw_slots) in enumerate(SLOTS, 1):
-                    item_ids, enhancements = build_slot(
-                        context, phase, slot_name, raw_slots, item_index, unresolved
+                    item_ids, bis_count, by_rank = build_slot(
+                        context, phase, slot_name, raw_slots, item_index, unresolved, names
                     )
-                    enh_lua = ", ".join(format_enhancement(entry) for entry in enhancements)
+                    enh_lua = ", ".join(by_rank)
                     items_lua = "".join(f", [{index}] = {item_id}" for index, item_id in enumerate(item_ids, 1))
                     output.append(
                         f'{prefix}_bislists[{lua_string(class_name)}][{lua_string(spec_name)}]'
                         f'[{lua_string(phase)}][{slot_index}] = '
-                        f'{{ ["slot_name"] = {lua_string(slot_name)}, ["enhs"] = {{ {enh_lua} }}{items_lua} }}'
+                        f'{{ ["slot_name"] = {lua_string(slot_name)}, bis = {bis_count}, enhs = {{ {enh_lua} }}{items_lua} }}'
                     )
             output.append("")
+    output.append("Bistooltip_enhancement_names = Bistooltip_enhancement_names or {}")
+    for item_id, name in sorted(names.items()):
+        output.append(f"Bistooltip_enhancement_names[{item_id}] = {lua_string(name)}")
     return "\n".join(output).rstrip() + "\n", unresolved
 
 
@@ -416,7 +481,7 @@ def main() -> int:
     try:
         ensure_cache(args.cache_dir, args.refresh, args.offline)
         item_index = load_item_index(args.item_sql)
-        all_unresolved: dict[str, set[str]] = {"gear": set(), "gems": set()}
+        all_unresolved: dict[str, set[str]] = {"gear": set()}
         for expansion in ("classic", "tbc", "wotlk"):
             lua, unresolved = generate_expansion(expansion, args.cache_dir, item_index)
             target = ROOT / f"Bistooltip_{expansion}_bislists.lua"

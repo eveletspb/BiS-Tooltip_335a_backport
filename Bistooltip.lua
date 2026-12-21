@@ -56,7 +56,57 @@ local function printClassName(tooltip, class_name)
     tooltip:AddLine(BistooltipL(class_name), 1, 0.8, 0)
 end
 
--- Define your search function without debug prints
+-- The bundled table is keyed by Alliance IDs, despite its historical name.
+local allianceToHorde = Bistooltip_horde_to_ali
+local hordeToAlliance = {}
+for alliance, horde in pairs(allianceToHorde) do
+    hordeToAlliance[horde] = alliance
+end
+local factionItems = UnitFactionGroup("player") == "Horde" and allianceToHorde or hordeToAlliance
+
+function BistooltipAddon:factionItem(id)
+    return factionItems[id] or id
+end
+
+local function enhancementName(id)
+    return GetItemInfo(id) or Bistooltip_enhancement_names[id] or ("ID " .. id)
+end
+
+function BistooltipAddon:addEnhancements(tooltip, data)
+    local enchant
+    if data.spell then
+        enchant = GetSpellInfo(data.spell) or ("ID " .. data.spell)
+    elseif data.enchant then
+        enchant = enhancementName(data.enchant)
+    elseif data.voracity then
+        enchant = BistooltipL("Lesser Arcanum of Voracity (+8 to one attribute of your choice)")
+    end
+    if enchant then
+        tooltip:AddLine(BistooltipL("Enchant") .. "  " .. enchant, 0.5, 1, 0.5, true)
+    end
+    for _, gem in ipairs(data.gems or {}) do
+        tooltip:AddLine(BistooltipL("Gem") .. "  " .. enhancementName(gem), 0.5, 0.85, 1, true)
+    end
+end
+
+function BistooltipAddon:addSelectedEnhancements(tooltip, id)
+    local selected = BistooltipAddon.db.char
+    local class = Bistooltip_classes[selected.class_index]
+    local spec = class and class.specs[selected.spec_index]
+    local phase = Bistooltip_phases[selected.phase_index]
+    if not spec or not phase then return end
+    for _, slot in ipairs(Bistooltip_bislists[class.name][spec][phase]) do
+        for rank, data in pairs(slot.enhs) do
+            if BistooltipAddon:factionItem(slot[rank]) == id then
+                tooltip:AddLine(BistooltipL(class.name) .. " · " .. BistooltipL(spec) .. " · " ..
+                    BistooltipL(phase) .. " · " .. BistooltipL(slot.slot_name), 1, 0.82, 0)
+                BistooltipAddon:addEnhancements(tooltip, data)
+                break
+            end
+        end
+    end
+end
+
 function searchIDInBislistsClassSpec(structure, id, class, spec)
     local paths = {}
     local seen = {} -- To track unique phase labels
@@ -76,10 +126,10 @@ function searchIDInBislistsClassSpec(structure, id, class, spec)
         for index, itemData in pairs(items) do
             if type(itemData) == "table" and itemData[1] then
                 for i, itemId in ipairs(itemData) do
-                    if i ~= "slot_name" and i ~= "enhs" and itemId == id then
+                    if BistooltipAddon:factionItem(itemId) == id then
                         -- Determine the phase label based on the value of i
                         local phaseLabel
-                        if i == 1 then
+                        if i <= itemData.bis then
                             phaseLabel = BistooltipL(phase) .. " BIS"
                         else
                             phaseLabel = BistooltipL(phase) .. " " .. BistooltipL("alt") .. " " .. i
@@ -194,10 +244,11 @@ end
 
 -- Function to handle item tooltip
 local function OnGameTooltipSetItem(tooltip)
-    -- print("Debug: OnGameTooltipSetItem called")
-    if BistooltipAddon.db.char.tooltip_with_ctrl and not IsControlKeyDown() then
-        return
-    end
+    local owner = tooltip:GetOwner()
+    local widget = owner and owner.obj
+    local inList = type(widget) == "table" and widget.GetUserData and widget:GetUserData("BistooltipGear")
+    local ctrlRequired = BistooltipAddon.db.char.tooltip_with_ctrl and not IsControlKeyDown()
+    if ctrlRequired and not inList then return end
 
     local _, link = tooltip:GetItem()
     if not link then
@@ -211,7 +262,9 @@ local function OnGameTooltipSetItem(tooltip)
         return
     end
 
-    -- tooltip:AddDoubleLine("Spec Name", "Phase", 1, 1, 1, 1, 1, 1)
+    local factionId = BistooltipAddon:factionItem(itemId)
+    BistooltipAddon:addSelectedEnhancements(tooltip, factionId)
+    if ctrlRequired then return end
 
     -- -- Iterate through each class and specialization
     for class, specs in caseInsensitivePairs(Bistooltip_spec_icons) do
@@ -223,7 +276,7 @@ local function OnGameTooltipSetItem(tooltip)
                 local foundPhases
                 if not specFiltered(class, spec) then
                     -- Search for the item ID in the current class and spec
-                    foundPhases = searchIDInBislistsClassSpec(Bistooltip_bislists, itemId, class, spec)
+                    foundPhases = searchIDInBislistsClassSpec(Bistooltip_bislists, factionId, class, spec)
                 end
 
                 -- Only proceed if search function returns a non-nil value
